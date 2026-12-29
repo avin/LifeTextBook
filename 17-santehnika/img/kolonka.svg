@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 375" font-family="Arial, sans-serif">
+<defs><marker id="g" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00796b"/></marker><marker id="r" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker></defs>
+<rect width="810" height="375" fill="#fff"/>
+<text x="200" y="32" font-size="18" text-anchor="middle" fill="#222" font-weight="700">1. Повернуть и поднять</text>
+<text x="580" y="32" font-size="18" text-anchor="middle" fill="#222" font-weight="700">2. Снять кольцо снизу</text>
+<path d="M40 200V330H360V200" fill="none" stroke="#333" stroke-width="4" />
+<rect x="172" y="322" width="56" height="40" fill="#fff" stroke="none" stroke-width="0" />
+<path d="M172 332V362M228 332V362" fill="none" stroke="#333" stroke-width="4" />
+<rect x="150" y="306" width="100" height="18" fill="#90a4ae" stroke="#333" stroke-width="2" />
+<text x="262" y="300" font-size="15" text-anchor="start" fill="#222">основание</text>
+<text x="262" y="318" font-size="15" text-anchor="start" fill="#222">остаётся</text>
+<rect x="172" y="90" width="56" height="160" fill="#eceff1" stroke="#333" stroke-width="2" />
+<rect x="160" y="250" width="80" height="12" fill="#cfd8dc" stroke="#333" stroke-width="2" />
+<rect x="166" y="262" width="68" height="9" fill="#c62828" stroke="#333" stroke-width="2" />
+<path d="M150 120Q200 142 246 122" fill="none" stroke="#00796b" stroke-width="4" marker-end="url(#g)"/>
+<path d="M120 230V130" fill="none" stroke="#00796b" stroke-width="4" marker-end="url(#g)"/>
+<text x="262" y="130" font-size="15" text-anchor="start" fill="#222">против часовой</text>
+<text x="262" y="148" font-size="15" text-anchor="start" fill="#222">стрелки</text>
+<path d="M234 267H262" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="266" y="272" font-size="15" text-anchor="start" fill="#c62828">кольцо</text>
+<text x="62" y="350" font-size="15" text-anchor="start" fill="#222">бачок</text>
+<circle cx="580" cy="190" r="92" fill="#cfd8dc" stroke="#333" stroke-width="2"/>
+<circle cx="580" cy="190" r="74" fill="#c62828" stroke="#333" stroke-width="1.5"/>
+<circle cx="580" cy="190" r="48" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<circle cx="580" cy="190" r="40" fill="#37474f" stroke="#333" stroke-width="1.5"/>
+<path d="M642 226L690 262" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="660" y="280" font-size="15" text-anchor="start" fill="#c62828">резиновое кольцо:</text>
+<text x="660" y="298" font-size="15" text-anchor="start" fill="#222">промыть, заменить</text>
+<text x="580" y="330" font-size="15" text-anchor="middle" fill="#222">колонка, вид снизу</text>
+</svg>

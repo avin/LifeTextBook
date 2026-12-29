@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 365" font-family="Arial, sans-serif">
+<defs><marker id="g" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00796b"/></marker><marker id="r" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker></defs>
+<rect width="780" height="365" fill="#fff"/>
+<text x="195" y="32" font-size="18" text-anchor="middle" fill="#00796b" font-weight="700">Вниз, вдоль стены</text>
+<text x="585" y="32" font-size="18" text-anchor="middle" fill="#c62828" font-weight="700">Рывком на себя</text>
+<rect x="60" y="55" width="70" height="290" fill="#ddd6c9" stroke="#333" stroke-width="2" />
+<rect x="130" y="55" width="8" height="290" fill="#8fb8d8" stroke="#4a7ba3" stroke-width="1" />
+<rect x="146" y="85" width="16" height="110" fill="#cfd8dc" stroke="#333" stroke-width="2" />
+<rect x="450" y="55" width="70" height="290" fill="#ddd6c9" stroke="#333" stroke-width="2" />
+<rect x="520" y="55" width="8" height="290" fill="#8fb8d8" stroke="#4a7ba3" stroke-width="1" />
+<rect x="536" y="85" width="16" height="110" fill="#cfd8dc" stroke="#333" stroke-width="2" />
+<path d="M138 90H146V190L144 275H140L138 190Z" fill="#ffe082" stroke="#a67c00" stroke-width="1.5" />
+<path d="M149 285V325" fill="none" stroke="#00796b" stroke-width="4" marker-end="url(#g)"/>
+<path d="M162 140H200" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="205" y="145" font-size="15" text-anchor="start" fill="#222">крючок</text>
+<path d="M146 230H200" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="205" y="226" font-size="15" text-anchor="start" fill="#222">полоска растянулась</text>
+<text x="205" y="245" font-size="15" text-anchor="start" fill="#222">и отпустила стену</text>
+<text x="95" y="205" font-size="15" text-anchor="middle" fill="#222">стена</text>
+<path d="M528 90H536V180L610 236L606 243L528 192Z" fill="#ffe082" stroke="#a67c00" stroke-width="1.5" />
+<path d="M520 176H528V214H520Z" fill="#fff" stroke="#c62828" stroke-width="1.5" />
+<path d="M528 193L552 209L548 216L530 205Z" fill="#8fb8d8" stroke="#4a7ba3" stroke-width="1" />
+<path d="M618 246L668 284" fill="none" stroke="#c62828" stroke-width="4" marker-end="url(#r)"/>
+<path d="M525 206L570 290" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="575" y="306" font-size="15" text-anchor="start" fill="#222">краска оторвалась</text>
+<path d="M552 140H590" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="595" y="145" font-size="15" text-anchor="start" fill="#222">крючок</text>
+<text x="485" y="205" font-size="15" text-anchor="middle" fill="#222">стена</text>
+<path d="M134 330L200 335" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="205" y="340" font-size="15" text-anchor="start" fill="#222">краска</text>
+</svg>

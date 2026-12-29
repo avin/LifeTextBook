@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" font-family="Arial, sans-serif">
+<defs><marker id="g" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00796b"/></marker><marker id="r" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker></defs>
+<rect width="800" height="280" fill="#fff"/>
+<text x="195" y="32" font-size="17" text-anchor="middle" fill="#222" font-weight="700">Лампа напротив: бугры не видны</text>
+<text x="605" y="32" font-size="17" text-anchor="middle" fill="#222" font-weight="700">Лампа сбоку у стены: видны тени</text>
+<path d="M516 189L541 200H516Z" fill="#333" stroke="#333" stroke-width="1" />
+<path d="M622 185L700 200H622Z" fill="#333" stroke="#333" stroke-width="1" />
+<path d="M713 192L777 200H713Z" fill="#333" stroke="#333" stroke-width="1" />
+<path d="M20 230V200H90Q105 178 120 200H190Q210 170 230 200H290Q302 184 314 200H370V230Z" fill="#ddd6c9" stroke="#333" stroke-width="2" />
+<path d="M430 230V200H500Q515 178 530 200H600Q620 170 640 200H700Q712 184 724 200H780V230Z" fill="#ddd6c9" stroke="#333" stroke-width="2" />
+<g transform="translate(195 78) rotate(0)"><path d="M-16 0L-9 -24H9L16 0Z" fill="#546e7a" stroke="#333" stroke-width="2" /><circle cx="0" cy="2" r="8" fill="#ffd54f" stroke="#333" stroke-width="1.5"/></g>
+<path d="M195 92L60 198" fill="none" stroke="#f2b200" stroke-width="2" />
+<path d="M195 92L105 187" fill="none" stroke="#f2b200" stroke-width="2" />
+<path d="M195 92L155 198" fill="none" stroke="#f2b200" stroke-width="2" />
+<path d="M195 92L210 183" fill="none" stroke="#f2b200" stroke-width="2" />
+<path d="M195 92L260 198" fill="none" stroke="#f2b200" stroke-width="2" />
+<path d="M195 92L302 190" fill="none" stroke="#f2b200" stroke-width="2" />
+<path d="M195 92L350 198" fill="none" stroke="#f2b200" stroke-width="2" />
+<g transform="translate(440 156) rotate(-75)"><path d="M-16 0L-9 -24H9L16 0Z" fill="#546e7a" stroke="#333" stroke-width="2" /><circle cx="0" cy="2" r="8" fill="#ffd54f" stroke="#333" stroke-width="1.5"/></g>
+<path d="M456 162L502 196" fill="none" stroke="#f2b200" stroke-width="2" />
+<path d="M456 162L514 188" fill="none" stroke="#f2b200" stroke-width="2" />
+<path d="M456 162L618 185" fill="none" stroke="#f2b200" stroke-width="2" />
+<path d="M456 162L712 191" fill="none" stroke="#f2b200" stroke-width="2" />
+<path d="M655 200V248" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="605" y="264" font-size="15" text-anchor="middle" fill="#222">за каждым бугром тень</text>
+<text x="195" y="264" font-size="15" text-anchor="middle" fill="#222">стена, вид сверху</text>
+</svg>

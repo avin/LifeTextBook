@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" font-family="sans-serif">
+<rect width="900" height="390" fill="#ffffff"/>
+<g font-size="20" fill="#222" text-anchor="middle" font-weight="bold">
+<text x="150" y="36">1. Подушка</text><text x="450" y="36">2. Бинт</text><text x="750" y="36">3. Готово</text>
+</g>
+<g fill="#f3d9c6" stroke="#8d6e63" stroke-width="2">
+<rect x="20" y="150" width="260" height="90"/><rect x="320" y="150" width="260" height="90"/><rect x="620" y="150" width="260" height="90"/>
+</g>
+<ellipse cx="150" cy="158" rx="28" ry="8" fill="#c62828"/>
+<g fill="#ffffff" stroke="#607d8b" stroke-width="2">
+<rect x="100" y="136" width="100" height="12"/><rect x="100" y="124" width="100" height="12"/><rect x="100" y="112" width="100" height="12"/><rect x="100" y="100" width="100" height="12"/>
+</g>
+<path d="M150 56 V90 M142 80 L150 92 L158 80" fill="none" stroke="#00796b" stroke-width="4"/>
+<path d="M400 150 V128 Q400 114 414 114 H486 Q500 114 500 128 V150 Z" fill="#ffffff" stroke="#607d8b" stroke-width="2"/>
+<g fill="#eceff1" stroke="#607d8b" stroke-width="2">
+<path d="M390 252 L404 106 H444 L430 252 Z"/><path d="M430 252 L444 106 H484 L470 252 Z"/>
+</g>
+<path d="M484 106 H500 L560 76" fill="none" stroke="#607d8b" stroke-width="10" stroke-opacity="0.45"/>
+<circle cx="566" cy="72" r="20" fill="#eceff1" stroke="#607d8b" stroke-width="2"/><circle cx="566" cy="72" r="8" fill="none" stroke="#607d8b" stroke-width="2"/>
+<g fill="#eceff1" stroke="#607d8b" stroke-width="2">
+<path d="M678 252 L684 122 Q686 106 700 106 H718 L710 252 Z"/><path d="M710 252 L718 106 H754 L746 252 Z"/><path d="M746 252 L754 106 H790 L782 252 Z"/><path d="M782 252 L790 106 H802 Q816 108 816 124 L820 252 Z"/>
+</g>
+<g fill="#ffffff" stroke="#607d8b" stroke-width="2"><path d="M748 262 l-26 -9 v24 z M752 262 l26 -9 v24 z"/><circle cx="750" cy="262" r="8"/></g>
+<g font-size="17" fill="#222" text-anchor="middle">
+<text x="150" y="300">Стопка салфеток</text><text x="150" y="323">точно на ране, прижать</text>
+<text x="450" y="300">Витки с натяжением</text><text x="450" y="323">поверх подушки</text>
+<text x="750" y="300">Узел с другой стороны от раны.</text><text x="750" y="323">Пальцы ниже повязки</text><text x="750" y="346">тёплые и розовые</text>
+</g>
+</svg>

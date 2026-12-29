@@ -1,0 +1,323 @@
+[
+ {
+  "file": "zashchita",
+  "cols": 3,
+  "aspect": 1.2,
+  "panels": [
+   {
+    "src": "commons:Eyes Safety Glasses.jpg",
+    "caption": "открытые очки",
+    "fit": true,
+    "credit": {
+     "title": "Eyes Safety Glasses.jpg",
+     "author": "WorkWare",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Eyes_Safety_Glasses.jpg"
+    }
+   },
+   {
+    "src": "commons:Safety Goggles.jpg",
+    "caption": "закрытые очки",
+    "crop": [
+     0,
+     0.18,
+     1,
+     0.6
+    ],
+    "credit": {
+     "title": "Safety Goggles.jpg",
+     "author": "DJSparky",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Safety_Goggles.jpg"
+    }
+   },
+   {
+    "src": "commons:020111-N-9563N-501 Electrical Check Aboard Ship.jpg",
+    "caption": "щиток",
+    "crop": [
+     0.58,
+     0.12,
+     1,
+     0.88
+    ],
+    "credit": {
+     "title": "020111-N-9563N-501 Electrical Check Aboard Ship.jpg",
+     "author": "U.S. Navy photo by Photographer's Mate Airman Phillip A. Nickerson Jr.",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:020111-N-9563N-501_Electrical_Check_Aboard_Ship.jpg"
+    }
+   },
+   {
+    "src": "commons:N95mask.jpg",
+    "caption": "респиратор",
+    "credit": {
+     "title": "N95mask.jpg",
+     "author": "Hanabishi",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:N95mask.jpg"
+    }
+   },
+   {
+    "src": "commons:Gehoerschutz-2.jpg",
+    "caption": "наушники",
+    "fit": true,
+    "credit": {
+     "title": "Gehoerschutz-2.jpg",
+     "author": "Gehoerschutz.jpg : The original uploader was Geschw at German Wikipedia . derivative work: Hic et nunc",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "page": "https://commons.wikimedia.org/wiki/File:Gehoerschutz-2.jpg"
+    }
+   },
+   {
+    "src": "commons:A pair of orange foam earplugs.jpg",
+    "caption": "вкладыши-беруши",
+    "credit": {
+     "title": "A pair of orange foam earplugs.jpg",
+     "author": "Sokolikmawwer0",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_pair_of_orange_foam_earplugs.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "file": "klyuchi",
+  "cols": 2,
+  "aspect": 3,
+  "panels": [
+   {
+    "src": "commons:1980s HEYCO open ended wrench sizes 14 and 15 DIN 895 West Germany.jpg",
+    "caption": "рожковый",
+    "credit": {
+     "title": "1980s HEYCO open ended wrench sizes 14 and 15 DIN 895 West Germany.jpg",
+     "author": "R. Henrik Nilsson",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:1980s_HEYCO_open_ended_wrench_sizes_14_and_15_DIN_895_West_Germany.jpg"
+    },
+    "fit": true
+   },
+   {
+    "src": "commons:1950s Belzer Polygon Mod No 2 Whitworth BSF double ended ring spanner Vanadium Extra Germany view 2.jpg",
+    "caption": "накидной",
+    "fit": true,
+    "credit": {
+     "title": "1950s Belzer Polygon Mod No 2 Whitworth BSF double ended ring spanner Vanadium Extra Germany view 2.jpg",
+     "author": "R. Henrik Nilsson",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:1950s_Belzer_Polygon_Mod_No_2_Whitworth_BSF_double_ended_ring_spanner_Vanadium_Extra_Germany_view_2.jpg"
+    }
+   },
+   {
+    "src": "commons:Bimax 12 mm combination wrench chrome vanadium steel.jpg",
+    "caption": "комбинированный",
+    "fit": true,
+    "credit": {
+     "title": "Bimax 12 mm combination wrench chrome vanadium steel.jpg",
+     "author": "R. Henrik Nilsson",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Bimax_12_mm_combination_wrench_chrome_vanadium_steel.jpg"
+    }
+   },
+   {
+    "src": "commons:Socket wrench and sockets.JPG",
+    "caption": "трещотка и головки",
+    "fit": true,
+    "credit": {
+     "title": "Socket wrench and sockets.JPG",
+     "author": "Kae",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Socket_wrench_and_sockets.JPG"
+    }
+   },
+   {
+    "src": "commons:Irega 77 6 inch 150 mm adjustable wrench alloy steel Irega Zaldibar Spain.jpg",
+    "caption": "разводной",
+    "credit": {
+     "title": "Irega 77 6 inch 150 mm adjustable wrench alloy steel Irega Zaldibar Spain.jpg",
+     "author": "R. Henrik Nilsson",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Irega_77_6_inch_150_mm_adjustable_wrench_alloy_steel_Irega_Zaldibar_Spain.jpg"
+    }
+   },
+   {
+    "src": "commons:Austrian company INFA 10 mm hex key DIN 911 ca 1980s.jpg",
+    "caption": "шестигранный",
+    "credit": {
+     "title": "Austrian company INFA 10 mm hex key DIN 911 ca 1980s.jpg",
+     "author": "R. Henrik Nilsson",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Austrian_company_INFA_10_mm_hex_key_DIN_911_ca_1980s.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "file": "passatizhi",
+  "cols": 2,
+  "aspect": 1.4,
+  "panels": [
+   {
+    "src": "commons:IKEA combination pliers.jpg",
+    "caption": "пассатижи",
+    "credit": {
+     "title": "IKEA combination pliers.jpg",
+     "author": "Jiří Sedláček",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:IKEA_combination_pliers.jpg"
+    }
+   },
+   {
+    "src": "commons:Basic NeedleNose Pliers.jpg",
+    "caption": "тонкогубцы",
+    "credit": {
+     "title": "Basic NeedleNose Pliers.jpg",
+     "author": "oomlout",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Basic_NeedleNose_Pliers.jpg"
+    }
+   },
+   {
+    "src": "commons:Diagonal pliers 2017 - A1.jpg",
+    "caption": "кусачки",
+    "credit": {
+     "title": "Diagonal pliers 2017 - A1.jpg",
+     "author": "Fructibus",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Diagonal_pliers_2017_-_A1.jpg"
+    }
+   },
+   {
+    "src": "commons:BAITF 9cq4.jpg",
+    "caption": "переставные клещи",
+    "crop": [
+     0,
+     0,
+     1,
+     0.54
+    ],
+    "credit": {
+     "title": "BAITF 9cq4.jpg",
+     "author": "Vibeebeats",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:BAITF_9cq4.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "file": "nozhovki",
+  "cols": 1,
+  "aspect": 3.1,
+  "panels": [
+   {
+    "src": "commons:Circa 1970 Ivar Linds Eftr hand saw No 101 Torshaella near Eskilstuna Sweden view 1.jpg",
+    "caption": "универсальная по дереву",
+    "credit": {
+     "title": "Circa 1970 Ivar Linds Eftr hand saw No 101 Torshaella near Eskilstuna Sweden view 1.jpg",
+     "author": "R. Henrik Nilsson",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Circa_1970_Ivar_Linds_Eftr_hand_saw_No_101_Torshaella_near_Eskilstuna_Sweden_view_1.jpg"
+    }
+   },
+   {
+    "src": "commons:Backsaw.jpeg",
+    "caption": "с обухом и мелким зубом",
+    "fit": true,
+    "credit": {
+     "title": "Backsaw.jpeg",
+     "author": "Simon A. Eugster",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Backsaw.jpeg"
+    }
+   },
+   {
+    "src": "commons:Hacksaw with grey handle.jpg",
+    "caption": "по металлу",
+    "crop": [
+     0,
+     0.26,
+     1,
+     0.76
+    ],
+    "fit": true,
+    "credit": {
+     "title": "Hacksaw with grey handle.jpg",
+     "author": "Luke Milburn",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Hacksaw_with_grey_handle.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "file": "dreli",
+  "cols": 3,
+  "aspect": 1.1,
+  "panels": [
+   {
+    "src": "commons:Black & Decker Cordless 20V Drill.jpg",
+    "caption": "шуруповёрт",
+    "credit": {
+     "title": "Black & Decker Cordless 20V Drill.jpg",
+     "author": "TaurusEmerald",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Black_%26_Decker_Cordless_20V_Drill.jpg"
+    }
+   },
+   {
+    "src": "commons:Drill + tools.jpg",
+    "caption": "дрель сетевая",
+    "credit": {
+     "title": "Drill + tools.jpg",
+     "author": "he:משתמש:Poo",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Drill_%2B_tools.jpg"
+    }
+   },
+   {
+    "src": "commons:Boschhammer.jpg",
+    "caption": "перфоратор",
+    "fit": true,
+    "credit": {
+     "title": "Boschhammer.jpg",
+     "author": "Horst74",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Boschhammer.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "file": "shurupovyort",
+  "src": "commons:DeWalt 20 Volt Max Cordless Drill.jpg",
+  "credit": {
+   "title": "DeWalt 20 Volt Max Cordless Drill.jpg",
+   "author": "TaurusEmerald",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:DeWalt_20_Volt_Max_Cordless_Drill.jpg"
+  }
+ }
+]

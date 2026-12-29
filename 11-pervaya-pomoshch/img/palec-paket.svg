@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" font-family="sans-serif">
+<rect width="900" height="480" fill="#ffffff"/>
+<path d="M250 60 H650 L665 430 Q665 450 645 450 H255 Q235 450 235 430 Z" fill="#f5fafd" stroke="#546e7a" stroke-width="3"/>
+<path d="M243 190 H657 L665 430 Q665 450 645 450 H255 Q235 450 235 430 Z" fill="#cfe8f7"/>
+<path d="M250 60 H650 L665 430 Q665 450 645 450 H255 Q235 450 235 430 Z" fill="none" stroke="#546e7a" stroke-width="3"/>
+<rect x="250" y="66" width="400" height="14" fill="#546e7a"/>
+<g fill="#ffffff" stroke="#64a5cc" stroke-width="2">
+<rect x="258" y="205" width="46" height="42" rx="6" transform="rotate(-12 281 226)"/>
+<rect x="262" y="275" width="46" height="42" rx="6" transform="rotate(9 285 296)"/>
+<rect x="254" y="350" width="46" height="42" rx="6" transform="rotate(-6 277 371)"/>
+<rect x="592" y="205" width="46" height="42" rx="6" transform="rotate(14 615 226)"/>
+<rect x="592" y="280" width="46" height="42" rx="6" transform="rotate(-9 615 301)"/>
+<rect x="600" y="352" width="46" height="42" rx="6" transform="rotate(8 623 373)"/>
+<rect x="320" y="396" width="46" height="42" rx="6" transform="rotate(5 343 417)"/>
+<rect x="395" y="398" width="46" height="42" rx="6" transform="rotate(-8 418 419)"/>
+<rect x="470" y="396" width="46" height="42" rx="6" transform="rotate(10 493 417)"/>
+<rect x="540" y="398" width="46" height="42" rx="6" transform="rotate(-5 563 419)"/>
+</g>
+<rect x="330" y="130" width="240" height="250" rx="8" fill="#ffffff" stroke="#00796b" stroke-width="3"/>
+<rect x="330" y="138" width="240" height="14" fill="#00796b"/>
+<rect x="372" y="215" width="156" height="110" rx="34" fill="#efe6d8" stroke="#8d6e63" stroke-width="2"/>
+<path d="M385 243 q65 22 130 0 M382 270 q68 22 136 0 M388 297 q62 20 124 0" fill="none" stroke="#bcaaa4" stroke-width="2"/>
+<g stroke="#222" stroke-width="1.5"><path d="M200 73 H250 M200 145 H330 M200 296 H262 M700 270 H528 M700 145 H570" fill="none"/></g>
+<g font-size="19" fill="#222">
+<text x="192" y="70" text-anchor="end">большой</text><text x="192" y="93" text-anchor="end">пакет</text>
+<text x="192" y="142" text-anchor="end">маленький</text><text x="192" y="165" text-anchor="end">целый пакет</text>
+<text x="192" y="293" text-anchor="end">холодная вода</text><text x="192" y="316" text-anchor="end">и лёд</text>
+<text x="708" y="142">закрыт плотно,</text><text x="708" y="165">вода не попадает</text>
+<text x="708" y="267">влажная ткань,</text><text x="708" y="290">внутри палец</text>
+</g>
+</svg>

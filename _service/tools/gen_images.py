@@ -214,20 +214,21 @@ def save(item, im, out):
     return f"{item['file']}: готово, {im.width}x{im.height}, {out.stat().st_size // 1024} КБ"
 
 
-args = [a for a in sys.argv[1:] if not a.startswith("--")]
-VARIANTS = next((int(a[11:]) for a in sys.argv if a.startswith("--variants=")), 0)
-CODEX = "--codex" in sys.argv
-nn, names = args[0][:2], args[1:]
-img_dir = next(ROOT.glob(f"{nn}-*")) / "img"
-img_dir.mkdir(exist_ok=True)
-items = json.loads((ROOT / f"_service/images/{nn}.json").read_text(encoding="utf-8"))
-todo = [i for i in items if (not names or i["file"] in names)
-        and bool(i.get("codex")) == CODEX
-        and (VARIANTS or "--force" in sys.argv or not (img_dir / f"{i['file']}.webp").exists())]
-with ThreadPoolExecutor(SLOTS) as pool:
-    results = []
-    draw_one = make if CODEX else local
-    for line in pool.map(lambda i: draw_one(i, img_dir), todo):
-        print(line)
-        results.append(line)
-sys.exit(any("ОШИБКА" in r for r in results))
+if __name__ == "__main__":
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    VARIANTS = next((int(a[11:]) for a in sys.argv if a.startswith("--variants=")), 0)
+    CODEX = "--codex" in sys.argv
+    nn, names = args[0][:2], args[1:]
+    img_dir = next(ROOT.glob(f"{nn}-*")) / "img"
+    img_dir.mkdir(exist_ok=True)
+    items = json.loads((ROOT / f"_service/images/{nn}.json").read_text(encoding="utf-8"))
+    todo = [i for i in items if (not names or i["file"] in names)
+            and bool(i.get("codex")) == CODEX
+            and (VARIANTS or "--force" in sys.argv or not (img_dir / f"{i['file']}.webp").exists())]
+    with ThreadPoolExecutor(SLOTS) as pool:
+        results = []
+        draw_one = make if CODEX else local
+        for line in pool.map(lambda i: draw_one(i, img_dir), todo):
+            print(line)
+            results.append(line)
+    sys.exit(any("ОШИБКА" in r for r in results))

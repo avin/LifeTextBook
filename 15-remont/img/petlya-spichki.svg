@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" font-family="Arial, sans-serif">
+<defs><marker id="g" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00796b"/></marker><marker id="r" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker></defs>
+<rect width="860" height="300" fill="#fff"/>
+<text x="125" y="32" font-size="18" text-anchor="middle" fill="#222" font-weight="700">1. Вставить на клею</text>
+<rect x="20" y="60" width="150" height="190" fill="#e0b77a" stroke="#8a6a35" stroke-width="2" />
+<path d="M21 85Q95 77 169 85" fill="none" stroke="#c99a57" stroke-width="1.3" /><path d="M21 110Q95 102 169 110" fill="none" stroke="#c99a57" stroke-width="1.3" /><path d="M21 195Q95 187 169 195" fill="none" stroke="#c99a57" stroke-width="1.3" /><path d="M21 220Q95 212 169 220" fill="none" stroke="#c99a57" stroke-width="1.3" /><path d="M21 240Q95 232 169 240" fill="none" stroke="#c99a57" stroke-width="1.3" />
+<rect x="80" y="134" width="90" height="32" fill="#fff" stroke="#8a6a35" stroke-width="1.3" />
+<path d="M170 135V165" fill="none" stroke="#fff" stroke-width="4" />
+<rect x="171" y="80" width="10" height="54" fill="#b0bec5" stroke="#333" stroke-width="1.5" />
+<rect x="171" y="166" width="10" height="54" fill="#b0bec5" stroke="#333" stroke-width="1.5" />
+<text x="400" y="32" font-size="18" text-anchor="middle" fill="#222" font-weight="700">2. Срезать вровень</text>
+<rect x="295" y="60" width="150" height="190" fill="#e0b77a" stroke="#8a6a35" stroke-width="2" />
+<path d="M296 85Q370 77 444 85" fill="none" stroke="#c99a57" stroke-width="1.3" /><path d="M296 110Q370 102 444 110" fill="none" stroke="#c99a57" stroke-width="1.3" /><path d="M296 195Q370 187 444 195" fill="none" stroke="#c99a57" stroke-width="1.3" /><path d="M296 220Q370 212 444 220" fill="none" stroke="#c99a57" stroke-width="1.3" /><path d="M296 240Q370 232 444 240" fill="none" stroke="#c99a57" stroke-width="1.3" />
+<rect x="355" y="134" width="90" height="32" fill="#fff" stroke="#8a6a35" stroke-width="1.3" />
+<path d="M445 135V165" fill="none" stroke="#fff" stroke-width="4" />
+<rect x="446" y="80" width="10" height="54" fill="#b0bec5" stroke="#333" stroke-width="1.5" />
+<rect x="446" y="166" width="10" height="54" fill="#b0bec5" stroke="#333" stroke-width="1.5" />
+<text x="675" y="32" font-size="18" text-anchor="middle" fill="#222" font-weight="700">3. Ввернуть винт</text>
+<rect x="570" y="60" width="150" height="190" fill="#e0b77a" stroke="#8a6a35" stroke-width="2" />
+<path d="M571 85Q645 77 719 85" fill="none" stroke="#c99a57" stroke-width="1.3" /><path d="M571 110Q645 102 719 110" fill="none" stroke="#c99a57" stroke-width="1.3" /><path d="M571 195Q645 187 719 195" fill="none" stroke="#c99a57" stroke-width="1.3" /><path d="M571 220Q645 212 719 220" fill="none" stroke="#c99a57" stroke-width="1.3" /><path d="M571 240Q645 232 719 240" fill="none" stroke="#c99a57" stroke-width="1.3" />
+<rect x="630" y="134" width="90" height="32" fill="#fff" stroke="#8a6a35" stroke-width="1.3" />
+<path d="M720 135V165" fill="none" stroke="#fff" stroke-width="4" />
+<rect x="721" y="80" width="10" height="54" fill="#b0bec5" stroke="#333" stroke-width="1.5" />
+<rect x="721" y="166" width="10" height="54" fill="#b0bec5" stroke="#333" stroke-width="1.5" />
+<rect x="83" y="136" width="130" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" /><rect x="83" y="143" width="130" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" /><rect x="83" y="150" width="130" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" /><rect x="83" y="157" width="130" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" />
+<path d="M200 165V200" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="188" y="216" font-size="15" text-anchor="start" fill="#222">зубочистки</text>
+<rect x="358" y="136" width="87" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" /><rect x="358" y="143" width="87" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" /><rect x="358" y="150" width="87" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" /><rect x="358" y="157" width="87" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" />
+<rect x="462" y="136" width="40" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" /><rect x="462" y="143" width="40" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" /><rect x="462" y="150" width="40" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" /><rect x="462" y="157" width="40" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" />
+<path d="M447 100V200" fill="none" stroke="#c62828" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="462" y="216" font-size="15" text-anchor="start" fill="#222">ножом, потом</text>
+<text x="462" y="235" font-size="15" text-anchor="start" fill="#222">сушить сутки</text>
+<rect x="633" y="136" width="87" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" /><rect x="633" y="143" width="87" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" /><rect x="633" y="150" width="87" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" /><rect x="633" y="157" width="87" height="6.5" fill="#fff3d6" stroke="#b08c4a" stroke-width="1" />
+<path d="M640 150L654 143H722L731 134V166L722 157H654Z" fill="#b0bec5" stroke="#333" stroke-width="1.5" />
+<path d="M658 159L662 141" fill="none" stroke="#333" stroke-width="1.3" /><path d="M666 159L670 141" fill="none" stroke="#333" stroke-width="1.3" /><path d="M674 159L678 141" fill="none" stroke="#333" stroke-width="1.3" /><path d="M682 159L686 141" fill="none" stroke="#333" stroke-width="1.3" /><path d="M690 159L694 141" fill="none" stroke="#333" stroke-width="1.3" /><path d="M698 159L702 141" fill="none" stroke="#333" stroke-width="1.3" /><path d="M706 159L710 141" fill="none" stroke="#333" stroke-width="1.3" /><path d="M714 159L718 141" fill="none" stroke="#333" stroke-width="1.3" />
+<text x="738" y="216" font-size="15" text-anchor="start" fill="#222">держит</text>
+<text x="738" y="235" font-size="15" text-anchor="start" fill="#222">крепко</text>
+<path d="M176 90L200 74" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="203" y="76" font-size="15" text-anchor="start" fill="#222">петля</text>
+<text x="95" y="280" font-size="15" text-anchor="middle" fill="#222">коробка в разрезе</text>
+</svg>

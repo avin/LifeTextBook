@@ -1,0 +1,77 @@
+[
+ {
+  "file": "osmotr-priznaki",
+  "cols": 2,
+  "aspect": 1.3,
+  "panels": [
+   {
+    "src": "commons:Homes in Need (20220129-RD-LSC-0398).jpg",
+    "caption": "Пятна и разводы на потолке: протечка",
+    "crop": [
+     0,
+     0,
+     1,
+     0.62
+    ],
+    "credit": {
+     "title": "Homes in Need (20220129-RD-LSC-0398).jpg",
+     "author": "USDAgov",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Homes_in_Need_(20220129-RD-LSC-0398).jpg"
+    }
+   },
+   {
+    "src": "commons:Mold and Frost by Window (32167220107).jpg",
+    "caption": "Чёрные точки у окна: плесень",
+    "crop": [
+     0.1,
+     0,
+     0.9,
+     1
+    ],
+    "credit": {
+     "title": "Mold and Frost by Window (32167220107).jpg",
+     "author": "Tony Webster from Minneapolis, Minnesota, United States",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Mold_and_Frost_by_Window_(32167220107).jpg"
+    }
+   },
+   {
+    "src": "commons:P6 2014-01-16 Schwelbrand.jpg",
+    "caption": "Следы нагрева в розетке",
+    "crop": [
+     0.1,
+     0.08,
+     0.95,
+     1
+    ],
+    "credit": {
+     "title": "P6 2014-01-16 Schwelbrand.jpg",
+     "author": "Sumpfchiller",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:P6_2014-01-16_Schwelbrand.jpg"
+    }
+   },
+   {
+    "src": "commons:Infested Mattress (11555822213).jpg",
+    "caption": "Чёрные точки у шва матраса: клопы",
+    "crop": [
+     0.22,
+     0.12,
+     1,
+     1
+    ],
+    "credit": {
+     "title": "Infested Mattress (11555822213).jpg",
+     "author": "NY State IPM Program at Cornell University from New York, USA",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Infested_Mattress_(11555822213).jpg"
+    }
+   }
+  ]
+ }
+]

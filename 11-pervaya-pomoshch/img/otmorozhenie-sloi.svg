@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="sans-serif">
+<rect width="900" height="400" fill="#ffffff"/>
+<rect x="30" y="160" width="830" height="80" fill="#f3d9c6" stroke="#8d6e63" stroke-width="2"/>
+<g stroke="#607d8b" stroke-width="2">
+<path d="M190 148 H860 V160 H190 Z M190 240 H860 V252 H190 Z" fill="#cfd8dc"/>
+<path d="M340 100 H860 V148 H340 Z M340 252 H860 V300 H340 Z" fill="#fafafa"/>
+<path d="M500 82 H860 V100 H500 Z M500 300 H860 V318 H500 Z" fill="#80a8a0"/>
+<path d="M670 74 H860 V82 H670 Z M670 318 H860 V326 H670 Z" fill="#90caf9"/>
+</g>
+<g fill="none" stroke="#b0bec5" stroke-width="2">
+<path d="M350 126 q12 -18 24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0"/>
+<path d="M350 276 q12 -18 24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0"/>
+</g>
+<g font-size="20" fill="#222">
+<text x="45" y="207">рука или нога</text>
+<text x="265" y="48" text-anchor="middle">1. Марля</text>
+<text x="420" y="48" text-anchor="middle">2. Вата</text>
+<text x="585" y="48" text-anchor="middle">3. Ткань</text>
+<text x="765" y="48" text-anchor="middle">4. Плёнка</text>
+</g>
+<g stroke="#222" stroke-width="1.5">
+<path d="M265 56 V146 M420 56 V98 M585 56 V80 M765 56 V72" fill="none"/>
+</g>
+<text x="30" y="372" font-size="18" fill="#222">Вид в разрезе. Каждый слой охватывает конечность кругом, самый толстый из них вата.</text>
+</svg>

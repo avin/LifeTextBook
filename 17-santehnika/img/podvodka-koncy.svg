@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 250" font-family="Arial, sans-serif">
+<defs><marker id="g" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00796b"/></marker><marker id="r" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#d5dadd"/><path d="M0 0L12 12M12 0L0 12" stroke="#8a969c" stroke-width="1.6"/></pattern></defs>
+<rect width="780" height="250" fill="#fff"/>
+<text x="190" y="32" font-size="18" text-anchor="middle" fill="#222" font-weight="700">Гайка: на трубу или бачок</text>
+<text x="590" y="32" font-size="18" text-anchor="middle" fill="#222" font-weight="700">Штуцер М10: в смеситель</text>
+<rect x="20" y="113" width="110" height="44" fill="url(#h)" stroke="#333" stroke-width="2" />
+<rect x="130" y="108" width="45" height="54" fill="#e6e9eb" stroke="#333" stroke-width="2" />
+<path d="M175 85H275V185H175Z" fill="#b0bec5" stroke="#333" stroke-width="2" />
+<path d="M175 112H235V98H275M175 158H235V172H275" fill="none" stroke="#333" stroke-width="1.4" />
+<path d="M235 98H275V172H235Z" fill="#fff" stroke="#333" stroke-width="1.4" />
+<path d="M245 98v5M245 172v-5" fill="none" stroke="#333" stroke-width="1.5" /><path d="M254 98v5M254 172v-5" fill="none" stroke="#333" stroke-width="1.5" /><path d="M263 98v5M263 172v-5" fill="none" stroke="#333" stroke-width="1.5" /><path d="M272 98v5M272 172v-5" fill="none" stroke="#333" stroke-width="1.5" />
+<rect x="235" y="103" width="9" height="64" fill="#222" stroke="#333" stroke-width="2" />
+<rect x="175" y="125" width="60" height="20" fill="#fff" stroke="#333" stroke-width="1.2" />
+<path d="M239 167V212" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="239" y="230" font-size="15" text-anchor="middle" fill="#222">резиновая прокладка</text>
+<path d="M262 90L285 70" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="290" y="70" font-size="15" text-anchor="start" fill="#222">резьба внутри</text>
+<rect x="425" y="113" width="110" height="44" fill="url(#h)" stroke="#333" stroke-width="2" />
+<rect x="535" y="108" width="45" height="54" fill="#e6e9eb" stroke="#333" stroke-width="2" />
+<rect x="580" y="113" width="30" height="44" fill="#d9b45b" stroke="#333" stroke-width="2" /><path d="M580 124.9H610M580 145.1H610" fill="none" stroke="#333" stroke-width="1.4" />
+<rect x="610" y="121" width="80" height="28" fill="#e3c477" stroke="#333" stroke-width="2" /><path d="M612.7 149L617.1 121" fill="none" stroke="#9a7a2c" stroke-width="1.8" /><path d="M621.6 149L626.0 121" fill="none" stroke="#9a7a2c" stroke-width="1.8" /><path d="M630.4 149L634.9 121" fill="none" stroke="#9a7a2c" stroke-width="1.8" /><path d="M639.3 149L643.8 121" fill="none" stroke="#9a7a2c" stroke-width="1.8" /><path d="M648.2 149L652.7 121" fill="none" stroke="#9a7a2c" stroke-width="1.8" /><path d="M657.1 149L661.6 121" fill="none" stroke="#9a7a2c" stroke-width="1.8" /><path d="M666.0 149L670.4 121" fill="none" stroke="#9a7a2c" stroke-width="1.8" /><path d="M674.9 149L679.3 121" fill="none" stroke="#9a7a2c" stroke-width="1.8" /><path d="M683.8 149L688.2 121" fill="none" stroke="#9a7a2c" stroke-width="1.8" />
+<rect x="612" y="116" width="9" height="38" fill="#222" stroke="#333" stroke-width="2" rx="4"/>
+<path d="M616 154V212" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="616" y="230" font-size="15" text-anchor="middle" fill="#222">резиновое кольцо</text>
+<path d="M665 121V80" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="665" y="72" font-size="15" text-anchor="middle" fill="#222">резьба снаружи</text>
+<path d="M557 162V188" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="530" y="204" font-size="15" text-anchor="middle" fill="#222">гильза</text>
+</svg>

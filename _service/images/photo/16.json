@@ -1,0 +1,65 @@
+[
+ {
+  "file": "uzo-knopka",
+  "src": "commons:Fischalter.jpg",
+  "credit": {
+   "title": "Fischalter.jpg",
+   "author": "Kirschblut at German Wikipedia",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Fischalter.jpg"
+  }
+ },
+ {
+  "file": "peregrev",
+  "src": "commons:P6 2014-01-16 Schwelbrand.jpg",
+  "credit": {
+   "title": "P6 2014-01-16 Schwelbrand.jpg",
+   "author": "Sumpfchiller",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:P6_2014-01-16_Schwelbrand.jpg"
+  }
+ },
+ {
+  "file": "probki",
+  "src": "commons:Bezpiecznik automatyczny.jpg",
+  "credit": {
+   "title": "Bezpiecznik automatyczny.jpg",
+   "author": "Koefbac",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bezpiecznik_automatyczny.jpg"
+  }
+ },
+ {
+  "file": "pribory",
+  "cols": 2,
+  "aspect": 1.33,
+  "panels": [
+   {
+    "src": "commons:Duspol combi.jpg",
+    "caption": "двухполюсный указатель",
+    "credit": {
+     "title": "Duspol combi.jpg",
+     "author": "Rotkaeppchen68",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Duspol_combi.jpg"
+    }
+   },
+   {
+    "src": "commons:Screwdriver test light.jpg",
+    "caption": "индикаторная отвёртка",
+    "fit": true,
+    "credit": {
+     "title": "Screwdriver test light.jpg",
+     "author": "August Geyler",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Screwdriver_test_light.jpg"
+    }
+   }
+  ]
+ }
+]

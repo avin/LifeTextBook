@@ -1,0 +1,293 @@
+[
+ {
+  "file": "nozh-hvat",
+  "src": "commons:Pinchgrip.jpg",
+  "credit": {
+   "title": "Pinchgrip.jpg",
+   "author": "Arntor",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pinchgrip.jpg"
+  }
+ },
+ {
+  "file": "plamya",
+  "panels": [
+   {
+    "src": "commons:Gas oven flame.jpg",
+    "caption": "Нормальное: ровное голубое",
+    "crop": [
+     0.22,
+     0.0,
+     0.82,
+     1
+    ],
+    "credit": {
+     "title": "Gas oven flame.jpg",
+     "author": "Billjones94",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Gas_oven_flame.jpg"
+    }
+   },
+   {
+    "src": "commons:Gas stove burner flame.jpg",
+    "caption": "Жёлтые языки: плиту выключить",
+    "crop": [
+     0.17,
+     0,
+     0.8,
+     1
+    ],
+    "credit": {
+     "title": "Gas stove burner flame.jpg",
+     "author": "Lisafern",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Gas_stove_burner_flame.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "file": "shchup-kurica",
+  "src": "commons:Proper Food Safety Behaviors-Appliences and Thermometers (20120106-OC-AMW-0080).jpg",
+  "credit": {
+   "title": "Proper Food Safety Behaviors-Appliences and Thermometers (20120106-OC-AMW-0080).jpg",
+   "author": "USDAgov",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Proper_Food_Safety_Behaviors-Appliences_and_Thermometers_(20120106-OC-AMW-0080).jpg"
+  }
+ },
+ {
+  "file": "kartofel-zelyonyj",
+  "panels": [
+   {
+    "src": "commons:Groene aardappels 'Doré' (Solanum tuberosum 'Doré').jpg",
+    "caption": "Позеленевшие клубни",
+    "credit": {
+     "title": "Groene aardappels 'Doré' (Solanum tuberosum 'Doré').jpg",
+     "author": "не указан",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "page": "https://commons.wikimedia.org/wiki/File:Groene_aardappels_%27Dor%C3%A9%27_(Solanum_tuberosum_%27Dor%C3%A9%27).jpg"
+    },
+    "crop": [
+     0.07,
+     0.2,
+     0.68,
+     0.8
+    ]
+   },
+   {
+    "src": "commons:Potato sprouts.jpg",
+    "caption": "Сильно проросший",
+    "credit": {
+     "title": "Potato sprouts.jpg",
+     "author": "не указан",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Potato_sprouts.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "file": "ryba-gotovnost",
+  "panels": [
+   {
+    "src": "commons:Halibut and salmon fillets.jpg",
+    "caption": "Сырая: влажная, полупрозрачная",
+    "crop": [
+     0,
+     0,
+     1,
+     0.8
+    ],
+    "credit": {
+     "title": "Halibut and salmon fillets.jpg",
+     "author": "gran",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Halibut_and_salmon_fillets.jpg"
+    }
+   },
+   {
+    "src": "commons:Baked fillet with asparagous.JPG",
+    "caption": "Готовая: матовая, слоится",
+    "crop": [
+     0,
+     0,
+     0.75,
+     0.7
+    ],
+    "credit": {
+     "title": "Baked fillet with asparagous.JPG",
+     "author": "gran",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Baked_fillet_with_asparagous.JPG"
+    }
+   }
+  ]
+ },
+ {
+  "file": "oladya-puzyri",
+  "src": "commons:2020-08-08 21 06 09 Blueberry pancake batter a few minutes after being poured on a hot pan in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
+  "credit": {
+   "title": "2020-08-08 21 06 09 Blueberry pancake batter a few minutes after being poured on a hot pan in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
+   "author": "Famartin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2020-08-08_21_06_09_Blueberry_pancake_batter_a_few_minutes_after_being_poured_on_a_hot_pan_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg"
+  }
+ },
+ {
+  "file": "testo-zames",
+  "aspect": 1,
+  "panels": [
+   {
+    "src": "commons:Kneading bread by hand.jpg",
+    "caption": "1. Прижать и сложить",
+    "crop": [
+     0,
+     0.1,
+     0.62,
+     0.85
+    ],
+    "credit": {
+     "title": "Kneading bread by hand.jpg",
+     "author": "Anna.Massini",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kneading_bread_by_hand.jpg"
+    }
+   },
+   {
+    "src": "commons:Kneading.jpg",
+    "caption": "2. Толкнуть ладонью от себя",
+    "credit": {
+     "title": "Kneading.jpg",
+     "author": "Anonymous friend of ElinorD",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Kneading.jpg"
+    }
+   },
+   {
+    "src": "commons:Windowpane test of bread dough.tiff",
+    "caption": "3. Готово: тянется плёнкой",
+    "crop": [
+     0.15,
+     0,
+     0.85,
+     1
+    ],
+    "credit": {
+     "title": "Windowpane test of bread dough.tiff",
+     "author": "Klaklaklak",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Windowpane_test_of_bread_dough.tiff"
+    }
+   }
+  ]
+ },
+ {
+  "file": "posuda-materialy",
+  "cols": 2,
+  "panels": [
+   {
+    "src": "commons:Teflon frying pan.JPG",
+    "caption": "Антипригарная, покрытие слезло",
+    "credit": {
+     "title": "Teflon frying pan.JPG",
+     "author": "Pogrebnoj-Alexandroff",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Teflon_frying_pan.JPG"
+    }
+   },
+   {
+    "src": "commons:Pfanne (Edelstahl).jpg",
+    "caption": "Нержавейка",
+    "credit": {
+     "title": "Pfanne (Edelstahl).jpg",
+     "author": "не указан",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Pfanne_(Edelstahl).jpg"
+    }
+   },
+   {
+    "src": "commons:Hoyang-Polaris frying pan.jpg",
+    "caption": "Чугун",
+    "crop": [
+     0.2,
+     0.2,
+     1,
+     0.95
+    ],
+    "credit": {
+     "title": "Hoyang-Polaris frying pan.jpg",
+     "author": "Qenneth",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Hoyang-Polaris_frying_pan.jpg"
+    }
+   },
+   {
+    "src": "commons:Cooking pot kockum.JPG",
+    "caption": "Эмаль",
+    "crop": [
+     0.12,
+     0.2,
+     0.95,
+     0.95
+    ],
+    "credit": {
+     "title": "Cooking pot kockum.JPG",
+     "author": "No machine-readable author provided. Viktorvoigt assumed (based on copyright claims).",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Cooking_pot_kockum.JPG"
+    }
+   }
+  ],
+  "aspect": 1.4
+ },
+ {
+  "file": "luk-stadii",
+  "panels": [
+   {
+    "src": "commons:Chopped Onions.JPG",
+    "caption": "Сырой: белый, плотный",
+    "crop": [
+     0,
+     0,
+     0.92,
+     1
+    ],
+    "credit": {
+     "title": "Chopped Onions.JPG",
+     "author": "DrCruse",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Chopped_Onions.JPG"
+    }
+   },
+   {
+    "src": "commons:Caramelizing onions.jpg",
+    "caption": "Прозрачный и мягкий",
+    "credit": {
+     "title": "Caramelizing onions.jpg",
+     "author": "ccbarr",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Caramelizing_onions.jpg"
+    }
+   }
+  ]
+ }
+]

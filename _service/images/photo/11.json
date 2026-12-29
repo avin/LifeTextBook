@@ -1,0 +1,456 @@
+[
+ {
+  "file": "slr-ladoni",
+  "src": "commons:CPR Adult Chest Compression Heart.png",
+  "crop": [
+   0,
+   0,
+   1,
+   0.8
+  ],
+  "credit": {
+   "title": "CPR Adult Chest Compression Heart.png",
+   "author": "BruceBlaus",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CPR_Adult_Chest_Compression_Heart.png"
+  }
+ },
+ {
+  "file": "slr-poza",
+  "src": "commons:CPR Adult Chest Compression 2.png",
+  "crop": [
+   0.1,
+   0,
+   0.87,
+   0.855
+  ],
+  "credit": {
+   "title": "CPR Adult Chest Compression 2.png",
+   "author": "BruceBlaus",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CPR_Adult_Chest_Compression_2.png"
+  }
+ },
+ {
+  "file": "slr-vdoh",
+  "src": "commons:Insulfation.jpg",
+  "credit": {
+   "title": "Insulfation.jpg",
+   "author": "не указан",
+   "license": "CC BY-SA 3.0 fr",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Insulfation.jpg"
+  }
+ },
+ {
+  "file": "proverka-dyhaniya",
+  "src": "commons:CPR Child Look Listen & Feel.png",
+  "crop": [
+   0.1,
+   0,
+   0.93,
+   0.76
+  ],
+  "credit": {
+   "title": "CPR Child Look Listen & Feel.png",
+   "author": "BruceBlaus",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CPR_Child_Look_Listen_%26_Feel.png"
+  }
+ },
+ {
+  "file": "povorot-na-bok",
+  "src": "commons:Восстановительная поза, шаг 3.jpg",
+  "crop": [
+   0.1,
+   0.36,
+   0.86,
+   0.88
+  ],
+  "credit": {
+   "title": "Восстановительная поза, шаг 3.jpg",
+   "author": "Anastasiya Lvova",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D1%81%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE%D0%B7%D0%B0,_%D1%88%D0%B0%D0%B3_3.jpg"
+  }
+ },
+ {
+  "file": "slr-mladenec",
+  "src": "commons:CPR Infant Chest Compression.png",
+  "crop": [
+   0,
+   0,
+   0.88,
+   0.9
+  ],
+  "credit": {
+   "title": "CPR Infant Chest Compression.png",
+   "author": "BruceBlaus",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CPR_Infant_Chest_Compression.png"
+  }
+ },
+ {
+  "file": "mladenec-vdoh",
+  "src": "commons:CPR Infant Mouth To Nose.png",
+  "crop": [
+   0.1,
+   0,
+   0.93,
+   0.8
+  ],
+  "credit": {
+   "title": "CPR Infant Mouth To Nose.png",
+   "author": "BruceBlaus",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CPR_Infant_Mouth_To_Nose.png"
+  }
+ },
+ {
+  "file": "elektrody",
+  "src": "commons:Aed-electrode-placement.png",
+  "crop": [
+   0.2,
+   0,
+   0.85,
+   1
+  ],
+  "credit": {
+   "title": "Aed-electrode-placement.png",
+   "author": "Baedr-9439",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Aed-electrode-placement.png"
+  }
+ },
+ {
+  "file": "udushe-vzroslyj",
+  "aspect": 0.95,
+  "panels": [
+   {
+    "src": "commons:Back blows (back slaps) against choking for adult people.jpg",
+    "caption": "5 ударов между лопатками",
+    "fit": true,
+    "credit": {
+     "title": "Back blows (back slaps) against choking for adult people.jpg",
+     "author": "Trakotako",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Back_blows_(back_slaps)_against_choking_for_adult_people.jpg"
+    }
+   },
+   {
+    "src": "commons:Abdominal thrusts.jpg",
+    "caption": "5 толчков внутрь и вверх",
+    "fit": true,
+    "credit": {
+     "title": "Abdominal thrusts.jpg",
+     "author": "US ARMY MEDICAL DEPARTMENT CENTER AND SCHOOL FORT SAM HOUSTON, TEXAS 78234-6100",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Abdominal_thrusts.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "file": "udushe-beremennaya",
+  "src": "commons:Chest thrusts against choking.jpg",
+  "credit": {
+   "title": "Chest thrusts against choking.jpg",
+   "author": "US ARMY MEDICAL DEPARTMENT CENTER AND SCHOOL FORT SAM HOUSTON, TEXAS 78234-6100",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Chest_thrusts_against_choking.jpg"
+  }
+ },
+ {
+  "file": "udushe-mladenec",
+  "aspect": 1.5,
+  "panels": [
+   {
+    "src": "commons:Heimlich Infant.png",
+    "crop": [
+     0.02,
+     0,
+     0.47,
+     0.62
+    ],
+    "caption": "5 ударов между лопатками",
+    "fit": true,
+    "credit": {
+     "title": "Heimlich Infant.png",
+     "author": "BruceBlaus",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Heimlich_Infant.png"
+    }
+   },
+   {
+    "src": "commons:Heimlich Infant.png",
+    "crop": [
+     0.53,
+     0,
+     0.98,
+     0.62
+    ],
+    "caption": "5 нажатий в центр груди",
+    "fit": true,
+    "credit": {
+     "title": "Heimlich Infant.png",
+     "author": "BruceBlaus",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Heimlich_Infant.png"
+    }
+   }
+  ]
+ },
+ {
+  "file": "vynos",
+  "src": "commons:Rautek-maneuver.png",
+  "crop": [
+   0.22,
+   0,
+   0.78,
+   1
+  ],
+  "credit": {
+   "title": "Rautek-maneuver.png",
+   "author": "Baedr-9439",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Rautek-maneuver.png"
+  }
+ },
+ {
+  "file": "nos-zazhat",
+  "src": "commons:BleedingNose.jpg",
+  "credit": {
+   "title": "BleedingNose.jpg",
+   "author": "TenarAiuola",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:BleedingNose.jpg"
+  }
+ },
+ {
+  "file": "insult",
+  "aspect": 1,
+  "panels": [
+   {
+    "src": "commons:Normal-face-no-droop.jpg",
+    "caption": "Лицо симметрично",
+    "credit": {
+     "title": "Normal-face-no-droop.jpg",
+     "author": "Another-anon-artist-234",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Normal-face-no-droop.jpg"
+    }
+   },
+   {
+    "src": "commons:Stroke-facial-droop.jpg",
+    "caption": "Угол рта опущен: признак инсульта",
+    "credit": {
+     "title": "Stroke-facial-droop.jpg",
+     "author": "Another-anon-artist-234",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Stroke-facial-droop.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "file": "kleshch",
+  "aspect": 1.1,
+  "panels": [
+   {
+    "src": "commons:Tickremoval.svg",
+    "crop": [
+     0,
+     0,
+     0.457,
+     1
+    ],
+    "caption": "1. Захватить у самой кожи",
+    "fit": true,
+    "credit": {
+     "title": "Tickremoval.svg",
+     "author": "Original: Doc James Vector: Pixelsquid",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Tickremoval.svg"
+    }
+   },
+   {
+    "src": "commons:Tickremoval.svg",
+    "crop": [
+     0.5,
+     0,
+     1,
+     1
+    ],
+    "caption": "2. Ровно тянуть вверх",
+    "fit": true,
+    "credit": {
+     "title": "Tickremoval.svg",
+     "author": "Original: Doc James Vector: Pixelsquid",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Tickremoval.svg"
+    }
+   }
+  ]
+ },
+ {
+  "file": "kosynka",
+  "aspect": 0.83,
+  "cols": 2,
+  "panels": [
+   {
+    "src": "commons:Sling-and-swathe.svg",
+    "crop": [
+     0,
+     0,
+     0.5,
+     0.5
+    ],
+    "caption": "1. Платок под согнутую руку",
+    "fit": true,
+    "credit": {
+     "title": "Sling-and-swathe.svg",
+     "author": "Baedr-9439",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Sling-and-swathe.svg"
+    }
+   },
+   {
+    "src": "commons:Sling-and-swathe.svg",
+    "crop": [
+     0.5,
+     0,
+     1,
+     0.5
+    ],
+    "caption": "2. Нижний угол поднять к шее",
+    "fit": true,
+    "credit": {
+     "title": "Sling-and-swathe.svg",
+     "author": "Baedr-9439",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Sling-and-swathe.svg"
+    }
+   },
+   {
+    "src": "commons:Sling-and-swathe.svg",
+    "crop": [
+     0,
+     0.53,
+     0.5,
+     1
+    ],
+    "caption": "3. Связать концы сзади",
+    "fit": true,
+    "credit": {
+     "title": "Sling-and-swathe.svg",
+     "author": "Baedr-9439",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Sling-and-swathe.svg"
+    }
+   },
+   {
+    "src": "commons:Sling-and-swathe.svg",
+    "crop": [
+     0.5,
+     0.5,
+     1,
+     1
+    ],
+    "caption": "4. Примотать руку к туловищу",
+    "fit": true,
+    "credit": {
+     "title": "Sling-and-swathe.svg",
+     "author": "Baedr-9439",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Sling-and-swathe.svg"
+    }
+   }
+  ]
+ },
+ {
+  "file": "turniket",
+  "src": "commons:Tourniquet.png",
+  "crop": [
+   0.2,
+   0,
+   0.8,
+   1
+  ],
+  "credit": {
+   "title": "Tourniquet.png",
+   "author": "Baedr-9439",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Tourniquet.png"
+  }
+ },
+ {
+  "file": "aptechka",
+  "aspect": 1.4,
+  "cols": 3,
+  "panels": [
+   {
+    "src": "commons:Beatmungsfolie LifeKey AMBU ausgepackt Helferseite.JPG",
+    "caption": "«Рот-Устройство-Рот»",
+    "credit": {
+     "title": "Beatmungsfolie LifeKey AMBU ausgepackt Helferseite.JPG",
+     "author": "A02150",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Beatmungsfolie_LifeKey_AMBU_ausgepackt_Helferseite.JPG"
+    }
+   },
+   {
+    "src": "commons:Emergency blanket 20110709.jpg",
+    "caption": "Покрывало в упаковке",
+    "credit": {
+     "title": "Emergency blanket 20110709.jpg",
+     "author": "Tobosha",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Emergency_blanket_20110709.jpg"
+    }
+   },
+   {
+    "src": "commons:Aa trauma shears.jpg",
+    "crop": [
+     0.19,
+     0,
+     0.75,
+     0.68
+    ],
+    "caption": "Ножницы с тупым концом",
+    "fit": true,
+    "credit": {
+     "title": "Aa trauma shears.jpg",
+     "author": "Anthony Appleyard at English Wikipedia",
+     "license": "Public domain",
+     "license_url": "",
+     "page": "https://commons.wikimedia.org/wiki/File:Aa_trauma_shears.jpg"
+    }
+   }
+  ]
+ }
+]

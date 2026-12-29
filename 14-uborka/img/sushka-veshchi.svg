@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 292" font-family="Arial, Helvetica, sans-serif"><rect width="760" height="292" fill="#fff"/>
+<path d="M20,40 H470" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M120,58 Q120,34 128,34 Q138,36 132,46 L125,54 V62" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M100,66 L66,82 L38,196 L62,202 L80,130 V226 H170 V130 L188,202 L212,196 L184,82 L150,66 Z" fill="#c9d9ee" stroke="#5b7fa8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M100,66 Q125,52 150,66 L156,80 L132,94 L125,80 L118,94 L94,80 Z" fill="#fff" stroke="#5b7fa8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M125,84 V226" fill="none" stroke="#5b7fa8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="125" cy="100" r="3.5" fill="#fff" stroke="#5b7fa8"/><circle cx="125" cy="130" r="3.5" fill="#fff" stroke="#5b7fa8"/><circle cx="125" cy="160" r="3.5" fill="#fff" stroke="#5b7fa8"/><circle cx="125" cy="190" r="3.5" fill="#fff" stroke="#5b7fa8"/><circle cx="125" cy="215" r="3.5" fill="#fff" stroke="#5b7fa8"/><path d="M328,48 H412 L424,228 H380 L370,110 L360,228 H316 Z" fill="#6f8fb5" stroke="#3c5878" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M327,62 H413 M370,62 V110" fill="none" stroke="#3c5878" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="334" y="28" width="8" height="30" rx="2" fill="#e2b866" stroke="#8a7350"/><rect x="398" y="28" width="8" height="30" rx="2" fill="#e2b866" stroke="#8a7350"/><rect x="530" y="62" width="200" height="150" rx="6" fill="#fff" stroke="#555" stroke-width="2"/><path d="M538,70 V204 M722,70 V204" fill="none" stroke="#aaa" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4"/>
+<g transform="translate(630,80) scale(1)"><path d="M-22,0 L-46,10 L-74,96 L-54,103 L-38,60 V112 H38 V60 L54,103 L74,96 L46,10 L22,0 Q0,16 -22,0 Z" fill="#d9c3a0" stroke="#8a7350" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-22,0 Q0,16 22,0 M-28,2 Q0,24 28,2 M-38,104 H38 M-71,88 L-51,95 M71,88 L51,95 M-38,60 L-36,34 M38,60 L36,34" fill="none" stroke="#8a7350" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="125" y="256" font-size="16" text-anchor="middle" font-weight="700" fill="#222">Рубашка</text>
+<text x="125" y="276" font-size="14" text-anchor="middle" font-weight="400" fill="#222">на плечиках</text>
+<text x="370" y="256" font-size="16" text-anchor="middle" font-weight="700" fill="#222">Джинсы</text>
+<text x="370" y="276" font-size="14" text-anchor="middle" font-weight="400" fill="#222">прищепки за пояс</text>
+<text x="630" y="256" font-size="16" text-anchor="middle" font-weight="700" fill="#222">Свитер</text>
+<text x="630" y="276" font-size="14" text-anchor="middle" font-weight="400" fill="#222">лёжа на полотенце</text>
+</svg>

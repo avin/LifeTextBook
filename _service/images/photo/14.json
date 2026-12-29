@@ -1,0 +1,199 @@
+[
+ {
+  "file": "vrediteli",
+  "cols": 2,
+  "aspect": 1.35,
+  "panels": [
+   {
+    "src": "commons:Blatella germanica 1.jpg",
+    "caption": "Таракан",
+    "crop": [
+     0.05,
+     0.05,
+     1,
+     0.85
+    ],
+    "credit": {
+     "title": "Blatella germanica 1.jpg",
+     "author": "Bagous",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Blatella_germanica_1.jpg"
+    }
+   },
+   {
+    "src": "commons:Adult Female Bed Bug - Cimex lectularius - Bug length approximately 5 mm.jpg",
+    "caption": "Клоп",
+    "crop": [
+     0.0,
+     0.08,
+     1,
+     0.98
+    ],
+    "fit": true,
+    "credit": {
+     "title": "Adult Female Bed Bug - Cimex lectularius - Bug length approximately 5 mm.jpg",
+     "author": "Gilles San Martin from Namur, Belgium",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Adult_Female_Bed_Bug_-_Cimex_lectularius_-_Bug_length_approximately_5_mm.jpg"
+    }
+   },
+   {
+    "src": "commons:Plodia interpunctella adult FV2.jpg",
+    "caption": "Пищевая моль",
+    "crop": [
+     0.05,
+     0.1,
+     0.95,
+     0.85
+    ],
+    "credit": {
+     "title": "Plodia interpunctella adult FV2.jpg",
+     "author": "Fvukajlovic",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Plodia_interpunctella_adult_FV2.jpg"
+    }
+   },
+   {
+    "src": "commons:Draufsicht Motte auf Tapete 2020 01.jpg",
+    "caption": "Платяная моль",
+    "crop": [
+     0.12,
+     0.0,
+     0.88,
+     1
+    ],
+    "credit": {
+     "title": "Draufsicht Motte auf Tapete 2020 01.jpg",
+     "author": "VSchagow",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Draufsicht_Motte_auf_Tapete_2020_01.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "file": "rtut",
+  "src": "commons:Mercury escaped.jpg",
+  "credit": {
+   "title": "Mercury escaped.jpg",
+   "author": "Tavo Romann",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercury_escaped.jpg"
+  }
+ },
+ {
+  "file": "nalyot",
+  "cols": 2,
+  "aspect": 1.2,
+  "panels": [
+   {
+    "src": "commons:Macchie di calcare.jpg",
+    "caption": "Белёсые пятна на хроме",
+    "crop": [
+     0,
+     0.35,
+     1,
+     0.98
+    ],
+    "credit": {
+     "title": "Macchie di calcare.jpg",
+     "author": "AGeremia",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Macchie_di_calcare.jpg"
+    }
+   },
+   {
+    "src": "commons:Hard Water Calcification.jpg",
+    "caption": "Корка на изливе крана",
+    "crop": [
+     0.12,
+     0,
+     0.85,
+     1
+    ],
+    "credit": {
+     "title": "Hard Water Calcification.jpg",
+     "author": "Bbypnda",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Hard_Water_Calcification.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "file": "obuv",
+  "cols": 2,
+  "aspect": 1.35,
+  "panels": [
+   {
+    "src": "commons:Kiwi with brush.jpg",
+    "caption": "Гладкая кожа: крем и щётка",
+    "credit": {
+     "title": "Kiwi with brush.jpg",
+     "author": "Petaholmes",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "page": "https://commons.wikimedia.org/wiki/File:Kiwi_with_brush.jpg"
+    }
+   },
+   {
+    "src": "commons:Crockett & Jones suede oxford shoes on display in a store September 2022.jpg",
+    "caption": "Замша: только сухая чистка",
+    "crop": [
+     0,
+     0.25,
+     1,
+     0.85
+    ],
+    "credit": {
+     "title": "Crockett & Jones suede oxford shoes on display in a store September 2022.jpg",
+     "author": "Nick-D",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Crockett_%26_Jones_suede_oxford_shoes_on_display_in_a_store_September_2022.jpg"
+    }
+   },
+   {
+    "src": "commons:Black patent leather Mary Jane shoes on display (20220403185543).jpg",
+    "caption": "Лак: мягкая ткань",
+    "crop": [
+     0.08,
+     0.08,
+     0.92,
+     0.95
+    ],
+    "credit": {
+     "title": "Black patent leather Mary Jane shoes on display (20220403185543).jpg",
+     "author": "N509FZ",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Black_patent_leather_Mary_Jane_shoes_on_display_(20220403185543).jpg"
+    }
+   },
+   {
+    "src": "commons:FORUS Red Line EVOGHOST 1.1.jpg",
+    "caption": "Сетка: мыльная вода",
+    "crop": [
+     0,
+     0.1,
+     1,
+     0.95
+    ],
+    "credit": {
+     "title": "FORUS Red Line EVOGHOST 1.1.jpg",
+     "author": "Saiburi",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:FORUS_Red_Line_EVOGHOST_1.1.jpg"
+    }
+   }
+  ]
+ }
+]

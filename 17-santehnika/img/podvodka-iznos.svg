@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 350" font-family="Arial, sans-serif">
+<defs><marker id="g" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00796b"/></marker><marker id="r" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#d5dadd"/><path d="M0 0L12 12M12 0L0 12" stroke="#8a969c" stroke-width="1.6"/></pattern></defs>
+<rect width="780" height="350" fill="#fff"/>
+<text x="195" y="36" font-size="17" text-anchor="middle" fill="#222" font-weight="700">Ржавчина и торчащие проволочки</text>
+<text x="585" y="36" font-size="17" text-anchor="middle" fill="#222" font-weight="700">Вздутие</text>
+<text x="195" y="201" font-size="17" text-anchor="middle" fill="#222" font-weight="700">Залом</text>
+<text x="585" y="201" font-size="17" text-anchor="middle" fill="#222" font-weight="700">Капли у гильзы</text>
+<rect x="30" y="80" width="330" height="34" fill="url(#h)" stroke="#333" stroke-width="2" />
+<ellipse cx="150" cy="96" rx="22" ry="11" fill="#b5651d" fill-opacity=".65"/>
+<ellipse cx="190" cy="104" rx="16" ry="8" fill="#b5651d" fill-opacity=".65"/>
+<ellipse cx="225" cy="90" rx="18" ry="8" fill="#b5651d" fill-opacity=".65"/>
+<path d="M160 80L150 60M172 81L180 58M200 80L214 62M215 114L222 132M180 114L170 130" fill="none" stroke="#666" stroke-width="2.2" />
+<path d="M420 80H545Q590 54 635 80H750V114H635Q590 140 545 114H420Z" fill="url(#h)" stroke="#333" stroke-width="2" />
+<path d="M30 236H190L220 300L190 236" fill="none" stroke="none" stroke-width="0" />
+<path d="M30 238H188L240 330H200L166 272H30Z" fill="url(#h)" stroke="#333" stroke-width="2" />
+<path d="M166 272L188 238" fill="none" stroke="#c62828" stroke-width="3" />
+<path d="M192 238L225 232" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="230" y="238" font-size="15" text-anchor="start" fill="#222">острый угол</text>
+<rect x="420" y="250" width="200" height="34" fill="url(#h)" stroke="#333" stroke-width="2" />
+<rect x="620" y="245" width="50" height="44" fill="#e6e9eb" stroke="#333" stroke-width="2" />
+<rect x="670" y="235" width="55" height="64" fill="#b0bec5" stroke="#333" stroke-width="2" /><path d="M670 252.3H725M670 281.7H725" fill="none" stroke="#333" stroke-width="1.4" />
+<path d="M628 245V289M660 245V289" fill="none" stroke="#888" stroke-width="1.3" />
+<path d="M645 291.0Q652.7 302.0 651.6 306.4A6.9 6.9 0 1 1 638.4 306.4Q637.3 302.0 645 291.0Z" fill="#4da3e0" stroke="#1565c0" stroke-width="1" />
+<path d="M645 322.0Q650.6 330.0 649.8 333.2A5.0 5.0 0 1 1 640.2 333.2Q639.4 330.0 645 322.0Z" fill="#4da3e0" stroke="#1565c0" stroke-width="1" />
+</svg>

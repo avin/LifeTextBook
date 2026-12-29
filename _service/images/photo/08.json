@@ -1,0 +1,43 @@
+[
+ {
+  "file": "korobka-povrezhdena",
+  "cols": 2,
+  "aspect": 1.25,
+  "panels": [
+   {
+    "src": "commons:Damaged fragile parcel delivered to doorstep.jpg",
+    "caption": "Коробку сдавили",
+    "crop": [
+     0.1,
+     0.1,
+     0.85,
+     0.95
+    ],
+    "credit": {
+     "title": "Damaged fragile parcel delivered to doorstep.jpg",
+     "author": "Meanwell Packaging",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Damaged_fragile_parcel_delivered_to_doorstep.jpg"
+    }
+   },
+   {
+    "src": "commons:Damaged FedEx Box - Corner Smashed In Cardboard Shipping Container (53371562280).jpg",
+    "caption": "Угол разбит, картон порван",
+    "crop": [
+     0.42,
+     0.7,
+     0.92,
+     1.0
+    ],
+    "credit": {
+     "title": "Damaged FedEx Box - Corner Smashed In Cardboard Shipping Container (53371562280).jpg",
+     "author": "Tony Webster",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Damaged_FedEx_Box_-_Corner_Smashed_In_Cardboard_Shipping_Container_(53371562280).jpg"
+    }
+   }
+  ]
+ }
+]

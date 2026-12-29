@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 360" font-family="Arial, sans-serif">
+<defs><marker id="g" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00796b"/></marker><marker id="r" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker></defs>
+<rect width="780" height="360" fill="#fff"/>
+<text x="195" y="32" font-size="17" text-anchor="middle" fill="#222" font-weight="700">1. Гребни на стене, слой на плитке</text>
+<text x="590" y="32" font-size="17" text-anchor="middle" fill="#222" font-weight="700">2. Прижать, слегка двигая</text>
+<rect x="30" y="60" width="60" height="220" fill="#ddd6c9" stroke="#333" stroke-width="2" />
+<path d="M90 68H112V78H90Z" fill="#a9a49a" stroke="#555" stroke-width="1.2" /><path d="M90 88H112V98H90Z" fill="#a9a49a" stroke="#555" stroke-width="1.2" /><path d="M90 108H112V118H90Z" fill="#a9a49a" stroke="#555" stroke-width="1.2" /><path d="M90 128H112V138H90Z" fill="#a9a49a" stroke="#555" stroke-width="1.2" /><path d="M90 148H112V158H90Z" fill="#a9a49a" stroke="#555" stroke-width="1.2" /><path d="M90 168H112V178H90Z" fill="#a9a49a" stroke="#555" stroke-width="1.2" /><path d="M90 188H112V198H90Z" fill="#a9a49a" stroke="#555" stroke-width="1.2" /><path d="M90 208H112V218H90Z" fill="#a9a49a" stroke="#555" stroke-width="1.2" /><path d="M90 228H112V238H90Z" fill="#a9a49a" stroke="#555" stroke-width="1.2" /><path d="M90 248H112V258H90Z" fill="#a9a49a" stroke="#555" stroke-width="1.2" /><path d="M90 268H112V278H90Z" fill="#a9a49a" stroke="#555" stroke-width="1.2" />
+<rect x="90" y="60" width="4" height="220" fill="#a9a49a" stroke="none" stroke-width="0" />
+<rect x="205" y="60" width="8" height="220" fill="#a9a49a" stroke="#555" stroke-width="1" />
+<rect x="213" y="60" width="20" height="220" fill="#fff" stroke="#333" stroke-width="2" />
+<path d="M190 170H130" fill="none" stroke="#00796b" stroke-width="4" marker-end="url(#g)"/>
+<text x="60" y="175" font-size="15" text-anchor="middle" fill="#222">стена</text>
+<path d="M112 233L145 296" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="150" y="310" font-size="15" text-anchor="middle" fill="#222">гребни клея</text>
+<path d="M209 100L262 85" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="266" y="90" font-size="15" text-anchor="start" fill="#222">тонкий слой</text>
+<path d="M224 150H262" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="266" y="155" font-size="15" text-anchor="start" fill="#222">плитка</text>
+<rect x="445" y="60" width="60" height="220" fill="#ddd6c9" stroke="#333" stroke-width="2" />
+<rect x="505" y="60" width="15" height="220" fill="#a9a49a" stroke="#555" stroke-width="1.2" />
+<rect x="520" y="60" width="20" height="220" fill="#fff" stroke="#333" stroke-width="2" />
+<path d="M560 130V210" fill="none" stroke="#00796b" stroke-width="4" marker-end="url(#g)"/>
+<path d="M560 210V130" fill="none" stroke="#00796b" stroke-width="4" marker-end="url(#g)"/>
+<text x="475" y="175" font-size="15" text-anchor="middle" fill="#222">стена</text>
+<path d="M512 250L575 262" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="580" y="255" font-size="15" text-anchor="start" fill="#222">гребни смялись,</text>
+<text x="580" y="274" font-size="15" text-anchor="start" fill="#222">пустот нет</text>
+<text x="390" y="345" font-size="15" text-anchor="middle" fill="#555">Стена в разрезе, вид сверху. Гребни делает зубчатая сторона шпателя.</text>
+</svg>

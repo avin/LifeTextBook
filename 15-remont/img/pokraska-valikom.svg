@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 365" font-family="Arial, sans-serif">
+<defs><marker id="g" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00796b"/></marker><marker id="r" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker></defs>
+<rect width="800" height="365" fill="#fff"/>
+<text x="130" y="32" font-size="18" text-anchor="middle" fill="#222" font-weight="700">1. Зигзаг</text>
+<rect x="20" y="50" width="220" height="260" fill="#f1eee6" stroke="#777" stroke-width="1.5" />
+<rect x="21" y="51" width="70" height="258" fill="#7fb8b0" stroke="none" stroke-width="0" />
+<text x="400" y="32" font-size="18" text-anchor="middle" fill="#222" font-weight="700">2. Растушевать</text>
+<rect x="290" y="50" width="220" height="260" fill="#f1eee6" stroke="#777" stroke-width="1.5" />
+<rect x="291" y="51" width="70" height="258" fill="#7fb8b0" stroke="none" stroke-width="0" />
+<text x="670" y="32" font-size="18" text-anchor="middle" fill="#222" font-weight="700">3. Последний проход</text>
+<rect x="560" y="50" width="220" height="260" fill="#f1eee6" stroke="#777" stroke-width="1.5" />
+<rect x="561" y="51" width="70" height="258" fill="#7fb8b0" stroke="none" stroke-width="0" />
+<path d="M105 75L185 100L105 135L185 170L105 205L185 240L105 275" fill="none" stroke="#7fb8b0" stroke-width="22" stroke-linejoin="round"/>
+<rect x="116" y="245" width="68" height="20" fill="#fff3d6" stroke="#333" stroke-width="2" rx="4"/><path d="M184 255H194V277H150V297" fill="none" stroke="#666" stroke-width="3" /><path d="M150 295V321" fill="none" stroke="#37474f" stroke-width="7" />
+<rect x="361" y="51" width="90" height="258" fill="#7fb8b0" stroke="none" stroke-width="0" />
+<path d="M335 70V285" fill="none" stroke="#00796b" stroke-width="3" marker-end="url(#g)"/><path d="M375 70V285" fill="none" stroke="#00796b" stroke-width="3" marker-end="url(#g)"/><path d="M415 70V285" fill="none" stroke="#00796b" stroke-width="3" marker-end="url(#g)"/>
+<rect x="631" y="51" width="90" height="258" fill="#7fb8b0" stroke="none" stroke-width="0" />
+<path d="M675 292V80" fill="none" stroke="#00796b" stroke-width="5" marker-end="url(#g)"/>
+<text x="20" y="332" font-size="15" text-anchor="start" fill="#222">готовая полоса слева</text>
+<text x="400" y="332" font-size="15" text-anchor="middle" fill="#222">сверху вниз, каждый проход</text>
+<text x="400" y="351" font-size="15" text-anchor="middle" fill="#222">накрывает прошлый на треть</text>
+<text x="670" y="332" font-size="15" text-anchor="middle" fill="#222">снизу вверх, без нажима,</text>
+<text x="670" y="351" font-size="15" text-anchor="middle" fill="#222">пока край мокрый</text>
+</svg>

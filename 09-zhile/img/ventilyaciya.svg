@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 308" font-family="Arial, Helvetica, sans-serif"><rect width="760" height="308" fill="#fff"/>
+<rect x="30" y="20" width="60" height="70" fill="#d6d2ca" stroke="#555" stroke-width="2"/><rect x="30" y="170" width="60" height="90" fill="#d6d2ca" stroke="#555" stroke-width="2"/><path d="M90,84 V176" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88,92 l10,7" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88,105 l10,7" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88,118 l10,7" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88,131 l10,7" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88,144 l10,7" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88,157 l10,7" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="60" y="135" font-size="13" text-anchor="middle" font-weight="400" fill="#555">канал</text>
+<text x="60" y="50" font-size="13" text-anchor="middle" font-weight="400" fill="#555">стена</text>
+<rect x="410" y="20" width="60" height="70" fill="#d6d2ca" stroke="#555" stroke-width="2"/><rect x="410" y="170" width="60" height="90" fill="#d6d2ca" stroke="#555" stroke-width="2"/><path d="M470,84 V176" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M468,92 l10,7" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M468,105 l10,7" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M468,118 l10,7" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M468,131 l10,7" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M468,144 l10,7" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M468,157 l10,7" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="440" y="135" font-size="13" text-anchor="middle" font-weight="400" fill="#555">канал</text>
+<text x="440" y="50" font-size="13" text-anchor="middle" font-weight="400" fill="#555">стена</text>
+<path d="M104,86 Q107,130 104,176" fill="none" stroke="#1f7a74" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M250,104 L127.0,104.0" fill="none" stroke="#1f7a74" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M122,104 L131.7,109.3 L131.7,98.7 Z" fill="#1f7a74"/>
+<path d="M250,130 L127.0,130.0" fill="none" stroke="#1f7a74" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M122,130 L131.7,135.3 L131.7,124.7 Z" fill="#1f7a74"/>
+<path d="M250,156 L127.0,156.0" fill="none" stroke="#1f7a74" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M122,156 L131.7,161.3 L131.7,150.7 Z" fill="#1f7a74"/>
+<text x="186" y="86" font-size="14" text-anchor="middle" font-weight="400" fill="#1f7a74">воздух идёт в канал</text>
+<text x="120" y="200" font-size="14" text-anchor="start" font-weight="700" fill="#222">салфетка прижата</text>
+<text x="120" y="219" font-size="14" text-anchor="start" font-weight="400" fill="#222">и держится сама</text>
+<path d="M486,196 Q500,214 520,206 T556,216" fill="none" stroke="#b5482f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M494,100 Q520,130 504,160 T520,192" fill="none" stroke="#999" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="536" y="130" font-size="14" text-anchor="start" font-weight="400" fill="#555">движения воздуха нет</text>
+<text x="486" y="242" font-size="14" text-anchor="start" font-weight="700" fill="#222">салфетка падает</text>
+<text x="190" y="292" font-size="17" text-anchor="middle" font-weight="700" fill="#1f7a74">Тяга есть</text>
+<text x="570" y="292" font-size="17" text-anchor="middle" font-weight="700" fill="#b5482f">Тяги нет</text>
+</svg>

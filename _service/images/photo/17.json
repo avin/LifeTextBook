@@ -1,0 +1,83 @@
+[
+ {
+  "file": "aerator",
+  "cols": 2,
+  "aspect": 1.4,
+  "panels": [
+   {
+    "src": "commons:Strahlregler2.jpg",
+    "caption": "со стороны крана: сетка, здесь копится песок",
+    "credit": {
+     "title": "Strahlregler2.jpg",
+     "author": "SRuhnke",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Strahlregler2.jpg"
+    }
+   },
+   {
+    "src": "commons:Strahlregler1.jpg",
+    "caption": "со стороны раковины",
+    "credit": {
+     "title": "Strahlregler1.jpg",
+     "author": "SRuhnke",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Strahlregler1.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "file": "maevskij",
+  "src": "commons:Radiator sleutel.jpg",
+  "credit": {
+   "title": "Radiator sleutel.jpg",
+   "author": "Sil10napel",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Radiator_sleutel.jpg"
+  }
+ },
+ {
+  "file": "krany",
+  "cols": 2,
+  "aspect": 1.5,
+  "panels": [
+   {
+    "src": "commons:Ball valve in household.jpg",
+    "crop": [
+     0.04,
+     0.52,
+     0.68,
+     0.84
+    ],
+    "caption": "открыт: ручка вдоль трубы",
+    "credit": {
+     "title": "Ball valve in household.jpg",
+     "author": "NVgt156",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ball_valve_in_household.jpg"
+    }
+   },
+   {
+    "src": "commons:Ball valve in household.jpg",
+    "crop": [
+     0.4,
+     0.345,
+     0.95,
+     0.62
+    ],
+    "caption": "закрыт: ручка поперёк трубы",
+    "credit": {
+     "title": "Ball valve in household.jpg",
+     "author": "NVgt156",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ball_valve_in_household.jpg"
+    }
+   }
+  ]
+ }
+]

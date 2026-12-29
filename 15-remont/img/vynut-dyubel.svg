@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 300" font-family="Arial, sans-serif">
+<defs><marker id="g" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00796b"/></marker><marker id="r" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker></defs>
+<rect width="890" height="300" fill="#fff"/>
+<text x="125" y="32" font-size="18" text-anchor="middle" fill="#222" font-weight="700">1. Ввернуть шуруп</text>
+<text x="400" y="32" font-size="18" text-anchor="middle" fill="#222" font-weight="700">2. Потянуть за него</text>
+<text x="715" y="32" font-size="18" text-anchor="middle" fill="#222" font-weight="700">3. Заполнить вглубь</text>
+<rect x="20" y="60" width="150" height="190" fill="#ddd6c9" stroke="#333" stroke-width="2" /><rect x="68" y="136" width="102" height="28" fill="#fff" stroke="#777" stroke-width="1.3" /><path d="M170 137V163" fill="none" stroke="#fff" stroke-width="4" />
+<path d="M74 141L82 137H170V131H175V169H170V163H82L74 159Z" fill="#5fa8a0" stroke="#2b625c" stroke-width="1.5" /><path d="M90 137v5M90 163v-5" fill="none" stroke="#2b625c" stroke-width="1.5" /><path d="M103 137v5M103 163v-5" fill="none" stroke="#2b625c" stroke-width="1.5" /><path d="M116 137v5M116 163v-5" fill="none" stroke="#2b625c" stroke-width="1.5" /><path d="M129 137v5M129 163v-5" fill="none" stroke="#2b625c" stroke-width="1.5" /><path d="M142 137v5M142 163v-5" fill="none" stroke="#2b625c" stroke-width="1.5" />
+<path d="M135 150L149 145H205V155H149Z" fill="#b0bec5" stroke="#333" stroke-width="1.3" /><path d="M151 157L155 143" fill="none" stroke="#333" stroke-width="1.3" /><path d="M159 157L163 143" fill="none" stroke="#333" stroke-width="1.3" /><path d="M167 157L171 143" fill="none" stroke="#333" stroke-width="1.3" /><path d="M175 157L179 143" fill="none" stroke="#333" stroke-width="1.3" /><path d="M183 157L187 143" fill="none" stroke="#333" stroke-width="1.3" /><path d="M191 157L195 143" fill="none" stroke="#333" stroke-width="1.3" /><path d="M205 145L214 137V163L205 155Z" fill="#b0bec5" stroke="#333" stroke-width="1.3" />
+<text x="195" y="205" font-size="15" text-anchor="start" fill="#222">на несколько</text>
+<text x="195" y="224" font-size="15" text-anchor="start" fill="#222">оборотов</text>
+<rect x="295" y="60" width="150" height="190" fill="#ddd6c9" stroke="#333" stroke-width="2" /><rect x="343" y="136" width="102" height="28" fill="#fff" stroke="#777" stroke-width="1.3" /><path d="M445 137V163" fill="none" stroke="#fff" stroke-width="4" />
+<path d="M389 141L397 137H485V131H490V169H485V163H397L389 159Z" fill="#5fa8a0" stroke="#2b625c" stroke-width="1.5" /><path d="M405 137v5M405 163v-5" fill="none" stroke="#2b625c" stroke-width="1.5" /><path d="M418 137v5M418 163v-5" fill="none" stroke="#2b625c" stroke-width="1.5" /><path d="M431 137v5M431 163v-5" fill="none" stroke="#2b625c" stroke-width="1.5" /><path d="M444 137v5M444 163v-5" fill="none" stroke="#2b625c" stroke-width="1.5" /><path d="M457 137v5M457 163v-5" fill="none" stroke="#2b625c" stroke-width="1.5" />
+<path d="M450 150L464 145H496V155H464Z" fill="#b0bec5" stroke="#333" stroke-width="1.3" /><path d="M466 157L470 143" fill="none" stroke="#333" stroke-width="1.3" /><path d="M474 157L478 143" fill="none" stroke="#333" stroke-width="1.3" /><path d="M482 157L486 143" fill="none" stroke="#333" stroke-width="1.3" /><path d="M496 145L505 137V163L496 155Z" fill="#b0bec5" stroke="#333" stroke-width="1.3" />
+<path d="M512 150H545" fill="none" stroke="#00796b" stroke-width="4" marker-end="url(#g)"/>
+<text x="458" y="205" font-size="15" text-anchor="start" fill="#222">пассатижами,</text>
+<text x="458" y="224" font-size="15" text-anchor="start" fill="#222">вместе с дюбелем</text>
+<rect x="610" y="60" width="150" height="190" fill="#ddd6c9" stroke="#333" stroke-width="2" /><rect x="658" y="136" width="102" height="28" fill="#fbf7e6" stroke="#777" stroke-width="1.3" /><path d="M760 137V163" fill="none" stroke="#fbf7e6" stroke-width="4" />
+<g transform="translate(30 0)">
+<path d="M728 128Q738 150 728 172Z" fill="#fbf7e6" stroke="#777" stroke-width="1.3" />
+<path d="M734 176L790 108L797 113L742 180Z" fill="#b0bec5" stroke="#333" stroke-width="1.3" />
+<path d="M788 104L818 66Q828 60 834 68Q838 74 832 80L800 115Z" fill="#8d6e63" stroke="#333" stroke-width="2" />
+<text x="745" y="205" font-size="15" text-anchor="start" fill="#222">шпаклёвка,</text>
+<text x="745" y="224" font-size="15" text-anchor="start" fill="#222">лишнее снять</text>
+</g>
+<text x="95" y="280" font-size="15" text-anchor="middle" fill="#222">стена в разрезе</text>
+<text x="370" y="280" font-size="15" text-anchor="middle" fill="#222">дюбель выходит</text>
+<text x="685" y="280" font-size="15" text-anchor="middle" fill="#222">пустоты внутри нет</text>
+</svg>

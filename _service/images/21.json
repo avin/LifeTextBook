@@ -1,9 +1,0 @@
-[
- {
-  "file": "kadr-zal",
-  "prompt": "Wide view of a small theatre auditorium seen from the stage, rows of teal seats. About twenty people of different ages sit close together in the middle of the first two rows. All the other rows behind them and at both sides are empty seats. Even indoor light.",
-  "page": "06-proverka/02-foto.md, «Что осталось за рамкой»",
-  "note": "из одного кадра вырезаны два фрагмента и собраны с целым; при --force сборка теряется",
-  "seed": 3
- }
-]
