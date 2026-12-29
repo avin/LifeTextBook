@@ -109,7 +109,13 @@
 
 /* Настройки чтения: значения лежат в атрибутах <html>, см. overrides/main.html. */
 .md-content .md-typeset { font-size: calc(.8rem * var(--read-scale, 1)); }
-.md-content .md-typeset table:not([class]) { font-size: calc(.64rem * var(--read-scale, 1)); }
+/* Таблицы читают наравне с текстом, поэтому шрифт тот же, а место экономят поля ячеек. */
+.md-content .md-typeset table:not([class]) { font-size: 1em; }
+.md-content .md-typeset table:not([class]) :is(th, td) { padding: .65em .9em; }
+@media (max-width: 44.98em) {
+  /* На телефоне узкие поля и переносы, где браузер их умеет: иначе вбок прокручивалась бы почти каждая вторая таблица. */
+  .md-content .md-typeset table:not([class]) :is(th, td) { min-width: 0; padding: .5em; hyphens: auto; hyphenate-limit-chars: 8 3 3; }
+}
 /* Заголовки растут медленнее текста, иначе на телефоне в строку не входит и одно слово. */
 .md-content .md-typeset h1 { font-size: calc(1.6rem * (.6 + .4 * var(--read-scale, 1))); overflow-wrap: break-word; }
 .md-content .md-typeset h2 { font-size: calc(1.25rem * (.6 + .4 * var(--read-scale, 1))); overflow-wrap: break-word; }
