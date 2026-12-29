@@ -35,8 +35,15 @@
       dialog.lastElementChild.textContent = "Поиск не загрузился. Проверьте соединение и откройте его ещё раз.";
     }
   };
+  // Снаружи закрывает только полный клик: выделяя запрос, мышь легко отпустить за краем окна.
+  const outside = (e) => {
+    const box = dialog.getBoundingClientRect();
+    return e.target === dialog && (e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom);
+  };
+  let pressedOutside = false;
+  dialog.addEventListener("pointerdown", (e) => { pressedOutside = outside(e); });
   dialog.addEventListener("click", (e) => {
-    if (e.target === dialog || e.target.closest(".site-search__close, a")) dialog.close();
+    if ((pressedOutside && outside(e)) || e.target.closest(".site-search__close, a")) dialog.close();
   });
 
   const button = document.createElement("button");

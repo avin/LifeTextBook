@@ -91,6 +91,7 @@
   --pagefind-ui-tag: var(--md-code-bg-color);
 }
 .site-search .pagefind-ui__result-link { --pagefind-ui-text: var(--md-typeset-a-color); }
+.site-search input::placeholder { color: var(--md-default-fg-color--light) !important; opacity: 1 !important; }
 .site-search mark { background: var(--md-typeset-mark-color); color: inherit; }
 
 /* Образцы писем и заявлений читают, а не прокручивают вбок. */
