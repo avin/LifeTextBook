@@ -1,0 +1,30 @@
+.site-search-button { display: flex; align-items: center; gap: .4rem; margin-left: .4rem; padding: .35rem .7rem; border-radius: .2rem; background: rgba(0, 0, 0, .26); color: inherit; font-size: .75rem; cursor: pointer; }
+.site-search-button svg { width: 1rem; fill: currentcolor; }
+@media (max-width: 44.98em) { .site-search-button span { display: none; } }
+.site-search { width: min(38rem, 94vw); height: min(40rem, 88vh); margin: 4vh auto auto; padding: .8rem; border: 0; border-radius: .3rem; overflow-y: auto; color: var(--md-default-fg-color); background: var(--md-default-bg-color); }
+.site-search::backdrop { background: rgba(0, 0, 0, .54); }
+.site-search__close { display: block; margin: 0 0 .5rem auto; color: var(--md-default-fg-color--light); font-size: .7rem; cursor: pointer; }
+.site-search {
+  --pagefind-ui-scale: .8;
+  --pagefind-ui-font: inherit;
+  --pagefind-ui-primary: var(--md-typeset-a-color);
+  --pagefind-ui-text: var(--md-default-fg-color);
+  --pagefind-ui-background: var(--md-default-bg-color);
+  --pagefind-ui-border: var(--md-default-fg-color--lightest);
+  --pagefind-ui-tag: var(--md-code-bg-color);
+}
+.site-search mark { background: var(--md-typeset-mark-color); color: inherit; }
+
+/* Образцы писем и заявлений читают, а не прокручивают вбок. */
+.md-typeset .highlight pre > code { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* На главной слева была бы одна строка «Все книги», она повторяет вкладку. На телефоне меню остаётся полным. */
+@media (min-width: 76.25em) {
+  .md-nav--primary > .md-nav__list > .md-nav__item--active:not(.md-nav__item--nested) { display: none; }
+}
+
+/* Нижняя полоса пустая: остаются только переходы к соседним страницам. */
+.md-footer-meta { display: none; }
+
+/* На главную ведёт название сайта, вкладка «Все книги» не нужна. */
+.md-tabs__item:first-child { display: none; }

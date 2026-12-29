@@ -1,0 +1,60 @@
+# Настройки сайта. Меню и страницы готовит build.py, запускать сборку нужно через него.
+site_name: Взрослая жизнь
+site_description: Руководство в 25 книгах о том, чему не учат в школе
+site_url: !ENV [SITE_URL, "https://avin.github.io/LifeTextBook/"]
+docs_dir: docs
+
+theme:
+  name: material
+  language: ru
+  font: false
+  icon:
+    logo: material/book-open-page-variant
+  features:
+    - navigation.tabs
+    - navigation.indexes
+    - navigation.prune
+    - navigation.footer
+    - navigation.top
+    - navigation.instant
+    - toc.follow
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle: {icon: material/weather-night, name: Тёмная тема}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle: {icon: material/weather-sunny, name: Светлая тема}
+
+plugins:
+  - privacy   # внешние скрипты (mermaid) кладёт на сам сайт
+
+# Встроенный поиск плохо ищет по-русски, вместо него Pagefind.
+extra_css: [assets/site.css]
+extra_javascript: [assets/site.js]
+
+extra:
+  generator: false
+
+markdown_extensions:
+  - tables
+  - sane_lists
+  - toc:
+      slugify: !!python/object/apply:pymdownx.slugs.slugify {kwds: {case: lower}}
+  - pymdownx.magiclink
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+validation:
+  links:
+    anchors: warn
+    not_found: warn
+    unrecognized_links: warn
