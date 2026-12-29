@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 240" font-family="Arial, sans-serif" font-size="16">
+<rect width="990" height="240" fill="#fff"/>
+<path d="M30 120H960" stroke="#555" stroke-width="4"/><rect x="30" y="108" width="190" height="24" fill="#90caf9"/><rect x="480" y="108" width="170" height="24" fill="#c8e6c9"/><rect x="650" y="108" width="180" height="24" fill="#ffe082"/><rect x="830" y="108" width="130" height="24" fill="#ef9a9a"/><text x="125" y="95" text-anchor="middle" font-size="15" fill="#222">январь: расходуем</text>
+<text x="565" y="95" text-anchor="middle" font-size="15" fill="#222">пеней ещё нет</text>
+<text x="740" y="95" text-anchor="middle" font-size="15" fill="#222">1/300 ставки в день</text>
+<text x="895" y="95" text-anchor="middle" font-size="15" fill="#222">1/130 в день</text>
+<path d="M180 104V160" stroke="#222" stroke-width="2"/><circle cx="180" cy="120" r="6" fill="#222"/><text x="180" y="180" text-anchor="middle" font-size="15" fill="#222" font-weight="bold">до 25 января</text>
+<text x="180" y="200" text-anchor="middle" font-size="15" fill="#222">передать</text>
+<text x="180" y="218" text-anchor="middle" font-size="15" fill="#222">показания</text>
+<path d="M330 104V160" stroke="#222" stroke-width="2"/><circle cx="330" cy="120" r="6" fill="#222"/><text x="330" y="180" text-anchor="middle" font-size="15" fill="#222" font-weight="bold">до 5 февраля</text>
+<text x="330" y="200" text-anchor="middle" font-size="15" fill="#222">приходит</text>
+<text x="330" y="218" text-anchor="middle" font-size="15" fill="#222">счёт</text>
+<path d="M480 104V160" stroke="#222" stroke-width="2"/><circle cx="480" cy="120" r="6" fill="#222"/><text x="480" y="180" text-anchor="middle" font-size="15" fill="#222" font-weight="bold">до 15 февраля</text>
+<text x="480" y="200" text-anchor="middle" font-size="15" fill="#222">оплатить</text>
+<text x="480" y="218" text-anchor="middle" font-size="15" fill="#222"></text>
+<path d="M650 104V160" stroke="#222" stroke-width="2"/><circle cx="650" cy="120" r="6" fill="#222"/><text x="650" y="180" text-anchor="middle" font-size="15" fill="#222" font-weight="bold">18 марта</text>
+<text x="650" y="200" text-anchor="middle" font-size="15" fill="#222">первый день</text>
+<text x="650" y="218" text-anchor="middle" font-size="15" fill="#222">с пенями</text>
+<path d="M830 104V160" stroke="#222" stroke-width="2"/><circle cx="830" cy="120" r="6" fill="#222"/><text x="830" y="180" text-anchor="middle" font-size="15" fill="#222" font-weight="bold">17 мая</text>
+<text x="830" y="200" text-anchor="middle" font-size="15" fill="#222">ставка пеней</text>
+<text x="830" y="218" text-anchor="middle" font-size="15" fill="#222">вырастает</text>
+<text x="495" y="36" text-anchor="middle" font-size="19" fill="#222" font-weight="bold">Счёт за январь 2027 года</text>
+
+</svg>

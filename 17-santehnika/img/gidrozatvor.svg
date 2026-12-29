@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Arial, sans-serif" font-size="16">
+<rect width="800" height="440" fill="#fff"/>
+<defs><path id="p" d="M120 105V270a50 50 0 0 0 100 0V215a35 35 0 0 1 35 -35H345"/>
+<clipPath id="w"><rect x="0" y="198" width="260" height="200"/></clipPath></defs>
+<g id="t">
+<path d="M50 80Q55 106 100 106H140Q185 106 190 80" fill="none" stroke="#333" stroke-width="5"/>
+<use href="#p" fill="none" stroke="#333" stroke-width="46"/><use href="#p" fill="none" stroke="#fff" stroke-width="36"/>
+<path d="M345 130V230" stroke="#333" stroke-width="5"/>
+</g>
+<use href="#p" fill="none" stroke="#64b5f6" stroke-width="36" clip-path="url(#w)"/>
+<g stroke="#333" stroke-width="1.5"><path d="M20 198H98M20 302H165" stroke-dasharray="5 4"/><path d="M45 200V300M40 208L45 200L50 208M40 292L45 300L50 292" fill="none"/></g>
+<text x="10" y="325" font-size="15">5–6 см</text>
+<path d="M335 180H275" stroke="#c62828" stroke-width="3"/><path d="M287 173L275 180L287 187" fill="none" stroke="#c62828" stroke-width="3"/>
+<text x="225" y="122" fill="#c62828">газ не проходит</text>
+<text x="200" y="35" text-anchor="middle" font-size="19" font-weight="bold">Вода стоит</text>
+<text x="200" y="375" text-anchor="middle">водяная пробка закрывает трубу</text>
+<g transform="translate(400 0)">
+<use href="#t"/>
+<path d="M335 180H255a35 35 0 0 0 -35 35V270a50 50 0 0 1 -100 0V70" fill="none" stroke="#c62828" stroke-width="3" stroke-dasharray="10 6"/><path d="M111 84L120 68L129 84" fill="none" stroke="#c62828" stroke-width="3"/>
+<text x="200" y="35" text-anchor="middle" font-size="19" font-weight="bold">Вода высохла</text>
+<text x="200" y="375" text-anchor="middle">запах идёт в комнату</text>
+<text x="225" y="122" fill="#c62828">газ из трубы</text>
+</g>
+<text x="30" y="420" font-size="14" fill="#444">Сверху сток раковины, справа выход в канализацию.</text>
+</svg>

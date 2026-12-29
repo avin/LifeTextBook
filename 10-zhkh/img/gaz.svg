@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 465" font-family="Arial, sans-serif" font-size="16">
+<rect width="660" height="465" fill="#fff"/>
+<path d="M205 70V30M455 70V30" stroke="#e0b400" stroke-width="26"/><rect x="130" y="66" width="400" height="300" rx="26" fill="#ececec" stroke="#555" stroke-width="2"/><rect x="170" y="125" width="320" height="100" rx="8" fill="#fff" stroke="#555" stroke-width="2"/><rect x="188" y="155" width="30" height="42" rx="3" fill="#222"/><text x="203.0" y="185.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">0</text>
+<rect x="221" y="155" width="30" height="42" rx="3" fill="#222"/><text x="236.0" y="185.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">1</text>
+<rect x="254" y="155" width="30" height="42" rx="3" fill="#222"/><text x="269.0" y="185.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">0</text>
+<rect x="287" y="155" width="30" height="42" rx="3" fill="#222"/><text x="302.0" y="185.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">5</text>
+<rect x="320" y="155" width="30" height="42" rx="3" fill="#222"/><text x="335.0" y="185.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">6</text>
+<rect x="361" y="155" width="30" height="42" rx="3" fill="#c62828"/><text x="376.0" y="185.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">3</text>
+<rect x="394" y="155" width="30" height="42" rx="3" fill="#c62828"/><text x="409.0" y="185.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">2</text>
+<rect x="427" y="155" width="30" height="42" rx="3" fill="#c62828"/><text x="442.0" y="185.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">7</text>
+<text x="355.5" y="196" text-anchor="middle" font-size="30" fill="#222" font-weight="bold">,</text>
+<text x="330" y="148" text-anchor="middle" font-size="17" fill="#222" font-weight="bold">м³</text>
+<text x="342" y="262" text-anchor="middle" font-size="14" fill="#222">№ 07 215 846</text>
+<text x="342" y="290" text-anchor="middle" font-size="14" fill="#444">2021 год</text>
+<text x="342" y="335" text-anchor="middle" font-size="15" fill="#444">счётчик газа</text>
+<path d="M270 199V400" stroke="#222" stroke-width="2"/><path d="M414 199V400" stroke="#c62828" stroke-width="2"/><text x="262" y="422" text-anchor="middle" font-size="16" fill="#222">кубометры:</text>
+<text x="262" y="444" text-anchor="middle" font-size="16" fill="#222" font-weight="bold">передаём 1056</text>
+<text x="424" y="422" text-anchor="middle" font-size="16" fill="#c62828">доли кубометра:</text>
+<text x="424" y="444" text-anchor="middle" font-size="16" fill="#c62828">не передаём</text>
+
+</svg>

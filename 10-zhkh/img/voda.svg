@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 490" font-family="Arial, sans-serif" font-size="16">
+<rect width="860" height="490" fill="#fff"/>
+<path d="M25 215h55v60h-55zM350 215h55v60h-55z" fill="#d8d8d8" stroke="#555" stroke-width="2"/><circle cx="215" cy="245" r="155" fill="#1565c0"/><circle cx="215" cy="245" r="141" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="95" y="180" width="26" height="42" rx="3" fill="#222"/><text x="108.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">0</text>
+<rect x="124" y="180" width="26" height="42" rx="3" fill="#222"/><text x="137.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">0</text>
+<rect x="153" y="180" width="26" height="42" rx="3" fill="#222"/><text x="166.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">3</text>
+<rect x="182" y="180" width="26" height="42" rx="3" fill="#222"/><text x="195.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">1</text>
+<rect x="211" y="180" width="26" height="42" rx="3" fill="#222"/><text x="224.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">9</text>
+<rect x="248" y="180" width="26" height="42" rx="3" fill="#c62828"/><text x="261.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">4</text>
+<rect x="277" y="180" width="26" height="42" rx="3" fill="#c62828"/><text x="290.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">8</text>
+<rect x="306" y="180" width="26" height="42" rx="3" fill="#c62828"/><text x="319.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">2</text>
+<text x="242.5" y="221" text-anchor="middle" font-size="30" fill="#222" font-weight="bold">,</text>
+<text x="215" y="168" text-anchor="middle" font-size="17" fill="#222" font-weight="bold">м³</text>
+<path d="M219 262l8-14 8 14 14 0-9 11 5 13-18-6-18 6 5-13-9-11z" fill="#555"/><text x="227" y="308" text-anchor="middle" font-size="14" fill="#444">вертушка</text>
+<text x="227" y="345" text-anchor="middle" font-size="14" fill="#222">№ 20 418 355</text>
+<text x="215" y="66" text-anchor="middle" font-size="19" fill="#222" font-weight="bold">Холодная вода</text>
+<path d="M455 215h55v60h-55zM780 215h55v60h-55z" fill="#d8d8d8" stroke="#555" stroke-width="2"/><circle cx="645" cy="245" r="155" fill="#c62828"/><circle cx="645" cy="245" r="141" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="525" y="180" width="26" height="42" rx="3" fill="#222"/><text x="538.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">0</text>
+<rect x="554" y="180" width="26" height="42" rx="3" fill="#222"/><text x="567.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">0</text>
+<rect x="583" y="180" width="26" height="42" rx="3" fill="#222"/><text x="596.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">2</text>
+<rect x="612" y="180" width="26" height="42" rx="3" fill="#222"/><text x="625.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">0</text>
+<rect x="641" y="180" width="26" height="42" rx="3" fill="#222"/><text x="654.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">3</text>
+<rect x="678" y="180" width="26" height="42" rx="3" fill="#c62828"/><text x="691.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">0</text>
+<rect x="707" y="180" width="26" height="42" rx="3" fill="#c62828"/><text x="720.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">7</text>
+<rect x="736" y="180" width="26" height="42" rx="3" fill="#c62828"/><text x="749.0" y="210.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">5</text>
+<text x="672.5" y="221" text-anchor="middle" font-size="30" fill="#222" font-weight="bold">,</text>
+<text x="645" y="168" text-anchor="middle" font-size="17" fill="#222" font-weight="bold">м³</text>
+<path d="M649 262l8-14 8 14 14 0-9 11 5 13-18-6-18 6 5-13-9-11z" fill="#555"/><text x="657" y="308" text-anchor="middle" font-size="14" fill="#444">вертушка</text>
+<text x="657" y="345" text-anchor="middle" font-size="14" fill="#222">№ 20 418 790</text>
+<text x="645" y="66" text-anchor="middle" font-size="19" fill="#222" font-weight="bold">Горячая вода</text>
+<path d="M167 224V424" stroke="#222" stroke-width="2"/><path d="M294 224V424" stroke="#c62828" stroke-width="2"/><text x="155" y="444" text-anchor="middle" font-size="16" fill="#222">кубометры:</text>
+<text x="155" y="466" text-anchor="middle" font-size="16" fill="#222" font-weight="bold">передаём 319</text>
+<text x="307" y="444" text-anchor="middle" font-size="16" fill="#c62828">литры:</text>
+<text x="307" y="466" text-anchor="middle" font-size="16" fill="#c62828">не передаём</text>
+<path d="M597 224V424" stroke="#222" stroke-width="2"/><path d="M724 224V424" stroke="#c62828" stroke-width="2"/><text x="585" y="444" text-anchor="middle" font-size="16" fill="#222">кубометры:</text>
+<text x="585" y="466" text-anchor="middle" font-size="16" fill="#222" font-weight="bold">передаём 203</text>
+<text x="737" y="444" text-anchor="middle" font-size="16" fill="#c62828">литры:</text>
+<text x="737" y="466" text-anchor="middle" font-size="16" fill="#c62828">не передаём</text>
+
+</svg>

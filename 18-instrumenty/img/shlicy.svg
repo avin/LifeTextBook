@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 290" font-family="Arial, sans-serif" font-size="16">
+<rect width="870" height="290" fill="#fff"/>
+<circle cx="95" cy="110" r="62" fill="#d9dde1" stroke="#333" stroke-width="2"/>
+<circle cx="265" cy="110" r="62" fill="#d9dde1" stroke="#333" stroke-width="2"/>
+<circle cx="435" cy="110" r="62" fill="#d9dde1" stroke="#333" stroke-width="2"/>
+<circle cx="605" cy="110" r="62" fill="#d9dde1" stroke="#333" stroke-width="2"/>
+<circle cx="775" cy="110" r="62" fill="#d9dde1" stroke="#333" stroke-width="2"/>
+<rect x="41.0" y="103.0" width="108.0" height="14.0" rx="0" fill="#333" stroke="#333" stroke-width="2"/>
+<path d="M307.0 104.0L307.0 116.0L279.0 124.0L271.0 152.0L259.0 152.0L251.0 124.0L223.0 116.0L223.0 104.0L251.0 96.0L259.0 68.0L271.0 68.0L279.0 96.0Z" fill="#333" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M477.0 102.0L477.0 118.0L445.0 120.0L443.0 152.0L427.0 152.0L425.0 120.0L393.0 118.0L393.0 102.0L425.0 100.0L427.0 68.0L443.0 68.0L445.0 100.0Z" fill="#333" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M447.0 122.0L466.1 141.1" stroke="#c62828" stroke-width="3" fill="none"/>
+<path d="M423.0 122.0L403.9 141.1" stroke="#c62828" stroke-width="3" fill="none"/>
+<path d="M423.0 98.0L403.9 78.9" stroke="#c62828" stroke-width="3" fill="none"/>
+<path d="M447.0 98.0L466.1 78.9" stroke="#c62828" stroke-width="3" fill="none"/>
+<path d="M641.0 110.0L623.0 141.2L587.0 141.2L569.0 110.0L587.0 78.8L623.0 78.8Z" fill="#333" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M814.5 110.0L814.1 112.1L813.0 114.0L811.4 115.8L809.2 117.3L806.9 118.5L804.5 119.6L802.2 120.5L800.3 121.3L798.9 122.2L797.9 123.2L797.5 124.6L797.4 126.3L797.7 128.4L798.0 130.7L798.3 133.3L798.4 136.0L798.2 138.6L797.5 141.0L796.3 142.9L794.8 144.2L792.8 144.9L790.6 145.0L788.2 144.4L785.8 143.3L783.5 141.9L781.4 140.3L779.6 138.8L777.9 137.6L776.4 136.8L775.0 136.5L773.6 136.8L772.1 137.6L770.4 138.8L768.6 140.3L766.5 141.9L764.2 143.3L761.8 144.4L759.4 145.0L757.2 144.9L755.2 144.2L753.7 142.9L752.5 141.0L751.8 138.6L751.6 136.0L751.7 133.3L752.0 130.7L752.3 128.4L752.6 126.3L752.5 124.6L752.1 123.2L751.1 122.2L749.7 121.3L747.8 120.5L745.5 119.6L743.1 118.5L740.8 117.3L738.6 115.8L737.0 114.0L735.9 112.1L735.5 110.0L735.9 107.9L737.0 106.0L738.6 104.2L740.8 102.7L743.1 101.5L745.5 100.4L747.8 99.5L749.7 98.7L751.1 97.8L752.1 96.8L752.5 95.4L752.6 93.7L752.3 91.6L752.0 89.3L751.7 86.7L751.6 84.0L751.8 81.4L752.5 79.0L753.7 77.1L755.2 75.8L757.2 75.1L759.4 75.0L761.8 75.6L764.2 76.7L766.5 78.1L768.6 79.7L770.4 81.2L772.1 82.4L773.6 83.2L775.0 83.5L776.4 83.2L777.9 82.4L779.6 81.2L781.4 79.7L783.5 78.1L785.8 76.7L788.2 75.6L790.6 75.0L792.8 75.1L794.8 75.8L796.3 77.1L797.5 79.0L798.2 81.4L798.4 84.0L798.3 86.7L798.0 89.3L797.7 91.6L797.4 93.7L797.5 95.4L797.9 96.8L798.9 97.8L800.3 98.7L802.2 99.5L804.5 100.4L806.9 101.5L809.2 102.7L811.4 104.2L813.0 106.0L814.1 107.9Z" fill="#333" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<text x="95.0" y="212.0" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">SL</text>
+<text x="95.0" y="240.0" text-anchor="middle" font-size="17" fill="#222">плоский</text>
+<text x="95.0" y="266.0" text-anchor="middle" font-size="14" fill="#555">бита легко уходит вбок</text>
+<text x="265.0" y="212.0" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">PH</text>
+<text x="265.0" y="240.0" text-anchor="middle" font-size="17" fill="#222">крест</text>
+<text x="265.0" y="266.0" text-anchor="middle" font-size="14" fill="#555">лучи сужаются к концам</text>
+<text x="435.0" y="212.0" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">PZ</text>
+<text x="435.0" y="240.0" text-anchor="middle" font-size="17" fill="#222">крест с насечкой</text>
+<text x="435.0" y="266.0" text-anchor="middle" font-size="14" fill="#555">красные риски под 45°</text>
+<text x="605.0" y="212.0" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">HEX</text>
+<text x="605.0" y="240.0" text-anchor="middle" font-size="17" fill="#222">шестигранник</text>
+<text x="605.0" y="266.0" text-anchor="middle" font-size="14" fill="#555">винты мебели, техники</text>
+<text x="775.0" y="212.0" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">TX</text>
+<text x="775.0" y="240.0" text-anchor="middle" font-size="17" fill="#222">звезда</text>
+<text x="775.0" y="266.0" text-anchor="middle" font-size="14" fill="#555">почти не выскакивает</text>
+</svg>

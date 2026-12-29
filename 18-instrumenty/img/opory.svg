@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 250" font-family="Arial, sans-serif" font-size="16">
+<rect width="850" height="250" fill="#fff"/>
+<text x="210.0" y="30.0" text-anchor="middle" font-size="18" font-weight="bold" fill="#c62828">Плохо: рез между опорами</text>
+<circle cx="210" cy="92" r="46" fill="#90a4ae" stroke="#333" stroke-width="2"/>
+<circle cx="210" cy="92" r="8" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M40 130L203 146L208 176L40 158Z" fill="#cfd8dc" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M380 130L217 146L212 176L380 158Z" fill="#cfd8dc" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M55 158H105V230H55Z" fill="#d7b98e" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M315 158H365V230H315Z" fill="#d7b98e" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<text x="210.0" y="205.0" text-anchor="middle" font-size="15" fill="#222">середина проседает,</text>
+<text x="210.0" y="225.0" text-anchor="middle" font-size="15" fill="#222">щель сжимает круг</text>
+<text x="640.0" y="30.0" text-anchor="middle" font-size="18" font-weight="bold" fill="#2e7d32">Верно: отрезаемый конец свободен</text>
+<circle cx="690" cy="92" r="46" fill="#90a4ae" stroke="#333" stroke-width="2"/>
+<circle cx="690" cy="92" r="8" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M460 130H683V158H460Z" fill="#cfd8dc" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M697 130L820 137L818 165L699 158Z" fill="#cfd8dc" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M475 158H525V230H475Z" fill="#d7b98e" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M610 158H660V230H610Z" fill="#d7b98e" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<rect x="488.0" y="96.0" width="24.0" height="34.0" rx="0" fill="#8d9aa5" stroke="#333" stroke-width="2"/>
+<text x="500.0" y="88.0" text-anchor="middle" font-size="14" fill="#222">зажим</text>
+<text x="750.0" y="205.0" text-anchor="middle" font-size="15" fill="#222">конец опускается,</text>
+<text x="750.0" y="225.0" text-anchor="middle" font-size="15" fill="#222">щель раскрывается</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" font-family="sans-serif" font-size="17">
+<rect width="860" height="600" fill="#fff"/>
+<rect x="40" y="20" width="430" height="560" rx="16" fill="#eef4f8" stroke="#456" stroke-width="4"/>
+<rect x="500" y="20" width="320" height="560" rx="16" fill="#f7f9fa" stroke="#456" stroke-width="4"/>
+<g stroke="#789" stroke-width="4"><path d="M44 150H466M44 280H466M44 420H466"/></g>
+<g font-weight="bold" fill="#234"><text x="60" y="54">Верхняя полка</text><text x="60" y="184">Средняя полка</text><text x="60" y="314">Нижняя полка, самая холодная</text><text x="60" y="454">Ящики</text><text x="520" y="54">Дверца, самая тёплая</text></g>
+<g fill="#222"><text x="60" y="84">готовая еда в закрытых контейнерах,</text><text x="60" y="108">открытые банки, остатки</text>
+<text x="60" y="214">молочное, сыр, колбаса,</text><text x="60" y="238">яйца в своей упаковке</text>
+<text x="60" y="344">сырое мясо, птица и рыба,</text><text x="60" y="368">обязательно в миске или контейнере,</text><text x="60" y="392">чтобы сок никуда не капал</text>
+<text x="60" y="484">овощи и зелень отдельно от фруктов;</text><text x="60" y="508">пакеты приоткрыты, лишняя влага</text><text x="60" y="532">промокнута полотенцем</text></g>
+<g stroke="#9ab" stroke-width="3"><path d="M504 170H816M504 320H816M504 460H816"/></g>
+<g fill="#222"><text x="520" y="100">соусы, горчица, кетчуп</text><text x="520" y="124">варенье</text><text x="520" y="230">масло, напитки, соки</text><text x="520" y="370">вода, уксусные соленья</text><text x="520" y="510">молоко и яйца сюда</text><text x="520" y="534">лучше не ставить</text></g>
+</svg>

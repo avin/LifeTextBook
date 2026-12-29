@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="Arial, sans-serif" font-size="15">
+<rect width="760" height="460" fill="#fff"/>
+<rect x="40" y="40" width="680" height="330" fill="#f7f4ec" stroke="#444" stroke-width="2"/>
+<!-- danger strips -->
+<g fill="#e4572e" fill-opacity="0.25">
+<rect x="40" y="62" width="680" height="36"/>
+<rect x="132" y="40" width="36" height="330"/>
+<rect x="282" y="40" width="36" height="330"/>
+<rect x="40" y="212" width="420" height="36"/>
+<rect x="40" y="312" width="420" height="36"/>
+</g>
+<!-- door -->
+<rect x="460" y="130" width="110" height="240" fill="#fff" stroke="#444" stroke-width="2"/>
+<text x="515" y="255" text-anchor="middle">дверь</text>
+<!-- wires -->
+<g stroke="#b3261e" stroke-width="3" fill="none" stroke-dasharray="8 5">
+<path d="M40 80H720"/><path d="M150 80V330"/><path d="M300 80V230"/>
+</g>
+<circle cx="150" cy="80" r="11" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="300" cy="80" r="11" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="136" y="316" width="28" height="28" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="145" cy="330" r="2.5"/><circle cx="155" cy="330" r="2.5"/>
+<rect x="286" y="216" width="28" height="28" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M300 220V240" stroke="#222" stroke-width="2"/>
+<text x="172" y="306">розетка</text>
+<text x="322" y="206">выключатель</text>
+<text x="322" y="118">распределительная коробка</text>
+<!-- shelf ok -->
+<rect x="590" y="190" width="110" height="10" fill="#2e7d32"/>
+<text x="645" y="180" text-anchor="middle" fill="#2e7d32">здесь спокойнее</text>
+<rect x="40" y="396" width="26" height="18" fill="#e4572e" fill-opacity="0.25" stroke="#e4572e"/>
+<text x="76" y="410">не сверлить: полосы вокруг линий от каждой точки</text>
+<path d="M40 438H66" stroke="#b3261e" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="76" y="443">вероятный путь провода</text>
+</svg>

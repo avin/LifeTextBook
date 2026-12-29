@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 335" font-family="Arial, sans-serif" font-size="16">
+<rect width="850" height="335" fill="#fff"/>
+<text x="190.0" y="30.0" text-anchor="middle" font-size="18" font-weight="bold" fill="#2e7d32">Верно: дюбель в кирпиче</text>
+<rect x="80.0" y="50.0" width="45.0" height="200.0" rx="0" fill="#eceff1" stroke="#333" stroke-width="2"/>
+<rect x="125.0" y="50.0" width="245.0" height="200.0" rx="0" fill="#d59f83" stroke="#333" stroke-width="2"/>
+<text x="102.0" y="272.0" text-anchor="middle" font-size="14" fill="#222">штукатурка</text>
+<text x="250.0" y="272.0" text-anchor="middle" font-size="14" fill="#222">кирпич</text>
+<rect x="80.0" y="130.0" width="195.0" height="40.0" rx="0" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<path d="M128 131H228L244 138V162L228 169H128Z" fill="#90a4ae" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<rect x="50.0" y="95.0" width="30.0" height="110.0" rx="0" fill="#d7b98e" stroke="#333" stroke-width="2"/>
+<text x="42.0" y="82.0" text-anchor="middle" font-size="14" fill="#222">деталь</text>
+<path d="M50 134L64 144V156L50 166Z" fill="#e0c15a" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M64 145H238L252 150L238 155H64Z" fill="#e0c15a" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M254.0 150.0L254.0 150.0" stroke="#333" stroke-width="2" fill="none"/>
+<text x="630.0" y="30.0" text-anchor="middle" font-size="18" font-weight="bold" fill="#c62828">Плохо: половина в штукатурке</text>
+<rect x="520.0" y="50.0" width="45.0" height="200.0" rx="0" fill="#eceff1" stroke="#333" stroke-width="2"/>
+<rect x="565.0" y="50.0" width="245.0" height="200.0" rx="0" fill="#d59f83" stroke="#333" stroke-width="2"/>
+<text x="542.0" y="272.0" text-anchor="middle" font-size="14" fill="#222">штукатурка</text>
+<text x="690.0" y="272.0" text-anchor="middle" font-size="14" fill="#222">кирпич</text>
+<rect x="520.0" y="130.0" width="130.0" height="40.0" rx="0" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<path d="M520 131H620L636 138V162L620 169H520Z" fill="#90a4ae" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<rect x="490.0" y="95.0" width="30.0" height="110.0" rx="0" fill="#d7b98e" stroke="#333" stroke-width="2"/>
+<text x="482.0" y="82.0" text-anchor="middle" font-size="14" fill="#222">деталь</text>
+<path d="M490 134L504 144V156L490 166Z" fill="#e0c15a" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M504 145H618L632 150L618 155H504Z" fill="#e0c15a" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M634.0 150.0L634.0 150.0" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M268.0 175.0L290.0 300.0" stroke="#999" stroke-width="1.4" fill="none"/>
+<text x="290.0" y="318.0" text-anchor="middle" font-size="14" fill="#222">запас глубины под пыль</text>
+<path d="M562.0 170.0L590.0 300.0" stroke="#999" stroke-width="1.4" fill="none"/>
+<text x="600.0" y="318.0" text-anchor="middle" font-size="14" fill="#222">штукатурка крошится, дюбель выезжает</text>
+</svg>

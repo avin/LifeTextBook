@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 280" font-family="Arial, Helvetica, sans-serif"><rect width="860" height="280" fill="#fff"/><text x="150" y="28.0" font-size="17" text-anchor="middle" font-weight="700" fill="#222">Пуговица в разрезе</text>
+<text x="420" y="28.0" font-size="17" text-anchor="middle" font-weight="700" fill="#222">Потайной шов</text>
+<text x="710" y="28.0" font-size="17" text-anchor="middle" font-weight="700" fill="#222">«Назад иголку»</text>
+<rect x="40" y="200" width="220" height="16" fill="#cfd8dc" stroke="#555"/>
+<rect x="85" y="110" width="130" height="18" rx="7" fill="#ffe0b2" stroke="#8d6e63" stroke-width="2"/>
+<path d="M130,104 V222 M170,104 V222 M130,104 H170 M130,222 H170" stroke="#c62828" stroke-width="4" fill="none"/>
+<rect x="122" y="150" width="56" height="30" rx="4" fill="#ef9a9a" stroke="#c62828" stroke-width="2"/><path d="M124,158 H176 M124,165 H176 M124,172 H176" stroke="#c62828" stroke-width="2"/>
+<path d="M182,165 H226" stroke="#777"/>
+<text x="232" y="162.0" font-size="15" text-anchor="start" font-weight="400" fill="#222">ножка</text>
+<text x="150" y="98.0" font-size="14" text-anchor="middle" font-weight="400" fill="#222"></text>
+<text x="228" y="124.0" font-size="15" text-anchor="start" font-weight="400" fill="#222">пуговица</text>
+<text x="268" y="213.0" font-size="15" text-anchor="start" font-weight="400" fill="#222">ткань</text>
+<text x="150" y="252.0" font-size="14" text-anchor="middle" font-weight="400" fill="#555">зазор между пуговицей и тканью</text>
+<text x="150" y="269.9" font-size="14" text-anchor="middle" font-weight="400" fill="#555">обматывают ниткой: получается ножка</text>
+<rect x="330" y="60" width="190" height="80" fill="#eceff1" stroke="#90a4ae"/><rect x="330" y="140" width="190" height="60" fill="#b0bec5" stroke="#607d8b"/>
+<path d="M340,146 L352,134 L376,146 L388,134 L412,146 L424,134 L448,146 L460,134 L484,146 L496,134 L512,146" stroke="#c62828" stroke-width="3" fill="none"/>
+<text x="425" y="104.0" font-size="14" text-anchor="middle" font-weight="400" fill="#222">изнанка вещи</text>
+<text x="425" y="178.0" font-size="14" text-anchor="middle" font-weight="400" fill="#222">подогнутый край</text>
+<text x="425" y="225.0" font-size="14" text-anchor="middle" font-weight="400" fill="#555">вверху игла берёт 1–2 нити ткани,</text>
+<text x="425" y="242.9" font-size="14" text-anchor="middle" font-weight="400" fill="#555">внизу проходит в сгибе подгиба</text>
+<path d="M590,100 H830" stroke="#90a4ae" stroke-width="10"/><path d="M590,180 H830" stroke="#90a4ae" stroke-width="10"/>
+<path d="M600,100 H820" stroke="#c62828" stroke-width="4" stroke-dasharray="40 4"/>
+<path d="M600,180 h40" stroke="#c62828" stroke-width="4"/>
+<path d="M644,180 h40" stroke="#c62828" stroke-width="4"/>
+<path d="M688,180 h40" stroke="#c62828" stroke-width="4"/>
+<path d="M732,180 h40" stroke="#c62828" stroke-width="4"/>
+<path d="M776,180 h40" stroke="#c62828" stroke-width="4"/>
+<text x="710" y="84.0" font-size="14" text-anchor="middle" font-weight="400" fill="#222">лицо: стежки вплотную</text>
+<path d="M600,196 H776 M644,204 H820" stroke="#c62828" stroke-width="3" stroke-dasharray="84 4" fill="none"/>
+<text x="710" y="164.0" font-size="14" text-anchor="middle" font-weight="400" fill="#222">сбоку: нитка идёт с обеих сторон</text>
+<text x="710" y="230.0" font-size="14" text-anchor="middle" font-weight="400" fill="#555">на изнанке стежки вдвое длиннее</text>
+<text x="710" y="247.9" font-size="14" text-anchor="middle" font-weight="400" fill="#555">и заходят друг на друга</text></svg>

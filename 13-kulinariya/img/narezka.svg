@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="sans-serif" font-size="16">
+<rect width="860" height="330" fill="#fff"/>
+<g fill="#f2994a" stroke="#a85a12" stroke-width="2">
+<g><rect x="50" y="70" width="70" height="70"/><path d="M50 70l22 -22h70l-22 22zM120 70l22 -22v70l-22 22z" fill="#f7b77e"/></g>
+<g><rect x="245" y="95" width="35" height="35"/><path d="M245 95l11 -11h35l-11 11zM280 95l11 -11v35l-11 11z" fill="#f7b77e"/><rect x="310" y="95" width="35" height="35"/><path d="M310 95l11 -11h35l-11 11zM345 95l11 -11v35l-11 11z" fill="#f7b77e"/></g>
+<g><rect x="430" y="60" width="130" height="10"/><rect x="430" y="80" width="130" height="10"/><rect x="430" y="100" width="130" height="10"/><rect x="430" y="120" width="130" height="10"/></g>
+<g><circle cx="670" cy="95" r="34"/><path d="M750 129a34 34 0 0 1 68 0z"/><path d="M750 85a34 34 0 0 1 34 -34v34z"/></g>
+</g>
+<g fill="#222" font-weight="bold"><text x="50" y="185">Крупный кубик</text><text x="245" y="185">Мелкий кубик</text><text x="430" y="185">Соломка</text><text x="636" y="185">Кружки и их части</text></g>
+<g fill="#222"><text x="50" y="212">сторона 2–3 см</text><text x="50" y="236">тушение, запекание,</text><text x="50" y="260">картофель в суп</text>
+<text x="245" y="212">сторона 0,5–1 см</text><text x="245" y="236">лук в зажарку,</text><text x="245" y="260">салаты, соусы</text>
+<text x="430" y="212">толщина 3–5 мм</text><text x="430" y="236">морковь и свёкла в борщ,</text><text x="430" y="260">быстрая жарка</text>
+<text x="636" y="212">толщина 0,5–1 см</text><text x="636" y="236">огурцы, кабачки,</text><text x="636" y="260">морковь в духовку</text></g>
+<text x="50" y="305" fill="#555">Точный размер менее важен, чем одинаковый: ровные куски готовы одновременно</text>
+</svg>

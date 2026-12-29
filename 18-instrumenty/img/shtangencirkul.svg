@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 475" font-family="Arial, sans-serif" font-size="16">
+<rect width="880" height="475" fill="#fff"/>
+<text x="30.0" y="30.0" text-anchor="start" font-size="18" font-weight="bold" fill="#222">Части</text>
+<path d="M60 90H700V130H60Z" fill="#dfe4e8" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M60 130H120V230L100 240L60 150Z" fill="#dfe4e8" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M60 90H100V62L112 40L118 90Z" fill="#dfe4e8" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M196 82H330V142H270V150H232L206 240L196 230Z" fill="#b9c7d3" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<path d="M196 82L190 40L214 62V82Z" fill="#b9c7d3" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<rect x="255.0" y="68.0" width="26.0" height="14.0" rx="0" fill="#8d9aa5" stroke="#333" stroke-width="2"/>
+<rect x="700.0" y="106.0" width="136.0" height="8.0" rx="0" fill="#8d9aa5" stroke="#333" stroke-width="2"/>
+<path d="M120 178H196V205H120Z" fill="#d7b98e" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<text x="158.0" y="197.0" text-anchor="middle" font-size="14" fill="#222">деталь</text>
+<path d="M345.0 130.0L345.0 112.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M355.0 130.0L355.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M365.0 130.0L365.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M375.0 130.0L375.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M385.0 130.0L385.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M395.0 130.0L395.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M405.0 130.0L405.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M415.0 130.0L415.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M425.0 130.0L425.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M435.0 130.0L435.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M445.0 130.0L445.0 112.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M455.0 130.0L455.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M465.0 130.0L465.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M475.0 130.0L475.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M485.0 130.0L485.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M495.0 130.0L495.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M505.0 130.0L505.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M515.0 130.0L515.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M525.0 130.0L525.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M535.0 130.0L535.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M545.0 130.0L545.0 112.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M555.0 130.0L555.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M565.0 130.0L565.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M575.0 130.0L575.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M585.0 130.0L585.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M595.0 130.0L595.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M605.0 130.0L605.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M615.0 130.0L615.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M625.0 130.0L625.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M635.0 130.0L635.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M645.0 130.0L645.0 112.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M655.0 130.0L655.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M665.0 130.0L665.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M675.0 130.0L675.0 119.0" stroke="#333" stroke-width="1.3" fill="none"/>
+<path d="M208.0 225.0L262.0 245.0" stroke="#999" stroke-width="1.4" fill="none"/>
+<text x="267.0" y="250.0" text-anchor="start" font-size="15" fill="#222">губки для наружных размеров</text>
+<path d="M206.0 52.0L262.0 34.0" stroke="#999" stroke-width="1.4" fill="none"/>
+<text x="267.0" y="39.0" text-anchor="start" font-size="15" fill="#222">губки для внутренних размеров</text>
+<path d="M281.0 73.0L340.0 60.0" stroke="#999" stroke-width="1.4" fill="none"/>
+<text x="345.0" y="65.0" text-anchor="start" font-size="15" fill="#222">винт фиксации</text>
+<path d="M300.0 142.0L352.0 185.0" stroke="#999" stroke-width="1.4" fill="none"/>
+<text x="357.0" y="190.0" text-anchor="start" font-size="15" fill="#222">рамка с дополнительной шкалой</text>
+<path d="M520.0 130.0L560.0 155.0" stroke="#999" stroke-width="1.4" fill="none"/>
+<text x="565.0" y="160.0" text-anchor="start" font-size="15" fill="#222">штанга со шкалой в миллиметрах</text>
+<path d="M800.0 106.0L792.0 72.0" stroke="#999" stroke-width="1.4" fill="none"/>
+<text x="787.0" y="77.0" text-anchor="end" font-size="15" fill="#222">глубиномер</text>
+<text x="30.0" y="300.0" text-anchor="start" font-size="18" font-weight="bold" fill="#222">Чтение: 23 целых, совпал четвёртый штрих, итого 23,4 мм</text>
+<rect x="50.0" y="328.0" width="513.0" height="62.0" rx="0" fill="#dfe4e8" stroke="#333" stroke-width="2"/>
+<path d="M60.0 390.0L60.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M77.0 390.0L77.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M94.0 390.0L94.0 358.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<text x="94.0" y="350.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">20</text>
+<path d="M111.0 390.0L111.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M128.0 390.0L128.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M145.0 390.0L145.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M162.0 390.0L162.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M179.0 390.0L179.0 365.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M196.0 390.0L196.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M213.0 390.0L213.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M230.0 390.0L230.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M247.0 390.0L247.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M264.0 390.0L264.0 358.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<text x="264.0" y="350.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">30</text>
+<path d="M281.0 390.0L281.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M298.0 390.0L298.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M315.0 390.0L315.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M332.0 390.0L332.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M349.0 390.0L349.0 365.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M366.0 390.0L366.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M383.0 390.0L383.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M400.0 390.0L400.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M417.0 390.0L417.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M434.0 390.0L434.0 358.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<text x="434.0" y="350.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">40</text>
+<path d="M451.0 390.0L451.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M468.0 390.0L468.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M485.0 390.0L485.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M502.0 390.0L502.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M519.0 390.0L519.0 365.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M536.0 390.0L536.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M553.0 390.0L553.0 373.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<rect x="137.8" y="390.0" width="351.0" height="62.0" rx="0" fill="#b9c7d3" stroke="#333" stroke-width="2"/>
+<path d="M151.8 390.0L151.8 418.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<text x="151.8" y="438.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">0</text>
+<path d="M184.1 390.0L184.1 410.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M216.4 390.0L216.4 410.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M248.7 390.0L248.7 410.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M281.0 390.0L281.0 410.0" stroke="#c62828" stroke-width="3" fill="none"/>
+<text x="281.0" y="438.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#c62828">4</text>
+<path d="M313.3 390.0L313.3 418.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<text x="313.3" y="438.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">5</text>
+<path d="M345.6 390.0L345.6 410.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M377.9 390.0L377.9 410.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M410.2 390.0L410.2 410.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M442.5 390.0L442.5 410.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<path d="M474.8 390.0L474.8 418.0" stroke="#333" stroke-width="1.6" fill="none"/>
+<text x="474.8" y="438.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">10</text>
+<path d="M281.0 373.0L281.0 390.0" stroke="#c62828" stroke-width="3" fill="none"/>
+<path d="M145.0 373.0L145.0 390.0" stroke="#1565c0" stroke-width="3.5" fill="none"/>
+<path d="M145.0 370.0L145.0 344.0" stroke="#1565c0" stroke-width="1.3" fill="none"/>
+<text x="145.0" y="340.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#1565c0">23</text>
+<text x="600.0" y="362.0" text-anchor="start" font-size="15" fill="#222">1. Ноль нижней шкалы</text>
+<text x="600.0" y="382.0" text-anchor="start" font-size="15" fill="#222">стоит правее штриха 23.</text>
+<text x="600.0" y="412.0" text-anchor="start" font-size="15" fill="#222">2. Ровно совпал со штрихом</text>
+<text x="600.0" y="432.0" text-anchor="start" font-size="15" fill="#222">сверху только четвёртый.</text>
+</svg>

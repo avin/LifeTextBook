@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" font-family="Arial, sans-serif" font-size="16">
+<rect width="860" height="460" fill="#fff"/>
+<text x="210" y="38" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">Однотарифный, с барабанами</text>
+<rect x="60" y="60" width="300" height="300" rx="14" fill="#ececec" stroke="#555" stroke-width="2"/><rect x="88" y="100" width="244" height="86" rx="6" fill="#fff" stroke="#555" stroke-width="2"/><rect x="103" y="124" width="30" height="42" rx="3" fill="#222"/><text x="118.0" y="154.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">0</text>
+<rect x="136" y="124" width="30" height="42" rx="3" fill="#222"/><text x="151.0" y="154.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">7</text>
+<rect x="169" y="124" width="30" height="42" rx="3" fill="#222"/><text x="184.0" y="154.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">4</text>
+<rect x="202" y="124" width="30" height="42" rx="3" fill="#222"/><text x="217.0" y="154.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">1</text>
+<rect x="235" y="124" width="30" height="42" rx="3" fill="#222"/><text x="250.0" y="154.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">2</text>
+<rect x="276" y="124" width="30" height="42" rx="3" fill="#c62828"/><text x="291.0" y="154.0" text-anchor="middle" font-size="26" fill="#fff" font-weight="bold">6</text>
+<text x="270.5" y="165" text-anchor="middle" font-size="30" fill="#222" font-weight="bold">,</text>
+<text x="210" y="118" text-anchor="middle" font-size="15" fill="#222" font-weight="bold">кВт·ч</text>
+<rect x="194" y="225" width="86" height="14" fill="#bbb" stroke="#555"/><rect x="226" y="225" width="12" height="14" fill="#c62828"/><text x="237" y="262" text-anchor="middle" font-size="14" fill="#444">диск</text>
+<text x="237" y="310" text-anchor="middle" font-size="13" fill="#222">№ 009114207</text>
+<path d="M185 168V395" stroke="#222" stroke-width="2"/><path d="M289 168V395" stroke="#c62828" stroke-width="2"/><text x="172" y="417" text-anchor="middle" font-size="16" fill="#222">целые кВт·ч:</text>
+<text x="172" y="439" text-anchor="middle" font-size="16" fill="#222" font-weight="bold">передаём 7412</text>
+<text x="304" y="417" text-anchor="middle" font-size="16" fill="#c62828">десятые:</text>
+<text x="304" y="439" text-anchor="middle" font-size="16" fill="#c62828">не передаём</text>
+<text x="640" y="38" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">Многотарифный, с экраном</text>
+<rect x="450" y="60" width="240" height="96" rx="8" fill="#dfe8d8" stroke="#555" stroke-width="2"/><text x="464" y="86" text-anchor="start" font-size="17" fill="#222" font-weight="bold">T1</text>
+<text x="676" y="86" text-anchor="end" font-size="14" fill="#222">кВт·ч</text>
+<text x="570" y="136" text-anchor="middle" font-family="Consolas, monospace" font-size="38" fill="#222">004460.35</text>
+<text x="706" y="102" text-anchor="start" font-size="16" fill="#222">день</text>
+<text x="706" y="126" text-anchor="start" font-size="16" fill="#222" font-weight="bold">передаём 4460</text>
+<path d="M570 159v18m-6-7l6 8 6-8" fill="none" stroke="#555" stroke-width="2"/><rect x="450" y="185" width="240" height="96" rx="8" fill="#dfe8d8" stroke="#555" stroke-width="2"/><text x="464" y="211" text-anchor="start" font-size="17" fill="#222" font-weight="bold">T2</text>
+<text x="676" y="211" text-anchor="end" font-size="14" fill="#222">кВт·ч</text>
+<text x="570" y="261" text-anchor="middle" font-family="Consolas, monospace" font-size="38" fill="#222">001966.10</text>
+<text x="706" y="227" text-anchor="start" font-size="16" fill="#222">ночь</text>
+<text x="706" y="251" text-anchor="start" font-size="16" fill="#222" font-weight="bold">передаём 1966</text>
+<path d="M570 284v18m-6-7l6 8 6-8" fill="none" stroke="#555" stroke-width="2"/><rect x="450" y="310" width="240" height="96" rx="8" fill="#dfe8d8" stroke="#555" stroke-width="2"/><text x="464" y="336" text-anchor="start" font-size="17" fill="#222" font-weight="bold">СУММА</text>
+<text x="676" y="336" text-anchor="end" font-size="14" fill="#222">кВт·ч</text>
+<text x="570" y="386" text-anchor="middle" font-family="Consolas, monospace" font-size="38" fill="#222">006426.45</text>
+<text x="706" y="352" text-anchor="start" font-size="16" fill="#222">T1 + T2</text>
+<text x="706" y="376" text-anchor="start" font-size="16" fill="#222">для проверки</text>
+<text x="570" y="433" text-anchor="middle" font-size="14" fill="#444">экраны сменяются сами или по кнопке</text>
+
+</svg>

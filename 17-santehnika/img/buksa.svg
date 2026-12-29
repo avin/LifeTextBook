@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Arial, sans-serif" font-size="16">
+<rect width="800" height="560" fill="#fff"/>
+<text x="200" y="32" text-anchor="middle" font-size="19" font-weight="bold">Кран-букса (два маховика)</text>
+<text x="600" y="32" text-anchor="middle" font-size="19" font-weight="bold">Картридж (один рычаг)</text>
+<g stroke="#333" stroke-width="2">
+<rect x="85" y="55" width="30" height="8" fill="#ccc"/>
+<path d="M96 78H104V108H96Z" fill="#aaa"/><path d="M90 74H110V82H90Z" fill="#aaa"/>
+<path d="M55 125H145L135 165H65Z" fill="#e0e0e0"/>
+<path d="M92 190H108V225H92Z" fill="#ddd"/><path d="M96 190V225M100 190V225M104 190V225" stroke-width="1"/>
+<path d="M72 225H128V255H72Z" fill="#d4a64a"/><path d="M80 255H120V310H80Z" fill="#e6c36e"/><path d="M80 265H120M80 275H120M80 285H120M80 295H120" stroke-width="1"/>
+<path d="M78 310H122V322H78Z" fill="#222"/>
+<path d="M50 350H78V400H122V350H150V480H50Z" fill="#eee"/>
+<path d="M78 400H92V412H108V400H122" fill="#fff"/><path d="M92 402V480M108 402V480" stroke="#1565c0"/>
+</g>
+<g stroke="#999" stroke-width="1.5"><path d="M118 59H165M112 90H165M148 145H165M110 207H165M130 240H165M122 282H165M124 316H165M112 405H165"/></g>
+<g><text x="172" y="64">заглушка</text><text x="172" y="95">винт</text><text x="172" y="150">маховик</text><text x="172" y="212">шток со шлицами</text><text x="172" y="245">грани под ключ</text><text x="172" y="287">резьба</text><text x="172" y="321">прокладка</text><text x="172" y="410">седло в корпусе</text></g>
+<path d="M400 50V500" stroke="#ccc" stroke-width="2"/>
+<g stroke="#333" stroke-width="2">
+<rect x="455" y="92" width="10" height="16" fill="#e53935"/><path d="M425 96H450V104H425Z" fill="#aaa"/>
+<path d="M470 70H545V125H470Z" fill="#e0e0e0"/><path d="M545 80L610 62V78L545 100Z" fill="#e0e0e0"/>
+<path d="M465 150H550V172H465Z" fill="#ddd"/>
+<path d="M468 195H547V220H468Z" fill="#d4a64a"/><path d="M482 195V220M496 195V220M519 195V220M533 195V220" stroke-width="1"/>
+<path d="M500 240H515V265H500Z" fill="#ccc"/><path d="M475 265H540V325H475Z" fill="#fafafa"/>
+<path d="M484 325H492V335H484ZM523 325H531V335H523Z" fill="#fafafa"/>
+<path d="M455 360H475V415H540V360H560V480H455Z" fill="#eee"/>
+<path d="M494 415V480M521 415V480" fill="none"/>
+</g>
+<path d="M487 416V480" stroke="#1565c0" stroke-width="7"/><path d="M528 416V480" stroke="#c62828" stroke-width="7"/>
+<g stroke="#999" stroke-width="1.5"><path d="M612 72H625M550 160H625M547 207H625M540 295H625M532 331H625M560 420H625"/><path d="M438 106V130"/></g>
+<text x="632" y="77">рычаг</text><text x="412" y="146" font-size="14">винт</text><text x="632" y="165">кожух</text><text x="632" y="212">прижимная гайка</text><text x="632" y="300">картридж</text><text x="632" y="336">выступы</text><text x="632" y="425">корпус смесителя</text>
+<text x="100" y="505" text-anchor="middle" font-size="14">вода снизу</text><text x="508" y="505" text-anchor="middle" font-size="14">холодная и горячая</text>
+<text x="400" y="542" text-anchor="middle" font-size="15" fill="#444">Снимают сверху вниз, собирают в обратном порядке.</text>
+</svg>

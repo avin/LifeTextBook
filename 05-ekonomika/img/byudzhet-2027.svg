@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Arial, Helvetica, sans-serif"><rect width="800" height="400" fill="#ffffff"/><text x="20.0" y="28.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">На что уйдут 48,7 трлн ₽ федерального бюджета в 2027 году</text>
+<text x="20.0" y="50.0" font-size="13" fill="#5c5c5c" text-anchor="start" font-weight="400">Трлн рублей и доля в расходах</text>
+<text x="20.0" y="390.0" font-size="12" fill="#5c5c5c" text-anchor="start" font-weight="400">Источник: закон о бюджете на 2027 год, разделы — по проекту, внесённому в Думу.</text>
+<text x="320.0" y="96.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Оборона</text>
+<rect x="330" y="78" width="343.0" height="26" rx="3" fill="#257de0"/>
+<text x="681.0" y="96.0" font-size="13" fill="#191919" text-anchor="start" font-weight="400">17,2 · 35 %</text>
+<text x="320.0" y="142.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Социальная политика</text>
+<rect x="330" y="124" width="133.0" height="26" rx="3" fill="#257de0"/>
+<text x="471.0" y="142.0" font-size="13" fill="#191919" text-anchor="start" font-weight="400">6,7 · 14 %</text>
+<text x="320.0" y="188.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Экономика: дороги, село, промышленность</text>
+<rect x="330" y="170" width="92.4" height="26" rx="3" fill="#257de0"/>
+<text x="430.4" y="188.0" font-size="13" fill="#191919" text-anchor="start" font-weight="400">4,6 · 10 %</text>
+<text x="320.0" y="234.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Проценты по госдолгу</text>
+<rect x="330" y="216" width="91.4" height="26" rx="3" fill="#257de0"/>
+<text x="429.4" y="234.0" font-size="13" fill="#191919" text-anchor="start" font-weight="400">4,6 · 9 %</text>
+<text x="320.0" y="280.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Безопасность и правоохранительные органы</text>
+<rect x="330" y="262" width="85.8" height="26" rx="3" fill="#257de0"/>
+<text x="423.8" y="280.0" font-size="13" fill="#191919" text-anchor="start" font-weight="400">4,3 · 9 %</text>
+<text x="320.0" y="326.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Остальное: здоровье, школы, регионы и др.</text>
+<rect x="330" y="308" width="229.2" height="26" rx="3" fill="#a9b4c0"/>
+<text x="567.2" y="326.0" font-size="13" fill="#191919" text-anchor="start" font-weight="400">11,5 · 24 %</text></svg>

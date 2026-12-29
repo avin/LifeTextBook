@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="sans-serif">
+<rect width="720" height="420" fill="#ffffff"/>
+<circle cx="290" cy="210" r="186" fill="#f4f4f4" stroke="#999" stroke-width="2"/>
+<path d="M290 50 A160 160 0 0 0 290 370 Z" fill="#a9d18e" stroke="#fff" stroke-width="4"/>
+<path d="M290 50 A160 160 0 0 1 450 210 L290 210 Z" fill="#f2cf87" stroke="#fff" stroke-width="4"/>
+<path d="M450 210 A160 160 0 0 1 290 370 L290 210 Z" fill="#e6a08f" stroke="#fff" stroke-width="4"/>
+<g text-anchor="middle" fill="#222">
+<text x="212" y="195" font-size="24" font-weight="bold">Овощи</text>
+<text x="212" y="222" font-size="20">и фрукты</text>
+<text x="212" y="250" font-size="18">половина</text>
+<text x="362" y="135" font-size="18" font-weight="bold">Крупа, хлеб,</text>
+<text x="362" y="158" font-size="18" font-weight="bold">картофель</text>
+<text x="362" y="183" font-size="17">четверть</text>
+<text x="358" y="258" font-size="18" font-weight="bold">Рыба, мясо,</text>
+<text x="358" y="281" font-size="18" font-weight="bold">яйца, бобы</text>
+<text x="358" y="306" font-size="17">четверть</text>
+</g>
+<path d="M530 70 L630 70 L618 190 L542 190 Z" fill="#d6eaf5" stroke="#6b93a8" stroke-width="2"/>
+<text x="580" y="137" font-size="20" text-anchor="middle" fill="#222">Вода</text>
+<ellipse cx="555" cy="280" rx="38" ry="24" fill="#f7dc5e" stroke="#a58a1e" stroke-width="2"/>
+<line x1="593" y1="280" x2="680" y2="280" stroke="#8a8a8a" stroke-width="8" stroke-linecap="round"/>
+<text x="605" y="332" font-size="18" text-anchor="middle" fill="#222">Ложка масла</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Arial, sans-serif" font-size="16">
+<rect width="800" height="520" fill="#fff"/>
+<path d="M62 180H418V398H62Z" fill="#bbdefb"/>
+<path d="M60 90V400H220M280 400H420V90" fill="none" stroke="#333" stroke-width="6"/>
+<path d="M50 82H430" stroke="#333" stroke-width="10"/>
+<rect x="228" y="62" width="44" height="14" rx="4" fill="#ddd" stroke="#333" stroke-width="2"/>
+<path d="M250 76V130" stroke="#333" stroke-width="4"/>
+<rect x="222" y="130" width="40" height="240" fill="#eee" stroke="#333" stroke-width="2"/>
+<rect x="272" y="155" width="16" height="215" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M262 350H272" stroke="#333" stroke-width="4"/>
+<rect x="214" y="370" width="82" height="12" fill="#333"/>
+<rect x="208" y="384" width="94" height="14" fill="#e53935"/>
+<path d="M224 398V450M276 398V450" stroke="#333" stroke-width="5"/>
+<path d="M250 410V450M243 440L250 452L257 440" fill="none" stroke="#1565c0" stroke-width="3"/>
+<path d="M60 150H130" stroke="#1565c0" stroke-width="12"/>
+<path d="M12 150H60" stroke="#1565c0" stroke-width="8"/>
+<path d="M14 138L38 162V138L14 162Z" fill="#ffd54f" stroke="#222" stroke-width="2"/>
+<rect x="112" y="135" width="26" height="130" fill="#eee" stroke="#333" stroke-width="2"/>
+<rect x="142" y="172" width="42" height="56" rx="5" fill="#ffb74d" stroke="#333" stroke-width="2"/>
+<path d="M138 145H163V172" fill="none" stroke="#333" stroke-width="4"/>
+<path d="M300 180H414" stroke="#1565c0" stroke-width="2"/>
+<g stroke="#777" stroke-width="1.5" fill="none">
+<path d="M26 136V60H80"/><path d="M125 135V112H80"/>
+</g>
+<g font-weight="bold" font-size="18" text-anchor="middle">
+<text x="90" y="66">1</text><text x="72" y="118">2</text><text x="203" y="207">3</text><text x="242" y="260">4</text><text x="318" y="170">5</text><text x="325" y="397">6</text><text x="290" y="70">7</text></g>
+<path d="M290 160H308" stroke="#777" stroke-width="1.5"/>
+<g font-size="17">
+<text x="460" y="110">1: кран перед бачком</text>
+<text x="460" y="145">2: наливной клапан</text>
+<text x="460" y="180">3: поплавок, перекрывает воду</text>
+<text x="460" y="215">4: сливная колонка</text>
+<text x="460" y="250">5: труба перелива</text>
+<text x="460" y="285">6: прокладка (мембрана) слива</text>
+<text x="460" y="320">7: кнопка</text>
+</g>
+<text x="345" y="205" fill="#1565c0">уровень</text>
+<text x="250" y="475" text-anchor="middle">в чашу унитаза</text>
+</svg>

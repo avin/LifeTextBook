@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="sans-serif">
+<rect width="900" height="330" fill="#ffffff"/>
+<rect x="60" y="110" width="780" height="90" fill="#f3d9c6" stroke="#8d6e63" stroke-width="2"/>
+<rect x="290" y="100" width="44" height="110" fill="#ef6c00" stroke="#8a3d00" stroke-width="2"/>
+<ellipse cx="560" cy="155" rx="42" ry="22" fill="#c62828"/>
+<text x="312" y="84" font-size="20" text-anchor="middle" fill="#222" font-weight="bold">жгут</text>
+<text x="560" y="84" font-size="20" text-anchor="middle" fill="#222" font-weight="bold">рана</text>
+<text x="80" y="161" font-size="20" fill="#222">к туловищу</text>
+<text x="820" y="161" font-size="20" fill="#222" text-anchor="end">к кисти или стопе</text>
+<line x1="334" y1="235" x2="518" y2="235" stroke="#222" stroke-width="2"/>
+<line x1="334" y1="222" x2="334" y2="248" stroke="#222" stroke-width="2"/>
+<line x1="518" y1="222" x2="518" y2="248" stroke="#222" stroke-width="2"/>
+<text x="426" y="268" font-size="20" text-anchor="middle" fill="#222">5–7 см</text>
+<text x="60" y="308" font-size="18" fill="#222">Если это место приходится на локоть или колено, накладывайте на 5–7 см выше сустава.</text>
+</svg>

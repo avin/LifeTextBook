@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="Arial, sans-serif" font-size="15">
+<rect width="760" height="520" fill="#fff"/>
+<rect x="230" y="40" width="300" height="420" fill="#f3f3f3" stroke="#444" stroke-width="2"/>
+<rect x="252" y="62" width="256" height="376" fill="#fff" stroke="#444" stroke-width="2"/>
+<rect x="284" y="94" width="192" height="312" fill="#dbeaf5" stroke="#444" stroke-width="1.5"/>
+<text x="380" y="245" text-anchor="middle">створка,</text>
+<text x="380" y="265" text-anchor="middle">вид из комнаты</text>
+<rect x="260" y="235" width="14" height="60" rx="5" fill="#777"/>
+<rect x="502" y="70" width="18" height="44" fill="#555"/>
+<rect x="502" y="386" width="18" height="44" fill="#555"/>
+<g fill="#c62828"><circle cx="252" cy="140" r="6"/><circle cx="252" cy="380" r="6"/><circle cx="330" cy="62" r="6"/><circle cx="330" cy="438" r="6"/><circle cx="508" cy="250" r="6"/></g>
+<g stroke="#222" stroke-width="1.3" fill="none">
+<path d="M520 92H560"/><path d="M520 408H560"/><path d="M514 250H560"/><path d="M200 140H244"/><path d="M200 265H260"/>
+</g>
+<text x="566" y="88">верхняя петля:</text><text x="566" y="107">верхний угол створки</text>
+<text x="566" y="400">нижняя петля: створка</text><text x="566" y="419">выше или ниже, нижний</text><text x="566" y="438">угол вбок</text>
+<text x="566" y="246">прижимные цапфы</text><text x="566" y="265">на торце створки:</text><text x="566" y="284">насколько плотно</text>
+<text x="196" y="136" text-anchor="end">цапфы есть</text><text x="196" y="155" text-anchor="end">по всему периметру</text>
+<text x="196" y="270" text-anchor="end">ручка</text>
+<circle cx="40" cy="494" r="6" fill="#c62828"/><text x="56" y="499">цапфы видны, когда створка открыта; их число зависит от окна</text>
+</svg>

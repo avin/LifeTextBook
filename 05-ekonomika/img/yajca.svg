@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Arial, Helvetica, sans-serif"><rect width="800" height="440" fill="#ffffff"/><text x="20.0" y="28.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Средняя цена десятка яиц, рублей</text>
+<text x="20.0" y="50.0" font-size="13" fill="#5c5c5c" text-anchor="start" font-weight="400">На конец декабря каждого года; за 2026 год — конец ноября</text>
+<text x="20.0" y="430.0" font-size="12" fill="#5c5c5c" text-anchor="start" font-weight="400">Источник: Росстат, средние потребительские цены.</text>
+<line x1="70.0" y1="384.0" x2="770.0" y2="384.0" stroke="#9a9a9a" stroke-width="1"/>
+<text x="62.0" y="388.0" font-size="13" fill="#5c5c5c" text-anchor="end" font-weight="400">0</text>
+<line x1="70.0" y1="280.7" x2="770.0" y2="280.7" stroke="#e4e4e4" stroke-width="1"/>
+<text x="62.0" y="284.7" font-size="13" fill="#5c5c5c" text-anchor="end" font-weight="400">50</text>
+<line x1="70.0" y1="177.3" x2="770.0" y2="177.3" stroke="#e4e4e4" stroke-width="1"/>
+<text x="62.0" y="181.3" font-size="13" fill="#5c5c5c" text-anchor="end" font-weight="400">100</text>
+<line x1="70.0" y1="74.0" x2="770.0" y2="74.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="62.0" y="78.0" font-size="13" fill="#5c5c5c" text-anchor="end" font-weight="400">150</text>
+<path d="M88.1 249.6 L148.4 251.4 L208.8 271.1 L269.1 241.5 L329.5 248.9 L389.8 227.4 L450.2 202.6 L510.5 215.2 L570.9 110.3 L631.2 142.8 L691.6 190.7 L751.9 147.1" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="88.1" cy="249.6" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="148.4" cy="251.4" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="208.8" cy="271.1" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="269.1" cy="241.5" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="329.5" cy="248.9" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="389.8" cy="227.4" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="450.2" cy="202.6" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="510.5" cy="215.2" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="570.9" cy="110.3" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="631.2" cy="142.8" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="691.6" cy="190.7" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="751.9" cy="147.1" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="88.1" y="237.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="400">65</text>
+<text x="450.2" y="190.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="400">88</text>
+<text x="510.5" y="237.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="400">82</text>
+<text x="570.9" y="98.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="400">132</text>
+<text x="631.2" y="130.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="400">117</text>
+<text x="691.6" y="212.7" font-size="13" fill="#191919" text-anchor="middle" font-weight="400">94</text>
+<text x="751.9" y="135.1" font-size="13" fill="#191919" text-anchor="middle" font-weight="400">115</text>
+<text x="88.1" y="404.0" font-size="13" fill="#5c5c5c" text-anchor="middle" font-weight="400">2015</text>
+<text x="148.4" y="404.0" font-size="13" fill="#5c5c5c" text-anchor="middle" font-weight="400">2016</text>
+<text x="208.8" y="404.0" font-size="13" fill="#5c5c5c" text-anchor="middle" font-weight="400">2017</text>
+<text x="269.1" y="404.0" font-size="13" fill="#5c5c5c" text-anchor="middle" font-weight="400">2018</text>
+<text x="329.5" y="404.0" font-size="13" fill="#5c5c5c" text-anchor="middle" font-weight="400">2019</text>
+<text x="389.8" y="404.0" font-size="13" fill="#5c5c5c" text-anchor="middle" font-weight="400">2020</text>
+<text x="450.2" y="404.0" font-size="13" fill="#5c5c5c" text-anchor="middle" font-weight="400">2021</text>
+<text x="510.5" y="404.0" font-size="13" fill="#5c5c5c" text-anchor="middle" font-weight="400">2022</text>
+<text x="570.9" y="404.0" font-size="13" fill="#5c5c5c" text-anchor="middle" font-weight="400">2023</text>
+<text x="631.2" y="404.0" font-size="13" fill="#5c5c5c" text-anchor="middle" font-weight="400">2024</text>
+<text x="691.6" y="404.0" font-size="13" fill="#5c5c5c" text-anchor="middle" font-weight="400">2025</text>
+<text x="751.9" y="404.0" font-size="13" fill="#5c5c5c" text-anchor="middle" font-weight="400">2026</text></svg>

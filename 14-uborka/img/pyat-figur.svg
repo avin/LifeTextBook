@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Arial, Helvetica, sans-serif"><rect width="900" height="330" fill="#fff"/><g transform="translate(45,14) scale(0.9)" stroke="#111" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="miter"><path d="M9,14 L20,86 H80 L91,14" /><path d="M12.4,34 q6.27,-13 12.53,0 t12.53,0 t12.53,0 t12.53,0 t12.53,0 t12.53,0" /></g>
+<text x="90" y="130.0" font-size="18" text-anchor="middle" font-weight="700" fill="#222">Стирка</text>
+<text x="90" y="152.0" font-size="15" text-anchor="middle" font-weight="400" fill="#555">таз с водой</text>
+<g transform="translate(225,14) scale(0.9)" stroke="#111" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="miter"><path d="M50,12 L94,88 H6 Z" /></g>
+<text x="270" y="130.0" font-size="18" text-anchor="middle" font-weight="700" fill="#222">Отбеливание</text>
+<text x="270" y="152.0" font-size="15" text-anchor="middle" font-weight="400" fill="#555">треугольник</text>
+<g transform="translate(405,14) scale(0.9)" stroke="#111" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="miter"><rect x="10" y="10" width="80" height="80"/></g>
+<text x="450" y="130.0" font-size="18" text-anchor="middle" font-weight="700" fill="#222">Сушка</text>
+<text x="450" y="152.0" font-size="15" text-anchor="middle" font-weight="400" fill="#555">квадрат</text>
+<g transform="translate(585,14) scale(0.9)" stroke="#111" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="miter"><path d="M34,18 H80 L94,82 H8 L24,58 Q30,48 42,48 H86.5" /></g>
+<text x="630" y="130.0" font-size="18" text-anchor="middle" font-weight="700" fill="#222">Глажка</text>
+<text x="630" y="152.0" font-size="15" text-anchor="middle" font-weight="400" fill="#555">утюг</text>
+<g transform="translate(765,14) scale(0.9)" stroke="#111" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="miter"><circle cx="50" cy="50" r="38"/></g>
+<text x="810" y="130.0" font-size="18" text-anchor="middle" font-weight="700" fill="#222">Чистка</text>
+<text x="810" y="152.0" font-size="15" text-anchor="middle" font-weight="400" fill="#555">круг</text>
+<path d="M30,175 H870" stroke="#bbb"/>
+<g transform="translate(55,190) scale(0.7)" stroke="#111" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="miter"><path d="M4,10 L96,92 M96,10 L4,92" /></g>
+<text x="90" y="284.0" font-size="16" text-anchor="middle" font-weight="400" fill="#222">крест:</text>
+<text x="90" y="304.5" font-size="16" text-anchor="middle" font-weight="400" fill="#222">нельзя</text>
+<g transform="translate(235,190) scale(0.7)" stroke="#111" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="miter"><path d="M20,50 H80" /></g>
+<text x="270" y="284.0" font-size="16" text-anchor="middle" font-weight="400" fill="#222">черта под знаком:</text>
+<text x="270" y="304.5" font-size="16" text-anchor="middle" font-weight="400" fill="#222">мягче обычного</text>
+<g transform="translate(415,190) scale(0.7)" stroke="#111" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="miter"><path d="M20,44 H80 M20,58 H80" /></g>
+<text x="450" y="284.0" font-size="16" text-anchor="middle" font-weight="400" fill="#222">две черты:</text>
+<text x="450" y="304.5" font-size="16" text-anchor="middle" font-weight="400" fill="#222">очень мягко</text>
+<g transform="translate(595,190) scale(0.7)" stroke="#111" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="miter"><circle cx="50.0" cy="50" r="5.5" fill="#111" stroke="none"/></g>
+<text x="630" y="284.0" font-size="16" text-anchor="middle" font-weight="400" fill="#222">одна точка:</text>
+<text x="630" y="304.5" font-size="16" text-anchor="middle" font-weight="400" fill="#222">слабый нагрев</text>
+<g transform="translate(775,190) scale(0.7)" stroke="#111" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="miter"><circle cx="33.0" cy="50" r="5.5" fill="#111" stroke="none"/><circle cx="50.0" cy="50" r="5.5" fill="#111" stroke="none"/><circle cx="67.0" cy="50" r="5.5" fill="#111" stroke="none"/></g>
+<text x="810" y="284.0" font-size="16" text-anchor="middle" font-weight="400" fill="#222">больше точек:</text>
+<text x="810" y="304.5" font-size="16" text-anchor="middle" font-weight="400" fill="#222">горячее</text></svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 360" font-family="Arial, sans-serif" font-size="16">
+<rect width="870" height="360" fill="#fff"/>
+<rect x="82.0" y="40.0" width="26.0" height="70.0" rx="0" fill="#e3e8ec" stroke="#333" stroke-width="2"/>
+<rect x="75.0" y="110.0" width="40.0" height="120.0" rx="0" fill="#cfd6dc" stroke="#333" stroke-width="2"/>
+<path d="M75.0 132.5Q95 129.5 115.0 110.0V118.4Q95 137.0 75.0 140.0Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M75.0 162.5Q95 159.5 115.0 140.0V148.4Q95 167.0 75.0 170.0Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M75.0 192.5Q95 189.5 115.0 170.0V178.4Q95 197.0 75.0 200.0Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M75.0 222.5Q95 219.5 115.0 200.0V208.4Q95 227.0 75.0 230.0Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M75 230H115V252L102 240L95 262L88 240L75 252Z" fill="#cfd6dc" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<rect x="245.0" y="40.0" width="40.0" height="70.0" rx="0" fill="#3c4146" stroke="#333" stroke-width="2"/>
+<rect x="245.0" y="110.0" width="40.0" height="122.0" rx="0" fill="#6b7379" stroke="#333" stroke-width="2"/>
+<path d="M245.0 132.9Q265 129.8 285.0 110.0V118.5Q265 137.4 245.0 140.5Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M245.0 163.4Q265 160.3 285.0 140.5V149.0Q265 167.9 245.0 171.0Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M245.0 193.9Q265 190.8 285.0 171.0V179.5Q265 198.4 245.0 201.5Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M245.0 224.4Q265 221.3 285.0 201.5V210.0Q265 228.9 245.0 232.0Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M245 232H285L265 246Z" fill="#6b7379" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<rect x="422.0" y="40.0" width="26.0" height="70.0" rx="0" fill="#e3e8ec" stroke="#333" stroke-width="2"/>
+<rect x="417.0" y="110.0" width="36.0" height="118.0" rx="0" fill="#cfd6dc" stroke="#333" stroke-width="2"/>
+<path d="M417.0 132.1Q435 129.2 453.0 110.0V118.3Q435 136.6 417.0 139.5Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M417.0 161.6Q435 158.7 453.0 139.5V147.8Q435 166.1 417.0 169.0Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M417.0 191.1Q435 188.2 453.0 169.0V177.3Q435 195.6 417.0 198.5Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M417.0 220.6Q435 217.7 453.0 198.5V206.8Q435 225.1 417.0 228.0Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M411 224H459V240L435 254L411 240Z" fill="#d4a017" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<rect x="589.0" y="40.0" width="32.0" height="70.0" rx="0" fill="#e3e8ec" stroke="#333" stroke-width="2"/>
+<rect x="601.0" y="46.0" width="8.0" height="40.0" rx="0" fill="#333" stroke="#333" stroke-width="2"/>
+<rect x="589.0" y="54.0" width="7.0" height="26.0" rx="3" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="614.0" y="54.0" width="7.0" height="26.0" rx="3" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="587.0" y="110.0" width="36.0" height="118.0" rx="0" fill="#cfd6dc" stroke="#333" stroke-width="2"/>
+<path d="M587.0 132.1Q605 129.2 623.0 110.0V118.3Q605 136.6 587.0 139.5Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M587.0 161.6Q605 158.7 623.0 139.5V147.8Q605 166.1 587.0 169.0Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M587.0 191.1Q605 188.2 623.0 169.0V177.3Q605 195.6 587.0 198.5Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M587.0 220.6Q605 217.7 623.0 198.5V206.8Q605 225.1 587.0 228.0Z" fill="#8d9aa5" stroke="#333" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M581 224H629V240L605 254L581 240Z" fill="#d4a017" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<rect x="766.0" y="40.0" width="18.0" height="160.0" rx="0" fill="#e3e8ec" stroke="#333" stroke-width="2"/>
+<path d="M766 200H784L800 226L775 264L750 226Z" fill="#d4a017" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<text x="95.0" y="300.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">По дереву</text>
+<text x="95.0" y="325.0" text-anchor="middle" font-size="14.5" fill="#555">тонкий шип в центре</text>
+<text x="95.0" y="345.0" text-anchor="middle" font-size="14.5" fill="#555">и два подрезателя</text>
+<text x="265.0" y="300.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">По металлу</text>
+<text x="265.0" y="325.0" text-anchor="middle" font-size="14.5" fill="#555">ровный тупой конус,</text>
+<text x="265.0" y="345.0" text-anchor="middle" font-size="14.5" fill="#555">часто тёмное, «HSS»</text>
+<text x="435.0" y="300.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">По бетону</text>
+<text x="435.0" y="325.0" text-anchor="middle" font-size="14.5" fill="#555">напайка шире тела,</text>
+<text x="435.0" y="345.0" text-anchor="middle" font-size="14.5" fill="#555">гладкий хвостовик</text>
+<text x="605.0" y="300.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">По бетону, SDS-plus</text>
+<text x="605.0" y="325.0" text-anchor="middle" font-size="14.5" fill="#555">пазы на хвостовике,</text>
+<text x="605.0" y="345.0" text-anchor="middle" font-size="14.5" fill="#555">только в перфоратор</text>
+<text x="775.0" y="300.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">По плитке, стеклу</text>
+<text x="775.0" y="325.0" text-anchor="middle" font-size="14.5" fill="#555">остриё в форме пики,</text>
+<text x="775.0" y="345.0" text-anchor="middle" font-size="14.5" fill="#555">только без удара</text>
+</svg>
