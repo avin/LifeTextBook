@@ -1,25 +1,29 @@
+/* Сайт читают и с телефонов, которые давно не обновлялись: ориентир Chrome 80 и Safari 13.
+   Без :has, :is, color-mix, inset и popover; остальное новое только там, где без него просто чуть проще вид. */
 /* Две роли цвета. Чернильный синий: шапка, заголовки, выбранное, рамки. Медный: только ссылки.
    Любой текст держит контраст не ниже 7:1 (AAA), в том числе серые подписи.
    --read-* ставит overrides/main.html, когда читатель выбрал свой цвет; фон, синий и медный повторены там в THEMES. */
 [data-md-color-scheme] {
   --md-primary-fg-color: var(--read-accent, var(--site-header));
   --md-primary-bg-color: var(--read-on-accent, #fff);
-  --md-primary-bg-color--light: color-mix(in srgb, var(--md-primary-bg-color) 85%, transparent);
+  --md-primary-bg-color--light: var(--read-on-accent-85, #ffffffd9);
   --md-footer-bg-color: var(--read-accent, var(--site-footer));
   --md-footer-fg-color: var(--read-on-accent, #fff);
   --md-typeset-a-color: var(--read-link, var(--site-link));
   --md-accent-fg-color: var(--site-decor);
-  --md-accent-fg-color--transparent: color-mix(in srgb, var(--site-tint) 11%, transparent);
+  --md-accent-fg-color--transparent: var(--read-decor-11, var(--site-tint));
   --md-typeset-color: var(--md-default-fg-color);
-  --md-typeset-table-color: color-mix(in srgb, var(--site-decor) 22%, transparent);
-  --md-typeset-table-color--light: color-mix(in srgb, var(--site-decor) 5%, transparent);
+  --md-typeset-table-color: var(--read-decor-22, var(--site-line));
+  --md-typeset-table-color--light: var(--read-decor-5, var(--site-hover));
 }
 [data-md-color-scheme="default"] {
   --site-header: #1f2a56;
   --site-footer: #171f42;
   --site-decor: var(--read-decor, #26346b);
   --site-on-decor: var(--read-on-decor, #fff);
-  --site-tint: var(--read-decor, #3d5be0);
+  --site-tint: #3d5be01c;
+  --site-line: #26346b38;
+  --site-hover: #26346b0d;
   --site-heading: var(--site-decor);
   --site-link: #823610;
   --md-default-bg-color: #ffffff;
@@ -38,7 +42,9 @@
   --site-footer: #0e1017;
   --site-decor: var(--read-decor, #aebcf5);
   --site-on-decor: var(--read-on-decor, #14171f);
-  --site-tint: var(--site-decor);
+  --site-tint: #aebcf51c;
+  --site-line: #aebcf538;
+  --site-hover: #aebcf50d;
   --site-heading: #f3f4f8;
   --site-link: #e9b384;
   --md-default-bg-color: #14171f;
@@ -78,7 +84,8 @@
   .site-header-button { width: 2.2rem; padding: 0; }
   .site-header-button span { display: none; }
 }
-.site-search { width: min(38rem, 94vw); height: min(40rem, 88vh); margin: 4vh auto auto; padding: .8rem; border: 0; border-radius: .3rem; overflow-y: auto; color: var(--md-default-fg-color); background: var(--md-default-bg-color); }
+.site-search:not([open]) { display: none; }
+.site-search { display: block; position: fixed; top: 0; right: 0; left: 0; z-index: 10; box-sizing: border-box; width: 94vw; max-width: 38rem; height: 88vh; max-height: 40rem; margin: 4vh auto auto; padding: .8rem; border: 0; border-radius: .3rem; overflow-y: auto; color: var(--md-default-fg-color); background: var(--md-default-bg-color); }
 .site-search::backdrop { background: rgba(0, 0, 0, .54); }
 .site-search__close { display: block; margin: 0 0 .5rem auto; color: var(--md-default-fg-color--light); font-size: .7rem; cursor: pointer; }
 .site-search {
@@ -112,53 +119,56 @@
 .md-content .md-typeset { font-size: calc(.8rem * var(--read-scale, 1)); }
 /* Таблицы читают наравне с текстом, поэтому шрифт тот же, а место экономят поля ячеек. */
 .md-content .md-typeset table:not([class]) { font-size: 1em; }
-.md-content .md-typeset table:not([class]) :is(th, td) { padding: .65em .9em; }
+.md-content .md-typeset table:not([class]) th, .md-content .md-typeset table:not([class]) td { padding: .65em .9em; }
 @media (max-width: 44.98em) {
   /* На телефоне узкие поля и переносы, где браузер их умеет: иначе вбок прокручивалась бы почти каждая вторая таблица. */
-  .md-content .md-typeset table:not([class]) :is(th, td) { min-width: 0; padding: .5em; hyphens: auto; hyphenate-limit-chars: 8 3 3; }
+  .md-content .md-typeset table:not([class]) th, .md-content .md-typeset table:not([class]) td { min-width: 0; padding: .5em; hyphens: auto; hyphenate-limit-chars: 8 3 3; }
 }
 /* Заголовки растут медленнее текста, иначе на телефоне в строку не входит и одно слово. */
 .md-content .md-typeset h1 { font-size: calc(1.6rem * (.6 + .4 * var(--read-scale, 1))); overflow-wrap: break-word; }
 .md-content .md-typeset h2 { font-size: calc(1.25rem * (.6 + .4 * var(--read-scale, 1))); overflow-wrap: break-word; }
 .md-content .md-typeset { line-height: var(--read-leading, 1.6); }
-@media (min-width: 60em) {
+@supports (width: min(1px, 2px)) { @media (min-width: 60em) {
   .md-content__inner { max-width: min(var(--read-width, 34) * 1rem, 100% - 2.4rem); margin-inline: auto; }
   /* 26,6rem занимают две боковые колонки с полями: широкому тексту нужна и более широкая страница. */
   .md-grid { max-width: max(61rem, (var(--read-width, 34) + 26.6) * 1rem); }
-}
+} }
 /* Свои цвета. Оттенки считаются от выбранных. */
 html[data-read-bg] body[data-md-color-scheme] {
   --md-default-bg-color: var(--read-bg);
-  --md-default-bg-color--light: color-mix(in srgb, var(--read-bg) 70%, transparent);
-  --md-default-bg-color--lighter: color-mix(in srgb, var(--read-bg) 30%, transparent);
-  --md-default-bg-color--lightest: color-mix(in srgb, var(--read-bg) 12%, transparent);
-  --md-code-bg-color: color-mix(in srgb, var(--read-bg) 93%, var(--md-default-fg-color));
+  --md-default-bg-color--light: var(--read-bg-70);
+  --md-default-bg-color--lighter: var(--read-bg-30);
+  --md-default-bg-color--lightest: var(--read-bg-12);
+  --md-code-bg-color: var(--read-code-bg);
 }
 html[data-read-fg] body[data-md-color-scheme] {
   --md-default-fg-color: var(--read-fg);
-  --md-default-fg-color--light: color-mix(in srgb, var(--read-fg) 75%, transparent);
-  --md-default-fg-color--lighter: color-mix(in srgb, var(--read-fg) 35%, transparent);
-  --md-default-fg-color--lightest: color-mix(in srgb, var(--read-fg) 15%, transparent);
+  --md-default-fg-color--light: var(--read-fg-75);
+  --md-default-fg-color--lighter: var(--read-fg-35);
+  --md-default-fg-color--lightest: var(--read-fg-15);
   --site-heading: var(--read-fg);
   --md-code-fg-color: var(--read-fg);
 }
 
-.reading { position: fixed; inset: 2.6rem .6rem auto auto; width: min(16rem, calc(100vw - 1.2rem)); max-height: calc(100vh - 3.4rem); margin: 0; padding: .8rem; border: .05rem solid var(--md-default-fg-color--lightest); border-radius: .3rem; overflow-y: auto; font-size: .7rem; color: var(--md-default-fg-color); background: var(--md-default-bg-color); box-shadow: 0 .2rem 1rem rgba(0, 0, 0, .35); }
+.reading[hidden] { display: none; }
+.reading { position: fixed; top: 2.6rem; right: .6rem; z-index: 5; box-sizing: border-box; width: 16rem; max-width: calc(100vw - 1.2rem); max-height: calc(100vh - 3.4rem); margin: 0; padding: .8rem; border: .05rem solid var(--md-default-fg-color--lightest); border-radius: .3rem; overflow-y: auto; font-size: .7rem; color: var(--md-default-fg-color); background: var(--md-default-bg-color); box-shadow: 0 .2rem 1rem rgba(0, 0, 0, .35); }
 .reading fieldset { margin: 0 0 .7rem; padding: 0; border: 0; }
 .reading legend { margin-bottom: .25rem; padding: 0; color: var(--md-default-fg-color--light); }
 .reading__row { display: flex; border: .05rem solid var(--md-default-fg-color--lighter); border-radius: .2rem; overflow: hidden; }
 .reading__row > * { flex: 1; position: relative; padding: .35rem .2rem; text-align: center; cursor: pointer; }
 .reading__row > * + * { border-left: .05rem solid var(--md-default-fg-color--lighter); }
+/* Весь пункт закрашивает <span>: он стоит сразу за своим переключателем. */
+.reading__row label { display: flex; padding: 0; }
+.reading__row label span { flex: 1; display: flex; align-items: center; justify-content: center; padding: .35rem .2rem; }
 .reading__row input { position: absolute; opacity: 0; pointer-events: none; }
-.reading__row label:has(:checked) { color: var(--site-on-decor); background: var(--site-decor); }
-.reading__row label:has(:focus-visible), .reading button:focus-visible { outline: .1rem solid var(--site-decor); outline-offset: -.15rem; }
+.reading__row :checked + span { color: var(--site-on-decor); background: var(--site-decor); }
+.reading__row :focus-visible + span, .reading button:focus-visible { outline: .1rem solid var(--site-decor); outline-offset: -.15rem; }
 .reading button { color: inherit; font-size: inherit; cursor: pointer; }
 .reading button:disabled { opacity: .35; cursor: default; }
 .reading output { cursor: default; }
 /* Шрифтов много, им нужен список в два столбца: слева без засечек, справа с засечками. */
 .reading__font .reading__row { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: column; grid-template-rows: repeat(5, auto); gap: .05rem; background: var(--md-default-fg-color--lightest); }
 .reading__font .reading__row > * { border: 0; background-color: var(--md-default-bg-color); }
-.reading__font .reading__row label:has(:checked) { background-color: var(--site-decor); }
 .reading__slider legend { display: flex; justify-content: space-between; box-sizing: border-box; width: 100%; }
 .reading__slider input { display: block; width: 100%; height: 1.2rem; margin: 0; accent-color: var(--site-decor); cursor: pointer; }
 .reading__colors { display: flex; gap: .4rem; }

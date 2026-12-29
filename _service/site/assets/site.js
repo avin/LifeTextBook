@@ -17,10 +17,12 @@
   dialog.setAttribute("aria-label", "Поиск по книгам");
   dialog.innerHTML = '<button type="button" class="site-search__close">Закрыть</button><div></div>';
   let ready;
+  // Старые Safari не знают <dialog>: там окно открывает и закрывает сам атрибут.
+  const close = () => (dialog.close ? dialog.close() : dialog.removeAttribute("open"));
   const open = async () => {
-    if (dialog.open) return;
-    dialog.showModal();
-    ready ??= Promise.all([
+    if (dialog.hasAttribute("open")) return;
+    dialog.showModal ? dialog.showModal() : dialog.setAttribute("open", "");
+    ready = ready || Promise.all([
       load("link", { rel: "stylesheet", href: new URL("pagefind/pagefind-ui.css", root).href }),
       load("script", { src: new URL("pagefind/pagefind-ui.js", root).href }),
     ]).then(() => new PagefindUI({
@@ -43,7 +45,7 @@
   let pressedOutside = false;
   dialog.addEventListener("pointerdown", (e) => { pressedOutside = outside(e); });
   dialog.addEventListener("click", (e) => {
-    if ((pressedOutside && outside(e)) || e.target.closest(".site-search__close, a")) dialog.close();
+    if ((pressedOutside && outside(e)) || e.target.closest(".site-search__close, a")) close();
   });
 
   const button = document.createElement("button");
@@ -57,6 +59,10 @@
     if ((e.code === "Slash" && !typing && !e.ctrlKey && !e.altKey && !e.metaKey) || (e.code === "KeyK" && (e.ctrlKey || e.metaKey))) {
       e.preventDefault();
       open();
+    }
+    if (e.key === "Escape") {
+      if (!dialog.close) close();
+      if (!panel.hidden) { toggle(false); settings.focus(); }
     }
   });
   // Настройки чтения: хранит и применяет их скрипт из overrides/main.html, здесь только окошко.
@@ -81,7 +87,7 @@
   const panel = document.createElement("div");
   panel.className = "reading";
   panel.id = "reading";
-  panel.popover = "auto";
+  panel.hidden = true;
   panel.setAttribute("role", "dialog");
   panel.setAttribute("aria-label", "Настройки чтения");
   panel.innerHTML = `<fieldset><legend>Размер текста</legend><div class="reading__row">
@@ -154,10 +160,20 @@
   settings.textContent = "Аа";
   settings.title = "Настройки чтения";
   settings.setAttribute("aria-label", "Настройки чтения");
-  settings.popoverTargetElement = panel;
-  panel.addEventListener("beforetoggle", () => {
-    show();
-    panel.style.right = `${Math.max(8, document.documentElement.clientWidth - settings.getBoundingClientRect().right)}px`;
+  settings.setAttribute("aria-expanded", "false");
+  settings.setAttribute("aria-controls", panel.id);
+  const toggle = (on) => {
+    if (on) {
+      show();
+      panel.style.right = `${Math.max(8, document.documentElement.clientWidth - settings.getBoundingClientRect().right)}px`;
+    }
+    panel.hidden = !on;
+    settings.setAttribute("aria-expanded", String(on));
+  };
+  settings.addEventListener("click", () => toggle(panel.hidden));
+  // Закрываем по нажатию, а не по клику: ползунок можно отпустить и за краем окошка.
+  document.addEventListener("pointerdown", (e) => {
+    if (!panel.hidden && !panel.contains(e.target) && !settings.contains(e.target)) toggle(false);
   });
 
   const mount = () => {
@@ -167,7 +183,8 @@
     // Название сайта ведёт на главную: отдельной вкладки у неё нет.
     const title = header.querySelector(".md-header__topic:first-child .md-ellipsis");
     const home = Object.assign(document.createElement("a"), { href: root.href, textContent: title.textContent.trim() });
-    title.replaceChildren(home);
+    title.textContent = "";
+    title.append(home);
   };
   document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", mount) : mount();
 })();
