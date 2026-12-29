@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{#- Настройки чтения применяются в <head>, до первой отрисовки, иначе страница мигала бы. Само окошко рисует site.js. -#}
+{% block extrahead %}
+<script>
+(() => {
+  const KEY = "lifetextbook.reading";
+  // Пустой цвет означает «как в теме».
+  const DEFAULTS = { size: "100", font: "system", leading: "1.6", width: "34", theme: "auto", bg: "", fg: "", accent: "", link: "" };
+  const COLORS = ["bg", "fg", "accent", "link"];
+  // Те же цвета, что в assets/site.css: стили здесь ещё не загружены, а запас контраста уже нужен.
+  const THEMES = { default: { bg: "#ffffff", decor: "#26346b", link: "#823610" }, slate: { bg: "#14171f", decor: "#aebcf5", link: "#e9b384" } };
+  const dark = matchMedia("(prefers-color-scheme: dark)"), html = document.documentElement;
+  let values = { ...DEFAULTS };
+  try { values = { ...DEFAULTS, ...JSON.parse(localStorage.getItem(KEY)) }; } catch {}
+  for (const name of ["size", "leading", "width"]) if (!(Number(values[name]) > 0)) values[name] = DEFAULTS[name];
+  for (const name of COLORS) if (!/^#[0-9a-f]{6}$/i.test(values[name])) values[name] = "";
+
+  const luminance = (hex) => {
+    const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= .04045 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4));
+    return .2126 * r + .7152 * g + .0722 * b;
+  };
+  const contrast = (a, b) => {
+    const [low, high] = [luminance(a), luminance(b)].sort((x, y) => x - y);
+    return (high + .05) / (low + .05);
+  };
+  // Белый текст на цветном читается лучше чёрного и на средних оттенках, поэтому чёрный только на действительно светлых.
+  const textOn = (hex) => (contrast(hex, "#ffffff") >= 3 ? "#fff" : "#000");
+  // Ссылкам и выбранным пунктам нужен заметный цвет: если он сливается с фоном, осветляем или затемняем его.
+  const readable = (hex, bg) => {
+    const to = isDark(bg) ? 255 : 0, parts = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+    for (let share = 0; ; share += .05) {
+      const mixed = "#" + parts.map((c) => Math.round(c + (to - c) * share).toString(16).padStart(2, "0")).join("");
+      if (share >= 1 || contrast(mixed, bg) >= 4.5) return mixed;
+    }
+  };
+  const isDark = (hex) => contrast(hex, "#ffffff") > contrast(hex, "#000000");
+
+  const apply = () => {
+    html.dataset.readFont = values.font;
+    html.style.setProperty("--read-scale", values.size / 100);
+    html.style.setProperty("--read-leading", values.leading);
+    html.style.setProperty("--read-width", values.width);
+    for (const name of COLORS) {
+      html.toggleAttribute("data-read-" + name, !!values[name]);
+      values[name] ? html.style.setProperty("--read-" + name, values[name]) : html.style.removeProperty("--read-" + name);
+    }
+    // Свой фон сам выбирает основу: на тёмном нужны светлый текст и светлые рамки.
+    const night = values.bg ? isDark(values.bg) : values.theme === "dark" || (values.theme !== "light" && dark.matches);
+    const scheme = night ? "slate" : "default", theme = THEMES[scheme], bg = values.bg || theme.bg;
+    document.body?.setAttribute("data-md-color-scheme", scheme);
+    const decor = (values.accent || values.bg) && readable(values.accent || theme.decor, bg);
+    const derived = {
+      "on-accent": values.accent && textOn(values.accent), decor, "on-decor": decor && textOn(decor),
+      link: (values.link || values.bg) && readable(values.link || theme.link, bg),
+    };
+    for (const name in derived) derived[name] ? html.style.setProperty("--read-" + name, derived[name]) : html.style.removeProperty("--read-" + name);
+  };
+  apply();
+  dark.addEventListener("change", apply);
+  if (!document.body) new MutationObserver((_, observer) => {
+    if (document.body) { observer.disconnect(); apply(); }
+  }).observe(html, { childList: true });
+  window.reading = {
+    contrast,
+    get: () => ({ ...values }),
+    set(changes) {
+      values = changes ? { ...values, ...changes } : { ...DEFAULTS };
+      try { localStorage.setItem(KEY, JSON.stringify(values)); } catch {}
+      apply();
+    },
+  };
+})();
+</script>
+{% endblock %}

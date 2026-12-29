@@ -6,6 +6,7 @@ docs_dir: docs
 
 theme:
   name: material
+  custom_dir: overrides
   language: ru
   font: false
   icon:
@@ -19,23 +20,14 @@ theme:
     - navigation.instant
     - toc.follow
     - content.code.copy
-  palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: teal
-      accent: teal
-      toggle: {icon: material/weather-night, name: Тёмная тема}
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: teal
-      accent: teal
-      toggle: {icon: material/weather-sunny, name: Светлая тема}
+  # Цвета заданы в assets/site.css, тему выбирают в настройках чтения: overrides/main.html
+  palette: {scheme: default, primary: custom, accent: custom}
 
 plugins:
   - privacy   # внешние скрипты (mermaid) кладёт на сам сайт
 
 # Встроенный поиск плохо ищет по-русски, вместо него Pagefind.
-extra_css: [assets/site.css]
+extra_css: [assets/fonts/fonts.css, assets/site.css]
 extra_javascript: [assets/site.js]
 
 extra:

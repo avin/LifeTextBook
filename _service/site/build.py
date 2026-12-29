@@ -87,6 +87,7 @@ def main():
         else:
             shutil.copyfile(path, copy)
     shutil.copytree(HERE / "assets", docs / "assets")
+    shutil.copytree(HERE / "overrides", src / "overrides", dirs_exist_ok=True)
     base = (HERE / "mkdocs.yml").read_text(encoding="utf-8")
     nav = json.dumps(site_nav(), ensure_ascii=False)  # JSON годится как YAML
     (src / "mkdocs.yml").write_text(f"{base}\nnav: {nav}\n", encoding="utf-8")
