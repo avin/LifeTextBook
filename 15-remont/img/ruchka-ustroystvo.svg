@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 480" font-family="Arial, sans-serif" font-size="16">
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+</defs>
+<rect width="780" height="480" fill="#fff"/>
+<rect x="20" y="190" width="480" height="80" fill="#e6cf9f" stroke="#444" stroke-width="1.5"/>
+<text x="70" y="236" text-anchor="middle" >дверь</text>
+<rect x="330" y="212" width="170" height="36" fill="#b0bec5" stroke="#444" stroke-width="1.5"/>
+<rect x="496" y="196" width="8" height="68" fill="#90a4ae" stroke="#444" stroke-width="1.5"/>
+<path d="M504 214H530L542 246H504z" fill="#90a4ae" stroke="#444" stroke-width="1.5"/>
+<rect x="393" y="120" width="14" height="220" fill="#607d8b" stroke="#444" stroke-width="1.5"/>
+<rect x="350" y="288" width="100" height="14" fill="#cfd8dc" stroke="#444" stroke-width="1.5"/>
+<rect x="346" y="318" width="108" height="16" fill="#eceff1" stroke="#444" stroke-width="1.5"/>
+<rect x="387" y="354" width="26" height="40" fill="#9fb0b8" stroke="#444" stroke-width="1.5"/>
+<rect x="210" y="380" width="203" height="22" fill="#9fb0b8" stroke="#444" stroke-width="1.5"/>
+<path d="M366 310L366 270" stroke="#444" stroke-width="3" fill="none" />
+<path d="M434 310L434 270" stroke="#444" stroke-width="3" fill="none" />
+<rect x="350" y="158" width="100" height="14" fill="#cfd8dc" stroke="#444" stroke-width="1.5"/>
+<rect x="346" y="126" width="108" height="16" fill="#eceff1" stroke="#444" stroke-width="1.5"/>
+<rect x="387" y="66" width="26" height="40" fill="#9fb0b8" stroke="#444" stroke-width="1.5"/>
+<rect x="210" y="58" width="203" height="22" fill="#9fb0b8" stroke="#444" stroke-width="1.5"/>
+<path d="M366 150L366 190" stroke="#444" stroke-width="3" fill="none" />
+<path d="M434 150L434 190" stroke="#444" stroke-width="3" fill="none" />
+<circle cx="413" cy="92" r="5" fill="#c62828"/><path d="M420 92L560 70" stroke="#c62828" stroke-width="1.3" fill="none" />
+<text x="565" y="75" text-anchor="start" fill="#c62828">стопорный винт</text>
+<path d="M455 134L560 120" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="565" y="125" text-anchor="start" >декоративное кольцо</text>
+<path d="M436 160L560 160" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="565" y="165" text-anchor="start" >розетка на двух винтах</text>
+<path d="M470 222L560 205" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="565" y="210" text-anchor="start" >защёлка с язычком</text>
+<path d="M408 320L560 300" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="565" y="305" text-anchor="start" >квадратный стержень</text>
+<text x="250" y="52" text-anchor="middle" >ручка</text>
+<path d="M400 410L400 430" stroke="#888" stroke-width="1.3" fill="none" />
+<path d="M504 268L504 430" stroke="#888" stroke-width="1" fill="none" stroke-dasharray="4 3"/>
+<path d="M400 345L400 430" stroke="#888" stroke-width="1" fill="none" stroke-dasharray="4 3"/>
+<path d="M400 425L504 425" stroke="#222" stroke-width="1.3" fill="none" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="515" y="431" text-anchor="start" >удаление, чаще 45 или 50 мм</text>
+<text x="20" y="465" text-anchor="start" fill="#555">Вид сверху, детали раздвинуты. Справа торец двери.</text>
+</svg>

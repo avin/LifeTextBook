@@ -1,0 +1,28 @@
+[
+ {
+  "file": "shvy",
+  "cols": 2,
+  "panels": [
+   {
+    "prompt": "Extreme close-up from directly above of a flat dark grey steel plate with one horizontal arc weld bead across the middle of the frame, realistic metal texture. The bead is straight, even in width, slightly convex, with fine regular ripples like stacked coins, blending smoothly into the plate at both edges.",
+    "caption": "Ровный шов",
+    "seed": 4
+   },
+   {
+    "prompt": "Extreme close-up from directly above of a flat dark grey steel plate with one horizontal arc weld bead across the middle of the frame, realistic metal texture. The bead is a tall narrow rounded rope of metal sitting high on top of the plate, with steep sides and a sharp dark groove where it meets the plate, clearly not fused.",
+    "caption": "Лежит горкой, не слился с краями",
+    "seed": 2
+   },
+   {
+    "prompt": "Extreme close-up from directly above of a flat dark grey steel plate with one horizontal arc weld bead across the middle of the frame, realistic metal texture. In the middle of the bead there is one large round burned-through hole with melted edges, black emptiness visible through the hole.",
+    "caption": "Дыра",
+    "seed": 4
+   },
+   {
+    "prompt": "Extreme close-up from directly above of a flat dark grey steel plate with one horizontal arc weld bead across the middle of the frame, realistic metal texture. The bead is covered with many small round open pores and pinholes, like the crumb of bread, a spongy pitted surface.",
+    "caption": "Поры",
+    "seed": 4
+   }
+  ]
+ }
+]

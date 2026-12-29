@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 365" font-family="Arial, sans-serif" font-size="16">
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+</defs>
+<rect width="740" height="365" fill="#fff"/>
+<text x="180" y="30" text-anchor="middle" font-weight="bold">Маяк цел</text>
+<text x="560" y="30" text-anchor="middle" font-weight="bold">Маяк лопнул</text>
+<rect x="20" y="45" width="320" height="250" fill="#ddd6c9" stroke="#444" stroke-width="1.5"/>
+<path d="M80 295L115 240L138 222L170 175L196 150L225 105L252 85L282 45H287L259 90L234 110L203 154L180 180L147 227L123 245L85 295z" fill="#4a4038" stroke="none"/>
+<g transform="rotate(38 185.5 166)"><rect x="100.5" y="151" width="170" height="30" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<text x="137.5" y="171" text-anchor="middle" font-size="14">12.01</text>
+</g><path d="M82 190L98 190" stroke="#1f4e8c" stroke-width="2.5" fill="none" />
+<path d="M90 182L90 198" stroke="#1f4e8c" stroke-width="2.5" fill="none" />
+<path d="M152 247L168 247" stroke="#1f4e8c" stroke-width="2.5" fill="none" />
+<path d="M160 239L160 255" stroke="#1f4e8c" stroke-width="2.5" fill="none" />
+<rect x="400" y="45" width="320" height="250" fill="#ddd6c9" stroke="#444" stroke-width="1.5"/>
+<path d="M460 295L495 240L518 222L550 175L576 150L605 105L632 85L662 45H673L645 90L620 110L589 154L566 180L533 227L509 245L471 295z" fill="#4a4038" stroke="none"/>
+<g transform="rotate(38 568.5 166)"><path d="M480.5 151H561.5L566.5 160L560.5 170L564.5 181H480.5z" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<path d="M656.5 151H573.5L578.5 160L572.5 170L576.5 181H656.5z" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<text x="520.5" y="171" text-anchor="middle" font-size="14">12.01</text>
+</g><path d="M462 190L478 190" stroke="#1f4e8c" stroke-width="2.5" fill="none" />
+<path d="M470 182L470 198" stroke="#1f4e8c" stroke-width="2.5" fill="none" />
+<path d="M538 247L554 247" stroke="#1f4e8c" stroke-width="2.5" fill="none" />
+<path d="M546 239L546 255" stroke="#1f4e8c" stroke-width="2.5" fill="none" />
+<text x="180" y="322" text-anchor="middle" >трещина стоит</text>
+<text x="560" y="322" text-anchor="middle" fill="#c62828">трещина растёт: нужен осмотр</text>
+<text x="20" y="352" text-anchor="start" fill="#555" font-size="14">Полоска гипса с датой. Между крестами раз в неделю измеряют расстояние.</text>
+</svg>

@@ -1,0 +1,253 @@
+[
+  {
+    "file": "slr-poza",
+    "prompt": "Correct posture for chest compressions on an adult. Side view from floor level. An adult casualty lies flat on the back on a hard floor, head at the left. A rescuer kneels close beside the chest. The rescuer's shoulders are exactly above the hands, both arms completely straight, elbows locked, vertical like columns, the back leaning forward from the hips so the body weight goes straight down. The heel of the lower hand is on the centre of the chest, on the breastbone between the nipples, the second hand on top, fingers interlocked and lifted off the ribs. One thin teal vertical arrow pointing down runs alongside the straight arms. Casualty wears a thin T-shirt. The casualty's eyes are closed. The rescuer's hands are on the chest, not on the belly and not on the throat; the elbows are not bent. No text.",
+    "page": "02-soznanie-i-dyhanie/01-slr-vzroslyj.md, «Как давить правильно», после «Поза»",
+    "codex": true,
+    "queue": 1,
+    "retouched": "убраны точки на футболке"
+  },
+  {
+    "file": "slr-ladoni",
+    "prompt": "Close-up of hand placement for adult chest compressions, seen from above at a slight angle. Bare male chest of a casualty lying on the back, head towards the top of the picture, neck, collarbones, nipples and lower edge of the ribs visible for orientation. The heel of the rescuer's lower hand is placed exactly in the middle of the chest on the lower half of the breastbone, on the midline between the nipples, clearly above the lower end of the breastbone and not on the belly and not on the left side. The second hand lies directly on top, fingers of both hands interlocked and pulled up so that only the heel of the hand touches the chest. Rescuer's forearms come in from the right side of the picture, straight. A faint teal vertical line marks the breastbone midline. No text.",
+    "page": "02-soznanie-i-dyhanie/01-slr-vzroslyj.md, «Как давить правильно», после «Место»",
+    "codex": true,
+    "queue": 1,
+    "retouched": "руки сдвинуты на среднюю линию"
+  },
+  {
+    "file": "na-bok",
+    "prompt": "Exactly four equal panels in a 2 by 2 grid, step-by-step recovery position, every panel seen from directly overhead (bird's eye view), same casualty (adult in teal T-shirt and grey trousers) with the head towards the top of the panel, and the same rescuer (in a beige sweater) kneeling at the LEFT edge of the panel. Panel 1 (top left): casualty flat on the back, the arm nearest to the rescuer is stretched out to the left at a right angle to the body, palm up; the other arm lies along the body; legs straight. Panel 2 (top right): additionally the rescuer has brought the casualty's far arm across the chest and holds the BACK of that hand against the casualty's cheek on the rescuer's side. Panel 3 (bottom left): the rescuer still holds that hand at the cheek, and with the other hand grips the casualty's FAR knee, which is bent up with the foot flat on the floor; the near leg stays straight. Panel 4 (bottom right): the casualty has been rolled towards the rescuer and lies on the side, facing left towards the rescuer, cheek resting on the back of the own hand, head tilted slightly back, mouth open and pointing down to the floor, the lower arm stretched out in front, the upper leg bent at the hip and knee at right angles with the knee on the floor in front, the lower leg straight. In every panel the head of the casualty is at the top and the rescuer is at the left, so the near arm is always the one on the left side of the picture and the far arm and far leg are on the right side. The rescuer kneels beside the chest and hips, never at the head. Before finishing, check each panel: exactly two arms and two legs per person. No text. Critical details: in panels 2 and 3 the far hand crosses over the chin and its back rests against the cheek that is nearer to the helper, on the helper's side of the face, and the helper holds it there. In panel 4 the lower arm stays stretched out on the floor at a right angle to the body, clearly visible, and only the upper hand lies under the cheek.",
+    "page": "02-soznanie-i-dyhanie/README.md, после шагов «Как повернуть на бок»",
+    "codex": true,
+    "queue": 1
+  },
+  {
+    "file": "udushe-vzroslyj",
+    "prompt": "Two panels side by side, first aid for a choking adult. Left panel, side view: the choking man leans strongly forward from the waist, his head lower than his chest, hand at his throat; the helper stands to his side and slightly behind, supports his chest with one arm, and with the heel of the other open hand strikes between his shoulder blades. Right panel, three-quarter front view: the helper stands close behind the choking man, both arms around his waist; one hand is a fist, thumb side against the belly, placed in the middle of the belly just above the navel and clearly below the ribs and breastbone; the other hand clasps the fist; the man leans slightly forward. A small teal arrow at the fist points inward and upward. Both adults clothed. No text.",
+    "page": "02-soznanie-i-dyhanie/05-podavilsya-vzroslyj.md, «Как бить и как толкать»",
+    "codex": true,
+    "queue": 1
+  },
+  {
+    "file": "udushe-mladenec",
+    "prompt": "Two panels of equal size side by side, first aid for a choking baby younger than one year. An adult sits on a chair, seen from the side. Left panel: the baby lies face down along the adult's forearm, which rests on the adult's thigh; the baby's head is clearly LOWER than its bottom; the adult's fingers support the baby's jaw without covering the mouth or squeezing the throat; the heel of the adult's other hand strikes between the baby's shoulder blades. Right panel: the baby lies face up on the adult's other forearm, which rests on the thigh; the adult's hand supports the back of the baby's head; the head is again clearly LOWER than the bottom; two fingertips of the adult's other hand press on the breastbone in the centre of the baby's chest, just below the nipple line, not on the belly. The baby wears a simple bodysuit. No text.",
+    "page": "02-soznanie-i-dyhanie/06-podavilsya-rebenok.md, после шагов «До года»",
+    "codex": true,
+    "queue": 1,
+    "retouched": "кадры повёрнуты, голова ниже тела, подписи"
+  },
+  {
+    "file": "elektrody",
+    "prompt": "Defibrillator training on a plastic CPR training manikin: a smooth light-grey plastic torso with a simple plastic head, lying on its back on a floor, seen straight from above, head at the top of the picture. It is clearly a dummy with visible plastic seams, neutral, no anatomical detail. Two adhesive electrode pads of an automated external defibrillator are stuck on it. Pad one: white rectangular pad with rounded corners just below the collarbone on the left side of the picture, beside the breastbone, not on it. Pad two: identical pad on the right side of the picture, on the side of the chest directly below the armpit, clearly lower than pad one. The pads lie on a diagonal line across the chest. Thin cables run from both pads to a small teal and white portable device on the floor at the right. No text.",
+    "page": "02-soznanie-i-dyhanie/03-defibrillyator.md, после списка шагов",
+    "codex": true,
+    "queue": 1
+  },
+  {
+    "file": "proverka-dyhaniya",
+    "prompt": "First aid, checking the breathing of an unconscious adult. Side view. The casualty, a clothed middle-aged man, lies flat on his back on a floor, head at the left, feet at the right. The rescuer, a woman, kneels beside his head on the far side, so that nothing hides the casualty's face. One of her palms rests on his forehead and tilts his head clearly back; two fingertips of her other hand lift the bony tip of his chin, so his chin points up. She bends low so that her ear and cheek are right above his mouth and nose, and her face is turned towards his feet: her eyes look along his chest. His mouth is slightly open. Nothing under his neck or head. No one touches the throat.",
+    "page": "02-soznanie-i-dyhanie/README.md, после списка шагов в начале",
+    "codex": true,
+    "queue": 1
+  },
+  {
+    "file": "slr-mladenec-obhvat",
+    "prompt": "Chest compressions on a baby younger than one year with two thumbs. The baby lies on the back on a firm flat table, wearing only a diaper, eyes closed, head at the top in neutral position, seen from above. Two adult hands encircle the baby's chest from both sides high under the armpits, fingers support the back. Both thumbs lie side by side on the breastbone in the centre of the chest, touching the line between the nipples from below, not more than one thumb-width under it. The whole upper belly below the ribs stays free and visible. No text.",
+    "page": "02-soznanie-i-dyhanie/02-slr-deti.md, после «Другой способ»",
+    "codex": true,
+    "queue": 1,
+    "retouched": "большие пальцы подняты к линии сосков"
+  },
+  {
+    "file": "udushe-grud",
+    "prompt": "First aid for a choking pregnant woman: chest thrusts instead of belly thrusts. Three-quarter front view. A visibly pregnant woman stands, leaning slightly forward, a hand at her throat. The helper stands close behind her, arms pass under her armpits and around her chest; the fist lies on the lower half of her breastbone, in the middle of the chest, the other hand clasps the fist. Hands are high above the pregnant belly, which nobody touches. A small teal arrow at the fist points straight back towards the helper, horizontally. Both clothed, calm. No text. Critical details: the clasped fists lie at the level of the bust line, on the breastbone between the breasts, clearly above the underbust fold. The arrow starts in front of the fists and its head points towards the helper's body.",
+    "page": "02-soznanie-i-dyhanie/05-podavilsya-vzroslyj.md, «Беременные и полные люди»",
+    "codex": true,
+    "queue": 1
+  },
+  {
+    "file": "slr-vdoh",
+    "prompt": "Mouth-to-mouth rescue breath for an adult, close side view, calm medical handbook drawing. The unconscious casualty lies on the back, eyes closed, head at the left, tilted well back, chin pointing up. The rescuer's one hand lies on the casualty's forehead and its thumb and index finger pinch the soft part of the casualty's nose closed. Two fingers of the other hand lift the bony tip of the chin. The rescuer's lips fully cover and seal around the casualty's open mouth. The casualty's chest at the right side of the picture is visibly rising, marked by one small teal upward arrow above the chest. Both adults clothed. No text.",
+    "codex": true,
+    "queue": 2,
+    "page": "02-soznanie-i-dyhanie/01-slr-vzroslyj.md, после шагов «Как делать вдохи»"
+  },
+  {
+    "file": "mladenec-vdoh",
+    "prompt": "Rescue breath for a baby younger than one year, close side view, calm medical handbook drawing. The baby lies on the back on a firm table, eyes closed, head in a neutral position, face straight up, not tilted far back. An adult bends over the baby and the adult's wide open mouth covers BOTH the mouth and the nose of the baby at the same time, lips sealed against the baby's face all around. One adult hand rests on the baby's forehead, one fingertip of the other hand supports the bony tip of the chin. No text.",
+    "codex": true,
+    "queue": 2,
+    "page": "02-soznanie-i-dyhanie/02-slr-deti.md, «Как дышать за маленького ребёнка»"
+  },
+  {
+    "file": "turniket",
+    "prompt": "Three panels in a row from left to right showing how to apply a windlass strap tourniquet on an upper arm over a shirt sleeve. The arm hangs down, shoulder at the top. A small red stain on the sleeve marks a wound low on the upper arm, just above the elbow. The wide black strap sits higher than the wound, between the wound and the shoulder, with a clear gap of about three finger-widths between strap and stain. Panel 1: the strap goes around the arm through the buckle, a hand pulls the free end tight, the short rod is still loose. Panel 2: fingers twist the rod (windlass) like turning a key, a small curved teal arrow shows rotation. Panel 3: the rod is locked in the plastic clip holder on the strap, a hand with a marker writes on the small white tag strip of the tourniquet; the tag is blank. The same tourniquet in all panels. No text.",
+    "codex": true,
+    "queue": 2,
+    "page": "03-krovotecheniya-i-rany/01-zhgut.md, «Как наложить турникет»",
+    "retouched": "кадр 3 отрезан: вороток не в держателе"
+  },
+  {
+    "file": "promyt-glaz",
+    "prompt": "Rinsing a chemical out of one eye, close-up of the face over a bathroom sink. The person's head is turned to the side so that the affected eye is the LOWER one and the healthy eye is above it. The person's own fingers hold the eyelids of the lower eye open. A gentle stream of clear water from a plain bottle held by a second hand falls on the inner corner of the lower eye, next to the nose, flows across the open eye to the outer corner at the temple and down into the sink, away from the healthy eye, which stays dry. A thin teal arrow shows the flow from the inner corner to the outer corner. No text.",
+    "codex": true,
+    "queue": 2,
+    "page": "05-ozhogi-zhara-holod-tok/01-himicheskie-ozhogi.md, после шагов «В глаз»",
+    "retouched": "стрелка развёрнута"
+  },
+  {
+    "file": "rautek",
+    "prompt": "Rautek grip, dragging an adult casualty away from danger, side three-quarter view. The casualty is half sitting, back leaning against the helper's front, legs stretched out along the ground. The helper stands behind, knees bent, back straight, both arms passed under the casualty's armpits from behind. ONE forearm of the casualty is bent across the casualty's upper belly, horizontally; the helper grips that single forearm from above with both hands, one hand near the wrist and the other near the elbow. The casualty's other arm hangs free. The helper steps backwards, the casualty's heels slide on the floor. A teal arrow on the ground points backwards, the way the helper walks. No text. Critical details: the casualty has exactly two arms, one bent across the belly and one hanging. The helper's two bare forearms come out from under both armpits, and both of the helper's hands hold the same single forearm of the casualty.",
+    "codex": true,
+    "queue": 2,
+    "page": "01-pervye-minuty/01-bezopasnost.md, после шагов захвата"
+  },
+  {
+    "file": "fiksaciya",
+    "prompt": "Two panels side by side: immobilising an injured limb against the person's own body. Left panel: a seated adult, the injured arm bent at the elbow at a right angle and lying across the chest, supported by a triangular cloth sling tied around the neck that holds the forearm from elbow to wrist, fingers visible; a second wide strip of cloth goes horizontally around the torso over the sling and the upper arm and holds the arm to the body, passing under the opposite armpit. Right panel: an adult lying on the back, both legs straight and touching side by side; four wide strips of cloth, each going around BOTH legs together, two above the knees and two below, none on the sore spot in the middle of one shin, which is marked with a faint red glow; soft folded cloth between the knees and between the ankles; shoes on. No text.",
+    "codex": true,
+    "queue": 2,
+    "page": "04-travmy/04-ruki-i-nogi.md, «Как зафиксировать», после «Нога»",
+    "retouched": "пятно уменьшено"
+  },
+  {
+    "file": "slr-mladenec",
+    "prompt": "Chest compressions on a baby younger than one year with two fingers. The baby lies on the back on a firm flat table, wearing only a diaper, head at the top in neutral position, seen from above. The tips of the index and middle fingers of ONE adult hand press on the breastbone in the centre of the chest, just below the line between the nipples; the other adult hand rests on the forehead. Not on the belly. No text.",
+    "page": "02-soznanie-i-dyhanie/02-slr-deti.md, «Как давить младенцу», стоит"
+  },
+  {
+    "file": "golova-derzhat",
+    "prompt": "A person lies flat on the back on grass, looking straight up at the sky, chin level. A helper kneels behind the top of the person's head and steadies the head with both palms, one on each temple, fingers spread along the cheeks. The helper's elbows rest on their own thighs. Seen from the front and above.",
+    "page": "04-travmy/02-sheya-i-spina.md, «Как держать голову»",
+    "seed": 2
+  },
+  {
+    "file": "davyashchaya-povyazka",
+    "panels": [
+      {
+        "prompt": "Close-up of a human forearm lying horizontally on a white table, elbow on the left side, open hand on the right side, palm up. A hand in a teal medical glove presses a thick folded stack of white gauze pads down onto the middle of the forearm with the flat palm.",
+        "caption": "1. Салфетки на рану, прижать",
+        "seed": 1
+      },
+      {
+        "prompt": "Close-up of a human forearm lying horizontally on a white table, elbow on the left side, open hand on the right side, palm up. A hand in a teal medical glove winds a roll of white gauze bandage tightly around the middle of the forearm, over a thick stack of white gauze pads.",
+        "caption": "2. Бинтовать с натяжением над подушкой",
+        "seed": 1
+      },
+      {
+        "prompt": "Close-up of a human forearm lying horizontally on a white table, elbow on the left side, open hand on the right side, palm up. The middle of the forearm is wrapped in a neat white gauze bandage with a small flat knot. Two fingers in a teal medical glove gently squeeze the tip of the middle finger of the open hand.",
+        "caption": "3. Готово: пальцы тёплые и розовые",
+        "seed": 1
+      }
+    ],
+    "page": "03-krovotecheniya-i-rany/README.md, «Давящая повязка»",
+    "cols": 3
+  },
+  {
+    "file": "nos",
+    "prompt": "Side profile portrait of a calm seated adult pinching their own nostrils closed between thumb and index finger, the fingertips squeezing both soft wings of the nose. The head is bowed forward, eyes looking down, mouth slightly open to breathe. Clean healthy skin. One hand only. The fingertips are at the very bottom of the nose, on the nostril wings, and the bony bridge above them stays free and visible.",
+    "page": "03-krovotecheniya-i-rany/04-nos-zub-palec.md, «Почему голову не запрокидывают»",
+    "codex": true,
+    "queue": 2
+  },
+  {
+    "file": "palec-paket",
+    "prompt": "A transparent plastic bag full of water and ice cubes stands on a white table. Inside it floats a second, smaller sealed zip bag containing a small roll of damp white gauze.",
+    "page": "03-krovotecheniya-i-rany/04-nos-zub-palec.md, «Почему палец не кладут на лёд»",
+    "seed": 1
+  },
+  {
+    "file": "taz",
+    "prompt": "Side view of the whole body of an adult resting flat on the back on a mat, like in a relaxation yoga pose. A round bolster made of a rolled jacket lies on the mat underneath the slightly bent knees and supports them. Legs together, heels resting on the mat beyond the bolster, wearing grey trousers and plain brown leather ankle boots.",
+    "page": "04-travmy/03-grud-zhivot-taz.md, «Перелом таза»",
+    "seed": 3
+  },
+  {
+    "file": "otmorozhenie",
+    "panels": [
+      {
+        "prompt": "A person's forearm lies on a white table, seen from above. The whole hand is hidden inside a round bulky wrapping shaped like a boxing glove, closed at the end: several layers of white gauze bandage.",
+        "caption": "1. Марля",
+        "seed": 1
+      },
+      {
+        "prompt": "A person's forearm lies on a white table, seen from above. The whole hand is hidden inside a round bulky wrapping shaped like a boxing glove, closed at the end: a very thick fluffy layer of white cotton wool.",
+        "caption": "2. Толстый слой ваты",
+        "seed": 1
+      },
+      {
+        "prompt": "A person's forearm lies on a white table, seen from above. The whole hand is hidden inside a round bulky wrapping shaped like a boxing glove, closed at the end: a thick teal woollen scarf wound around it many times.",
+        "caption": "3. Ткань",
+        "seed": 1
+      },
+      {
+        "prompt": "A person's forearm lies on a white table, seen from above. The whole hand is hidden inside a round bulky wrapping shaped like a boxing glove, closed at the end: a teal woollen scarf covered on the outside with shiny transparent plastic film.",
+        "caption": "4. Снаружи плёнка",
+        "seed": 1
+      }
+    ],
+    "page": "05-ozhogi-zhara-holod-tok/03-pereohlazhdenie-i-otmorozhenie.md, «Отморожение»",
+    "cols": 2
+  },
+  {
+    "file": "insult",
+    "panels": [
+      {
+        "prompt": "Medical illustration, front portrait of an older woman with facial palsy of one half of the face. The mouth is strongly crooked and pulled to one side: one corner is lifted in a half smile, the other corner droops low towards the chin, the cheek on that side sags and its eyelid is lower.",
+        "caption": "Угол рта не поднимается",
+        "seed": 2
+      },
+      {
+        "prompt": "Front view of an older man sitting on a chair with both arms stretched forward. One arm is held at shoulder height, the other arm has sunk down to the level of his waist.",
+        "caption": "Одна рука опускается",
+        "seed": 1
+      }
+    ],
+    "page": "07-vnezapnye-sostoyaniya/02-insult.md, после списка шагов",
+    "cols": 2
+  },
+  {
+    "file": "kleshch",
+    "prompt": "Macro side view of a tick attached to human skin. Fine pointed metal tweezers come in low, parallel to the skin, and grip the tick by its tiny head right at the skin surface. The round brown belly of the tick is free above the tweezers.",
+    "page": "08-ukusy/01-kleshch.md, после списка шагов",
+    "seed": 1
+  },
+  {
+    "file": "aptechka",
+    "panels": [
+      {
+        "prompt": "Top view on an off-white table, objects neatly laid out with gaps: two folded blue medical masks and two pairs of teal nitrile gloves.",
+        "caption": "Маски, перчатки",
+        "seed": 2
+      },
+      {
+        "prompt": "Top view on an off-white table, objects neatly laid out with gaps: one mouth-to-mouth resuscitation face shield: a square transparent plastic sheet with a round white valve mouthpiece in the centre.",
+        "caption": "Устройство «Рот-Устройство-Рот»",
+        "seed": 1
+      },
+      {
+        "prompt": "Top view on an off-white table, objects neatly laid out with gaps: one coiled flat rubber tourniquet band of orange-brown colour with a plastic fastener.",
+        "caption": "Жгут",
+        "seed": 1
+      },
+      {
+        "prompt": "Top view on an off-white table, objects neatly laid out with a gap: one narrow small roll of white gauze bandage on the left and one wide large roll of white gauze bandage on the right.",
+        "caption": "Бинты двух размеров",
+        "seed": 1
+      },
+      {
+        "prompt": "Top view on an off-white table, objects neatly laid out with gaps: a stack of square white sterile gauze pads and one roll of white adhesive tape.",
+        "caption": "Салфетки, пластырь",
+        "seed": 1
+      },
+      {
+        "prompt": "Top view on an off-white table, objects neatly laid out with gaps: one folded shiny silver and gold foil rescue blanket and one pair of blunt-tipped bandage scissors.",
+        "caption": "Покрывало, ножницы",
+        "seed": 2
+      }
+    ],
+    "page": "11-aptechka/README.md, после таблицы автоаптечки",
+    "cols": 3
+  }
+]

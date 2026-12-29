@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="sans-serif" font-size="20" fill="#222">
+<rect width="800" height="300" fill="#fff"/>
+<g fill="#cfe0e0"><rect x="30" y="16" width="240" height="212" rx="10"/><rect x="280" y="16" width="240" height="212" rx="10"/><rect x="530" y="16" width="240" height="212" rx="10"/></g>
+<g stroke="#c79a3a" stroke-width="4"><circle cx="150" cy="125" r="78" fill="#f0d27a"/><circle cx="400" cy="125" r="84" fill="#f4dc92"/><path d="M650 32c40-8 82 18 92 52 12 38-6 60-10 84-8 38-48 52-86 50-46 0-88-22-94-62-6-34 2-56 20-84 16-26 44-34 78-40z" fill="#f8eabf"/></g>
+<path d="M150 100c16-2 27 10 26 26s-12 25-27 24-25-11-24-26 10-23 25-24z" fill="#fff"/>
+<g text-anchor="middle"><text x="150" y="252" font-weight="bold">рано</text><text x="150" y="280">в середине белая точка</text><text x="400" y="252" font-weight="bold">готово</text><text x="400" y="280">цвет ровный, край упругий</text><text x="650" y="252" font-weight="bold">переварено</text><text x="650" y="280">разбухло, край рыхлый</text></g>
+</svg>

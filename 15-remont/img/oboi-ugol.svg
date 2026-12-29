@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 345" font-family="Arial, sans-serif" font-size="16">
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+</defs>
+<rect width="880" height="345" fill="#fff"/>
+<text x="150" y="30" text-anchor="middle" font-weight="bold">1. Первое полотно</text>
+<path d="M20 60H280V90H50V300H20z" fill="#ddd6c9" stroke="#444" stroke-width="1.5"/>
+<path d="M54 300V94H104" fill="none" stroke="#1f7a7a" stroke-width="6"/>
+<path d="M57 115L104 115" stroke="#222" stroke-width="1.3" fill="none" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="82" y="138" text-anchor="start" >1–2 см</text>
+<text x="440" y="30" text-anchor="middle" font-weight="bold">2. Второе внахлёст</text>
+<path d="M310 60H570V90H340V300H310z" fill="#ddd6c9" stroke="#444" stroke-width="1.5"/>
+<path d="M344 300V94H394" fill="none" stroke="#1f7a7a" stroke-width="6"/>
+<path d="M352 102H402L408 95H570" fill="none" stroke="#d0762b" stroke-width="6"/>
+<text x="385" y="135" text-anchor="start" >слои перекрылись</text>
+<text x="730" y="30" text-anchor="middle" font-weight="bold">3. Прорезать оба слоя</text>
+<path d="M600 60H860V90H630V300H600z" fill="#ddd6c9" stroke="#444" stroke-width="1.5"/>
+<path d="M634 300V94H658" fill="none" stroke="#1f7a7a" stroke-width="6"/>
+<path d="M660 94H860" fill="none" stroke="#d0762b" stroke-width="6"/>
+<path d="M659 150L659 100" stroke="#c62828" stroke-width="3" fill="none" marker-end="url(#r)"/>
+<text x="675" y="150" text-anchor="start" >нож</text>
+<text x="675" y="175" text-anchor="start" >стык без нахлёста</text>
+<path d="M60 320L95 320" stroke="#1f7a7a" stroke-width="6" fill="none" />
+<text x="103" y="326" text-anchor="start" >первое полотно</text>
+<path d="M260 320L295 320" stroke="#d0762b" stroke-width="6" fill="none" />
+<text x="303" y="326" text-anchor="start" >второе полотно</text>
+<text x="460" y="326" text-anchor="start" fill="#555">Вид сверху: угол комнаты, стены серые.</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 335" font-family="Arial, sans-serif" font-size="16">
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e7d32"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1565c0"/></marker></defs>
+<rect width="950" height="335" fill="#fff"/>
+<text x="20" y="30" font-size="18" text-anchor="start" fill="#222" font-weight="bold">Пример: сложная техника, гарантия 1 год, срок службы 10 лет</text>
+<path d="M180 62V300" fill="none" stroke="#999" stroke-width="1.5"  stroke-dasharray="4 4"/>
+<text x="180" y="54" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">передача</text>
+<path d="M340 62V300" fill="none" stroke="#999" stroke-width="1.5"  stroke-dasharray="4 4"/>
+<text x="340" y="54" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">15 дней</text>
+<path d="M520 62V300" fill="none" stroke="#999" stroke-width="1.5"  stroke-dasharray="4 4"/>
+<text x="520" y="54" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">1 год</text>
+<path d="M690 62V300" fill="none" stroke="#999" stroke-width="1.5"  stroke-dasharray="4 4"/>
+<text x="690" y="54" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">2 года</text>
+<path d="M900 62V300" fill="none" stroke="#999" stroke-width="1.5"  stroke-dasharray="4 4"/>
+<text x="900" y="54" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">10 лет</text>
+<text x="165" y="107" font-size="15" text-anchor="end" fill="#222" font-weight="bold">Возврат денег</text>
+<rect x="180" y="73" width="160" height="58" rx="0" fill="#a5d6a7" stroke="#444" stroke-width="1.5" />
+<text x="260.0" y="98.5" font-size="15" text-anchor="middle" fill="#222">при любом</text>
+<text x="260.0" y="117.5" font-size="15" text-anchor="middle" fill="#222">дефекте</text>
+<rect x="340" y="73" width="350" height="58" rx="0" fill="#fff9c4" stroke="#444" stroke-width="1.5" />
+<text x="515.0" y="98.5" font-size="15" text-anchor="middle" fill="#222">дефект существенный, сорван ремонт</text>
+<text x="515.0" y="117.5" font-size="15" text-anchor="middle" fill="#222">или больше 30 дней ремонтов за год</text>
+<rect x="690" y="73" width="210" height="58" rx="0" fill="#ffe0b2" stroke="#444" stroke-width="1.5" />
+<text x="795.0" y="98.5" font-size="15" text-anchor="middle" fill="#222">дефект существенный,</text>
+<text x="795.0" y="117.5" font-size="15" text-anchor="middle" fill="#222">его не устранили</text>
+<text x="165" y="182" font-size="15" text-anchor="end" fill="#222" font-weight="bold">Кто доказывает</text>
+<rect x="180" y="148" width="340" height="58" rx="0" fill="#a5d6a7" stroke="#444" stroke-width="1.5" />
+<text x="350.0" y="183.0" font-size="15" text-anchor="middle" fill="#222">продавец: что виноваты вы</text>
+<rect x="520" y="148" width="380" height="58" rx="0" fill="#ffcc80" stroke="#444" stroke-width="1.5" />
+<text x="710.0" y="183.0" font-size="15" text-anchor="middle" fill="#222">вы: что дефект был до передачи</text>
+<text x="165" y="257" font-size="15" text-anchor="end" fill="#222" font-weight="bold">К кому идти</text>
+<rect x="180" y="223" width="510" height="58" rx="0" fill="#bbdefb" stroke="#444" stroke-width="1.5" />
+<text x="435.0" y="258.0" font-size="15" text-anchor="middle" fill="#222">продавец</text>
+<rect x="690" y="223" width="210" height="58" rx="0" fill="#d1c4e9" stroke="#444" stroke-width="1.5" />
+<text x="795.0" y="248.5" font-size="15" text-anchor="middle" fill="#222">изготовитель</text>
+<text x="795.0" y="267.5" font-size="15" text-anchor="middle" fill="#222">или импортёр</text>
+<text x="180" y="322" font-size="14" text-anchor="start" fill="#666">Отрезки не в масштабе</text>
+</svg>

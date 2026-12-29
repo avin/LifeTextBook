@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" font-family="Arial, sans-serif" font-size="16">
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e7d32"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1565c0"/></marker></defs>
+<rect width="920" height="260" fill="#fff"/>
+<text x="60" y="30" font-size="18" text-anchor="start" fill="#222" font-weight="bold">Стиральная машина за 54 000 ₽: дни просрочки</text>
+<rect x="60" y="110" width="196" height="26" rx="0" fill="#eceff1" stroke="#444" stroke-width="1.5" />
+<rect x="256" y="110" width="147.0" height="26" rx="0" fill="#fff59d" stroke="#444" stroke-width="1.5" />
+<rect x="403.0" y="110" width="462.0" height="26" rx="0" fill="#ef9a9a" stroke="#444" stroke-width="1.5" />
+<text x="329.5" y="78" font-size="15" text-anchor="middle" fill="#222">10 дней</text>
+<text x="329.5" y="97" font-size="15" text-anchor="middle" fill="#222">на ответ</text>
+<text x="634.0" y="78" font-size="16" text-anchor="middle" fill="#c62828" font-weight="bold">просрочка 33 дня, с 5 февраля</text>
+<text x="634.0" y="98" font-size="16" text-anchor="middle" fill="#c62828" font-weight="bold">33 × 540 ₽ = 17 820 ₽</text>
+<path d="M60 104V146" fill="none" stroke="#222" stroke-width="2"  />
+<text x="60" y="164" font-size="15" text-anchor="middle" fill="#222">11 января</text>
+<text x="60" y="183" font-size="15" text-anchor="middle" fill="#222">покупка</text>
+<path d="M186 104V146" fill="none" stroke="#222" stroke-width="2"  />
+<text x="186" y="164" font-size="15" text-anchor="middle" fill="#222">20 января</text>
+<text x="186" y="183" font-size="15" text-anchor="middle" fill="#222">поломка</text>
+<path d="M256 104V194" fill="none" stroke="#222" stroke-width="2"  />
+<text x="256" y="212" font-size="15" text-anchor="middle" fill="#222">25 января</text>
+<text x="256" y="231" font-size="15" text-anchor="middle" fill="#222">претензия</text>
+<text x="256" y="250" font-size="15" text-anchor="middle" fill="#222">получена</text>
+<path d="M396 104V146" fill="none" stroke="#222" stroke-width="2"  />
+<text x="396" y="164" font-size="15" text-anchor="middle" fill="#222">4 февраля</text>
+<text x="396" y="183" font-size="15" text-anchor="middle" fill="#222">последний</text>
+<text x="396" y="202" font-size="15" text-anchor="middle" fill="#222">день срока</text>
+<path d="M858 104V146" fill="none" stroke="#222" stroke-width="2"  />
+<text x="858" y="164" font-size="15" text-anchor="middle" fill="#222">9 марта</text>
+<text x="858" y="183" font-size="15" text-anchor="middle" fill="#222">иск в суд</text>
+</svg>

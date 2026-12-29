@@ -1,0 +1,39 @@
+[
+ {
+  "file": "korobka-povrezhdena",
+  "cols": 3,
+  "panels": [
+   {
+    "prompt": "A brown cardboard parcel box standing on a light counter, three-quarter view. One corner of the box is deeply crushed and dented inward, the cardboard is creased.",
+    "caption": "Смят угол: удар",
+    "seed": 3
+   },
+   {
+    "prompt": "A brown cardboard parcel box standing on a light counter, three-quarter view. The box was opened and resealed: the original clear tape is cut along the top seam, a second crooked strip of wide brown tape is stuck over it, torn cardboard fibres next to it.",
+    "caption": "Лента поверх ленты: могли вскрывать",
+    "seed": 1
+   },
+   {
+    "prompt": "A brown cardboard parcel box standing on a light counter, three-quarter view. The lower part of the box is soaked, dark and wavy with a visible water line, the bottom edge is sagging.",
+    "caption": "Тёмное дно, картон повело: промокла",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "file": "obuv-noshenaya",
+  "cols": 2,
+  "panels": [
+   {
+    "prompt": "One brown leather ankle boot lying on its side on a white table so that the whole sole faces the viewer. The rubber sole is perfectly clean and new with sharp tread, a blank white cardboard tag hangs on a string from the boot.",
+    "caption": "Примеряли на ковре: подошва чистая, бирка на месте",
+    "seed": 1
+   },
+   {
+    "prompt": "One brown leather ankle boot lying on its side on a white table so that the whole sole faces the viewer. The rubber sole is dirty and scratched, with worn heel, dust and small stones stuck in the tread, the leather is creased.",
+    "caption": "Носили на улице: не обменяют",
+    "seed": 1
+   }
+  ]
+ }
+]

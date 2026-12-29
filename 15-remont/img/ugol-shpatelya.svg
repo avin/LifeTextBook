@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 415" font-family="Arial, sans-serif" font-size="16">
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+</defs>
+<rect width="760" height="415" fill="#fff"/>
+<rect x="20" y="50" width="60" height="320" fill="#ddd6c9" stroke="#444" stroke-width="1.5"/>
+<text x="50" y="360" text-anchor="middle" >стена</text>
+<text x="190" y="30" text-anchor="middle" font-weight="bold">В начале и посередине</text>
+<rect x="80" y="270" width="7" height="95" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<path d="M87 270L80 270V208Q94 215 104.0 230z" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<g transform="translate(87 270) rotate(30)"><path d="M-1 0L-3 -120H4L3 0z" fill="#90a4ae" stroke="#444"/><rect x="-8" y="-190" width="17" height="72" rx="6" fill="#1f7a7a"/></g><path d="M87 270L87 120" stroke="#888" stroke-width="1" fill="none" stroke-dasharray="4 3"/>
+<path d="M310 270L310 140" stroke="#c62828" stroke-width="5" fill="none" marker-end="url(#r)"/>
+<rect x="390" y="50" width="60" height="320" fill="#ddd6c9" stroke="#444" stroke-width="1.5"/>
+<text x="420" y="360" text-anchor="middle" >стена</text>
+<text x="560" y="30" text-anchor="middle" font-weight="bold">В конце движения</text>
+<rect x="450" y="270" width="7" height="95" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<path d="M457 270L450 270V208Q464 215 464.0689974878038 230z" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<g transform="translate(457 270) rotate(12)"><path d="M-1 0L-3 -120H4L3 0z" fill="#90a4ae" stroke="#444"/><rect x="-8" y="-190" width="17" height="72" rx="6" fill="#1f7a7a"/></g><path d="M457 270L457 120" stroke="#888" stroke-width="1" fill="none" stroke-dasharray="4 3"/>
+<path d="M680 270L680 140" stroke="#c62828" stroke-width="5" fill="none" marker-end="url(#r)"/>
+<text x="175" y="262" text-anchor="start" >около 30°</text>
+<path d="M172 256L104 218" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="545" y="262" text-anchor="start" >угол меньше</text>
+<path d="M541 256L464 170" stroke="#222" stroke-width="1.3" fill="none" />
+<path d="M90 238L135 312" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="140" y="325" text-anchor="start" >смесь перед лезвием</text>
+<path d="M84 345L135 350" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="140" y="356" text-anchor="start" >ровный слой</text>
+<text x="20" y="400" text-anchor="start" fill="#555">Вид сбоку. Шпатель идёт вверх, ручка наклонена по ходу.</text>
+</svg>

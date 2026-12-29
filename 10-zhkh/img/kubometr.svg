@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 240" font-family="Arial, sans-serif" font-size="16">
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e7d32"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1565c0"/></marker></defs>
+<rect width="930" height="240" fill="#fff"/>
+<text x="20" y="36" font-size="19" text-anchor="start" fill="#222" font-weight="bold">Сколько стоит один кубометр воды по тарифам примера</text>
+<text x="136" y="103" font-size="18" text-anchor="end" fill="#222" font-weight="bold">холодная</text>
+<rect x="150" y="70" width="124.8" height="54" rx="0" fill="#90caf9" stroke="#444" stroke-width="1.5" />
+<text x="212.4" y="94" font-size="16" text-anchor="middle" fill="#222">вода</text>
+<text x="212.4" y="114" font-size="16" text-anchor="middle" fill="#222">52 ₽</text>
+<rect x="274.8" y="70" width="106.8" height="54" rx="0" fill="#cfd8dc" stroke="#444" stroke-width="1.5" />
+<text x="328.2" y="94" font-size="16" text-anchor="middle" fill="#222">слив</text>
+<text x="328.2" y="114" font-size="16" text-anchor="middle" fill="#222">44,50 ₽</text>
+<text x="395.6" y="103" font-size="20" text-anchor="start" fill="#222" font-weight="bold">96,50 ₽</text>
+<text x="136" y="193" font-size="18" text-anchor="end" fill="#222" font-weight="bold">горячая</text>
+<rect x="150" y="160" width="124.8" height="54" rx="0" fill="#90caf9" stroke="#444" stroke-width="1.5" />
+<text x="212.4" y="184" font-size="16" text-anchor="middle" fill="#222">вода</text>
+<text x="212.4" y="204" font-size="16" text-anchor="middle" fill="#222">52 ₽</text>
+<rect x="274.8" y="160" width="417.59999999999997" height="54" rx="0" fill="#ef9a9a" stroke="#444" stroke-width="1.5" />
+<text x="483.6" y="184" font-size="16" text-anchor="middle" fill="#222">нагрев</text>
+<text x="483.6" y="204" font-size="16" text-anchor="middle" fill="#222">174 ₽</text>
+<rect x="692.4" y="160" width="106.8" height="54" rx="0" fill="#cfd8dc" stroke="#444" stroke-width="1.5" />
+<text x="745.8" y="184" font-size="16" text-anchor="middle" fill="#222">слив</text>
+<text x="745.8" y="204" font-size="16" text-anchor="middle" fill="#222">44,50 ₽</text>
+<text x="813.1999999999999" y="193" font-size="20" text-anchor="start" fill="#222" font-weight="bold">270,50 ₽</text>
+</svg>

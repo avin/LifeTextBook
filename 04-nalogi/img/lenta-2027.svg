@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" font-family="Arial, Helvetica, sans-serif" font-size="15"><rect width="760" height="500" fill="#fff"/>
+<text x="20.0" y="30.0" font-size="18" fill="#222" text-anchor="start" font-weight="bold">Налоговый 2027 год на одной ленте</text>
+<text x="20.0" y="53.0" font-size="14" fill="#555" text-anchor="start">Для доходов и имущества 2026 года. Сверху обязательные сроки, снизу полезные</text>
+<rect x="30.0" y="240.0" width="59.5" height="34.0" fill="#c9dcea" rx="0"/>
+<text x="59.7" y="262.0" font-size="14" fill="#222" text-anchor="middle">янв</text>
+<rect x="89.5" y="240.0" width="53.7" height="34.0" fill="#dce9f2" rx="0"/>
+<text x="116.3" y="262.0" font-size="14" fill="#222" text-anchor="middle">фев</text>
+<rect x="143.2" y="240.0" width="59.5" height="34.0" fill="#c9dcea" rx="0"/>
+<text x="172.9" y="262.0" font-size="14" fill="#222" text-anchor="middle">мар</text>
+<rect x="202.6" y="240.0" width="57.5" height="34.0" fill="#dce9f2" rx="0"/>
+<text x="231.4" y="262.0" font-size="14" fill="#222" text-anchor="middle">апр</text>
+<rect x="260.1" y="240.0" width="59.5" height="34.0" fill="#c9dcea" rx="0"/>
+<text x="289.9" y="262.0" font-size="14" fill="#222" text-anchor="middle">май</text>
+<rect x="319.6" y="240.0" width="57.5" height="34.0" fill="#dce9f2" rx="0"/>
+<text x="348.4" y="262.0" font-size="14" fill="#222" text-anchor="middle">июн</text>
+<rect x="377.1" y="240.0" width="59.5" height="34.0" fill="#c9dcea" rx="0"/>
+<text x="406.8" y="262.0" font-size="14" fill="#222" text-anchor="middle">июл</text>
+<rect x="436.6" y="240.0" width="59.5" height="34.0" fill="#dce9f2" rx="0"/>
+<text x="466.3" y="262.0" font-size="14" fill="#222" text-anchor="middle">авг</text>
+<rect x="496.0" y="240.0" width="57.5" height="34.0" fill="#c9dcea" rx="0"/>
+<text x="524.8" y="262.0" font-size="14" fill="#222" text-anchor="middle">сен</text>
+<rect x="553.6" y="240.0" width="59.5" height="34.0" fill="#dce9f2" rx="0"/>
+<text x="583.3" y="262.0" font-size="14" fill="#222" text-anchor="middle">окт</text>
+<rect x="613.0" y="240.0" width="57.5" height="34.0" fill="#c9dcea" rx="0"/>
+<text x="641.8" y="262.0" font-size="14" fill="#222" text-anchor="middle">ноя</text>
+<rect x="670.5" y="240.0" width="59.5" height="34.0" fill="#dce9f2" rx="0"/>
+<text x="700.3" y="262.0" font-size="14" fill="#222" text-anchor="middle">дек</text>
+<line x1="258.2" y1="134.0" x2="258.2" y2="240.0" stroke="#b5541c" stroke-width="2"/>
+<circle cx="258.2" cy="240.0" r="6" fill="#b5541c"/>
+<text x="258.2" y="110.0" font-size="14" fill="#b5541c" text-anchor="middle" font-weight="bold">30 апреля</text>
+<text x="258.2" y="128.2" font-size="14" fill="#b5541c" text-anchor="middle" font-weight="bold">подать декларацию</text>
+<line x1="404.0" y1="174.0" x2="404.0" y2="240.0" stroke="#b5541c" stroke-width="2"/>
+<circle cx="404.0" cy="240.0" r="6" fill="#b5541c"/>
+<text x="404.0" y="150.0" font-size="14" fill="#b5541c" text-anchor="middle" font-weight="bold">15 июля</text>
+<text x="404.0" y="168.2" font-size="14" fill="#b5541c" text-anchor="middle" font-weight="bold">заплатить по декларации</text>
+<line x1="670.5" y1="214.0" x2="670.5" y2="240.0" stroke="#b5541c" stroke-width="2"/>
+<circle cx="670.5" cy="240.0" r="6" fill="#b5541c"/>
+<text x="730.0" y="190.0" font-size="14" fill="#b5541c" text-anchor="end" font-weight="bold">1 декабря</text>
+<text x="730.0" y="208.2" font-size="14" fill="#b5541c" text-anchor="end" font-weight="bold">заплатить по уведомлению</text>
+<line x1="143.2" y1="274.0" x2="143.2" y2="374.0" stroke="#3f7a4c" stroke-width="2"/>
+<circle cx="143.2" cy="274.0" r="6" fill="#3f7a4c"/>
+<text x="151.2" y="370.0" font-size="14" fill="#3f7a4c" text-anchor="start">с 1 марта</text>
+<text x="151.2" y="388.2" font-size="14" fill="#3f7a4c" text-anchor="start">проверить справки</text>
+<text x="151.2" y="406.4" font-size="14" fill="#3f7a4c" text-anchor="start">о доходах</text>
+<line x1="179.6" y1="274.0" x2="179.6" y2="298.0" stroke="#3f7a4c" stroke-width="2"/>
+<circle cx="179.6" cy="274.0" r="6" fill="#3f7a4c"/>
+<text x="177.6" y="312.0" font-size="14" fill="#3f7a4c" text-anchor="start">20 марта: готовые</text>
+<text x="177.6" y="330.2" font-size="14" fill="#3f7a4c" text-anchor="start">заявления на вычет</text>
+<line x1="135.5" y1="274.0" x2="135.5" y2="426.0" stroke="#3f7a4c" stroke-width="2"/>
+<circle cx="135.5" cy="274.0" r="6" fill="#3f7a4c"/>
+<text x="30.0" y="440.0" font-size="14" fill="#3f7a4c" text-anchor="start">до 25 февраля</text>
+<text x="30.0" y="458.2" font-size="14" fill="#3f7a4c" text-anchor="start">попросить клинику, школу, банк</text>
+<text x="30.0" y="476.4" font-size="14" fill="#3f7a4c" text-anchor="start">передать сведения</text>
+<rect x="319.6" y="284.0" width="234.0" height="14.0" fill="#7fb38a" rx="0"/>
+<text x="436.6" y="318.0" font-size="14" fill="#3f7a4c" text-anchor="middle">1 июня – 1 октября:</text>
+<text x="436.6" y="336.2" font-size="14" fill="#3f7a4c" text-anchor="middle">семейная выплата</text>
+<rect x="496.0" y="350.0" width="117.0" height="14.0" fill="#e39a3b" rx="0"/>
+<text x="554.5" y="384.0" font-size="14" fill="#9a5c0c" text-anchor="middle">сентябрь – октябрь:</text>
+<text x="554.5" y="402.2" font-size="14" fill="#9a5c0c" text-anchor="middle">проверить уведомление</text>
+<line x1="728.1" y1="274.0" x2="728.1" y2="426.0" stroke="#b5541c" stroke-width="2"/>
+<circle cx="728.1" cy="274.0" r="6" fill="#b5541c"/>
+<text x="730.0" y="440.0" font-size="14" fill="#b5541c" text-anchor="end">31 декабря: последний день</text>
+<text x="730.0" y="458.2" font-size="14" fill="#b5541c" text-anchor="end">для вычета за 2024 год</text>
+</svg>

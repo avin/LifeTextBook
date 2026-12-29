@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="330" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Квартира за 6 млн ₽, куплена в браке. Остались жена и двое детей</text>
+<rect x="20" y="56" width="358" height="64" rx="6" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+<text x="199" y="83.2" font-size="16" fill="#222222" text-anchor="middle">3 млн ₽: половина жены, в наследство не</text>
+<text x="199" y="103.2" font-size="16" fill="#222222" text-anchor="middle">входит</text>
+<rect x="382" y="56" width="358" height="64" rx="6" fill="#fbeedd" stroke="#b85f14" stroke-width="1.5"/>
+<text x="561" y="93.2" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">3 млн ₽: наследство</text>
+<rect x="382" y="150" width="117" height="56" rx="6" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+<text x="440.5" y="173.2" font-size="16" fill="#222222" text-anchor="middle">жене</text>
+<text x="440.5" y="193.2" font-size="16" fill="#222222" text-anchor="middle">1 млн</text>
+<polyline points="440 122 440 140" fill="none" stroke="#b85f14" stroke-width="2.5"/>
+<polygon points="440.0,148.0 444.8,138.1 435.2,138.1" fill="#b85f14"/>
+<rect x="502.5" y="150" width="117" height="56" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="561" y="173.2" font-size="16" fill="#222222" text-anchor="middle">ребёнку</text>
+<text x="561" y="193.2" font-size="16" fill="#222222" text-anchor="middle">1 млн</text>
+<polyline points="560.5 122 560.5 140" fill="none" stroke="#b85f14" stroke-width="2.5"/>
+<polygon points="560.5,148.0 565.3,138.1 555.7,138.1" fill="#b85f14"/>
+<rect x="623" y="150" width="117" height="56" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="681.5" y="173.2" font-size="16" fill="#222222" text-anchor="middle">ребёнку</text>
+<text x="681.5" y="193.2" font-size="16" fill="#222222" text-anchor="middle">1 млн</text>
+<polyline points="681 122 681 140" fill="none" stroke="#b85f14" stroke-width="2.5"/>
+<polygon points="681.0,148.0 685.8,138.1 676.2,138.1" fill="#b85f14"/>
+<text x="20" y="178" font-size="16" fill="#222222">Наследство делят на троих поровну</text>
+<polyline points="20 232 740 232" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="20" y="262" font-size="16" fill="#222222" font-weight="bold">Итог</text>
+<rect x="20" y="272" width="478" height="44" rx="6" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+<text x="259" y="299.2" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">жена: 3 + 1 = 4 млн ₽</text>
+<rect x="502" y="272" width="117" height="44" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="560.5" y="299.2" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">1 млн ₽</text>
+<rect x="623" y="272" width="117" height="44" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="681.5" y="299.2" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">1 млн ₽</text>
+</svg>

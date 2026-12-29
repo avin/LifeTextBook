@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial, sans-serif" fill="#222">
+<rect width="1000" height="560" fill="#fff"/>
+<g transform="translate(20,0)">
+<text x="225" y="34" font-size="20" font-weight="700" text-anchor="middle">Воду греет бак</text>
+<rect x="130" y="60" width="180" height="150" rx="22" fill="#fbe3df" stroke="#333" stroke-width="3"/>
+<text x="205" y="142" font-size="16" text-anchor="middle">бак</text>
+<path d="M170 440 V382 A12 12 0 0 1 170 358 V195" fill="none" stroke="#1565c0" stroke-width="8" opacity="1"/>
+<path d="M270 370 V85" fill="none" stroke="#c62828" stroke-width="8" opacity="1"/>
+<path d="M0 440 H372" fill="none" stroke="#1565c0" stroke-width="8" opacity="1"/>
+<path d="M0 370 H62" fill="none" stroke="#c62828" stroke-width="8" opacity="1"/>
+<path d="M62 370 H270" fill="none" stroke="#c62828" stroke-width="8" opacity="0.25"/>
+<path d="M270 370 H372" fill="none" stroke="#c62828" stroke-width="8" opacity="1"/>
+<path d="M158 250 H112 V300" fill="none" stroke="#777" stroke-width="4" stroke-dasharray="7 4"/><path d="M106 298 h12 l-6 11 z" fill="#777"/>
+<circle cx="170" cy="250" r="13" fill="#ffd54f" stroke="#333" stroke-width="2"/><text x="170" y="255" font-size="14" text-anchor="middle">П</text>
+<text x="104" y="282" font-size="14" text-anchor="end" fill="#555">капли в слив</text>
+<path d="M47 358 V382 L77 358 V382 Z" fill="#c62828" stroke="#c62828" stroke-width="3"/>
+<text x="62" y="348" font-size="15" font-weight="700" text-anchor="middle" fill="#c62828">1: закрыт</text>
+<path d="M158 303 H182 L158 333 H182 Z" fill="#fff" stroke="#2e7d32" stroke-width="3"/>
+<text x="152" y="328" font-size="15" font-weight="700" text-anchor="end" fill="#2e7d32">2: открыт</text>
+<path d="M258 303 H282 L258 333 H282 Z" fill="#fff" stroke="#2e7d32" stroke-width="3"/>
+<text x="290" y="323" font-size="15" font-weight="700" text-anchor="start" fill="#2e7d32">3: открыт</text>
+<rect x="372" y="350" width="78" height="110" rx="6" fill="#fff" stroke="#333" stroke-width="2"/><text x="411" y="410" font-size="14" text-anchor="middle">смеситель</text>
+<text x="0" y="398" font-size="14" fill="#c62828">горячая из стояка</text><text x="0" y="466" font-size="14" fill="#1565c0">холодная</text></g>
+<path d="M500 20 V480" stroke="#bbb" stroke-width="2"/>
+<g transform="translate(530,0)">
+<text x="225" y="34" font-size="20" font-weight="700" text-anchor="middle">Горячая вода из стояка</text>
+<rect x="130" y="60" width="180" height="150" rx="22" fill="#f3f3f3" stroke="#333" stroke-width="3"/>
+<text x="205" y="142" font-size="16" text-anchor="middle">бак</text>
+<path d="M170 440 V382 A12 12 0 0 1 170 358 V195" fill="none" stroke="#1565c0" stroke-width="8" opacity="0.25"/>
+<path d="M270 370 V85" fill="none" stroke="#c62828" stroke-width="8" opacity="0.25"/>
+<path d="M0 440 H372" fill="none" stroke="#1565c0" stroke-width="8" opacity="1"/>
+<path d="M0 370 H62" fill="none" stroke="#c62828" stroke-width="8" opacity="1"/>
+<path d="M62 370 H270" fill="none" stroke="#c62828" stroke-width="8" opacity="1"/>
+<path d="M270 370 H372" fill="none" stroke="#c62828" stroke-width="8" opacity="1"/>
+<path d="M158 250 H112 V300" fill="none" stroke="#777" stroke-width="4" stroke-dasharray="7 4"/><path d="M106 298 h12 l-6 11 z" fill="#777"/>
+<circle cx="170" cy="250" r="13" fill="#ffd54f" stroke="#333" stroke-width="2"/><text x="170" y="255" font-size="14" text-anchor="middle">П</text>
+<text x="104" y="282" font-size="14" text-anchor="end" fill="#555">капли в слив</text>
+<path d="M47 358 V382 L77 358 V382 Z" fill="#fff" stroke="#2e7d32" stroke-width="3"/>
+<text x="62" y="348" font-size="15" font-weight="700" text-anchor="middle" fill="#2e7d32">1: открыт</text>
+<path d="M158 303 H182 L158 333 H182 Z" fill="#c62828" stroke="#c62828" stroke-width="3"/>
+<text x="152" y="328" font-size="15" font-weight="700" text-anchor="end" fill="#c62828">2: закрыт</text>
+<path d="M258 303 H282 L258 333 H282 Z" fill="#c62828" stroke="#c62828" stroke-width="3"/>
+<text x="290" y="323" font-size="15" font-weight="700" text-anchor="start" fill="#c62828">3: закрыт</text>
+<rect x="372" y="350" width="78" height="110" rx="6" fill="#fff" stroke="#333" stroke-width="2"/><text x="411" y="410" font-size="14" text-anchor="middle">смеситель</text>
+<text x="0" y="398" font-size="14" fill="#c62828">горячая из стояка</text><text x="0" y="466" font-size="14" fill="#1565c0">холодная</text></g>
+<g font-size="15"><text x="20" y="510">1: вводной кран горячей воды («стояк»)</text><text x="330" y="510">2: вход холодной («в бак»)</text><text x="580" y="510">3: выход горячей («из бака»)</text>
+<text x="20" y="538">П: предохранительный клапан, между ним и баком крана нет. Бледным показаны трубы, по которым вода не идёт.</text></g>
+</svg>

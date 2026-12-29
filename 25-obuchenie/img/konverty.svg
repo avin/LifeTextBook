@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="330" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Пять конвертов с вопросами</text>
+<rect x="20" y="110" width="124" height="84" rx="4" fill="#fbeedd" stroke="#b85f14" stroke-width="2"/>
+<polyline points="22 112 82 156 142 112" fill="none" stroke="#b85f14" stroke-width="2"/>
+<circle cx="82" cy="176" r="12" fill="#b85f14"/>
+<text x="82" y="181.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<text x="82" y="216" font-size="15" fill="#222222" text-anchor="middle">каждый учебный</text>
+<text x="82" y="235.2" font-size="15" fill="#222222" text-anchor="middle">день</text>
+<polyline points="145 140 159 140" fill="none" stroke="#2e7d32" stroke-width="3"/>
+<polygon points="167.0,140.0 157.1,135.2 157.1,144.8" fill="#2e7d32"/>
+<rect x="168" y="110" width="124" height="84" rx="4" fill="#fbeedd" stroke="#b85f14" stroke-width="2"/>
+<polyline points="170 112 230 156 290 112" fill="none" stroke="#b85f14" stroke-width="2"/>
+<circle cx="230" cy="176" r="12" fill="#b85f14"/>
+<text x="230" y="181.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<text x="230" y="216" font-size="15" fill="#222222" text-anchor="middle">два раза в</text>
+<text x="230" y="235.2" font-size="15" fill="#222222" text-anchor="middle">неделю</text>
+<polyline points="293 140 307 140" fill="none" stroke="#2e7d32" stroke-width="3"/>
+<polygon points="315.0,140.0 305.1,135.2 305.1,144.8" fill="#2e7d32"/>
+<rect x="316" y="110" width="124" height="84" rx="4" fill="#fbeedd" stroke="#b85f14" stroke-width="2"/>
+<polyline points="318 112 378 156 438 112" fill="none" stroke="#b85f14" stroke-width="2"/>
+<circle cx="378" cy="176" r="12" fill="#b85f14"/>
+<text x="378" y="181.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="378" y="216" font-size="15" fill="#222222" text-anchor="middle">раз в неделю</text>
+<polyline points="441 140 455 140" fill="none" stroke="#2e7d32" stroke-width="3"/>
+<polygon points="463.0,140.0 453.1,135.2 453.1,144.8" fill="#2e7d32"/>
+<rect x="464" y="110" width="124" height="84" rx="4" fill="#fbeedd" stroke="#b85f14" stroke-width="2"/>
+<polyline points="466 112 526 156 586 112" fill="none" stroke="#b85f14" stroke-width="2"/>
+<circle cx="526" cy="176" r="12" fill="#b85f14"/>
+<text x="526" y="181.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<text x="526" y="216" font-size="15" fill="#222222" text-anchor="middle">раз в две недели</text>
+<polyline points="589 140 603 140" fill="none" stroke="#2e7d32" stroke-width="3"/>
+<polygon points="611.0,140.0 601.1,135.2 601.1,144.8" fill="#2e7d32"/>
+<rect x="612" y="110" width="124" height="84" rx="4" fill="#fbeedd" stroke="#b85f14" stroke-width="2"/>
+<polyline points="614 112 674 156 734 112" fill="none" stroke="#b85f14" stroke-width="2"/>
+<circle cx="674" cy="176" r="12" fill="#b85f14"/>
+<text x="674" y="181.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">5</text>
+<text x="674" y="216" font-size="15" fill="#222222" text-anchor="middle">раз в месяц</text>
+<text x="380" y="84" font-size="16" fill="#2e7d32" font-weight="bold" text-anchor="middle">Ответили верно: вопрос переходит в следующий конверт</text>
+<polyline points="674 250 674 272 82 272" fill="none" stroke="#b23b3b" stroke-width="3"/>
+<polyline points="230 250 230 272" fill="none" stroke="#b23b3b" stroke-width="3"/>
+<polyline points="378 250 378 272" fill="none" stroke="#b23b3b" stroke-width="3"/>
+<polyline points="526 250 526 272" fill="none" stroke="#b23b3b" stroke-width="3"/>
+<polyline points="90 272 82 272 82 250" fill="none" stroke="#b23b3b" stroke-width="3"/>
+<polygon points="82.0,242.0 77.2,251.9 86.8,251.9" fill="#b23b3b"/>
+<text x="380" y="302" font-size="16" fill="#b23b3b" font-weight="bold" text-anchor="middle">Ошиблись: из любого конверта обратно в первый</text>
+</svg>

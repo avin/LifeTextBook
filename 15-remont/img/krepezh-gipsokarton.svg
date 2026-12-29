@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 325" font-family="Arial, sans-serif" font-size="16">
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+</defs>
+<rect width="760" height="325" fill="#fff"/>
+<text x="190" y="30" text-anchor="middle" font-weight="bold">Ввёртыш</text>
+<rect x="130" y="50" width="50" height="260" fill="#f4f4f0" stroke="none"/>
+<rect x="130" y="50" width="5" height="260" fill="#b9a98c" stroke="none"/>
+<rect x="175" y="50" width="5" height="260" fill="#b9a98c" stroke="none"/>
+<rect x="116" y="130" width="12" height="100" fill="#cfd8dc" stroke="#444" stroke-width="1.5"/>
+<text x="106" y="300" text-anchor="end" fill="#555">комната</text>
+<text x="192" y="300" text-anchor="start" fill="#555">пустота</text>
+<path d="M128 160H136V166L202 171L222 180L202 189L136 194V200H128z" fill="#8fa3ad" stroke="#444" stroke-width="1.5"/>
+<path d="M142 159.96L149 200.04" fill="none" stroke="#37474f" stroke-width="3"/>
+<path d="M153 160.84L160 199.16" fill="none" stroke="#37474f" stroke-width="3"/>
+<path d="M164 161.72L171 198.28" fill="none" stroke="#37474f" stroke-width="3"/>
+<path d="M175 162.6L182 197.4" fill="none" stroke="#37474f" stroke-width="3"/>
+<path d="M186 163.48L193 196.52" fill="none" stroke="#37474f" stroke-width="3"/>
+<path d="M197 164.36L204 195.64" fill="none" stroke="#37474f" stroke-width="3"/>
+<rect x="116" y="176" width="100" height="8" fill="#eceff1" stroke="#444" stroke-width="1.5"/>
+<rect x="106" y="167" width="10" height="26" fill="#607d8b" stroke="#444" stroke-width="1.5"/>
+<text x="560" y="30" text-anchor="middle" font-weight="bold">Складной дюбель</text>
+<rect x="500" y="50" width="50" height="260" fill="#f4f4f0" stroke="none"/>
+<rect x="500" y="50" width="5" height="260" fill="#b9a98c" stroke="none"/>
+<rect x="545" y="50" width="5" height="260" fill="#b9a98c" stroke="none"/>
+<rect x="486" y="130" width="12" height="100" fill="#cfd8dc" stroke="#444" stroke-width="1.5"/>
+<text x="476" y="300" text-anchor="end" fill="#555">комната</text>
+<text x="562" y="300" text-anchor="start" fill="#555">пустота</text>
+<rect x="498" y="158" width="5" height="44" fill="#8fa3ad" stroke="#444" stroke-width="1.5"/>
+<rect x="503" y="171" width="47" height="18" fill="#8fa3ad" stroke="#444" stroke-width="1.5"/>
+<path d="M550 189L553 242L562 242L578 189z" fill="#8fa3ad" stroke="#444" stroke-width="1.5"/>
+<path d="M550 171L553 118L562 118L578 171z" fill="#8fa3ad" stroke="#444" stroke-width="1.5"/>
+<rect x="578" y="168" width="16" height="24" fill="#607d8b" stroke="#444" stroke-width="1.5"/>
+<rect x="486" y="176" width="135" height="8" fill="#eceff1" stroke="#444" stroke-width="1.5"/>
+<rect x="476" y="167" width="10" height="26" fill="#607d8b" stroke="#444" stroke-width="1.5"/>
+<path d="M212 172L262 126" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="230" y="100" text-anchor="start" >резьба держит</text>
+<text x="230" y="119" text-anchor="start" >за гипс</text>
+<path d="M558 235L610 262" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="614" y="262" text-anchor="start" >лапки прижаты</text>
+<text x="614" y="281" text-anchor="start" >к изнанке листа</text>
+<path d="M122 140L75 105" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="70" y="95" text-anchor="middle" >деталь</text>
+<path d="M492 140L445 105" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="440" y="95" text-anchor="middle" >деталь</text>
+</svg>

@@ -1,0 +1,110 @@
+[
+ {
+  "file": "krany",
+  "page": "01-kak-ustroeno/01-perekryt.md, раздел «Какой у вас кран»",
+  "panels": [
+   {
+    "prompt": "Front view close-up of a simple compact brass ball valve on a horizontal steel water pipe. The valve body is a plain smooth brass cylinder with hexagonal ends, its top is smooth and round. On its front face a flat red lever handle is fixed with a single nut; the handle lies horizontally, in line with the pipe.",
+    "caption": "открыт",
+    "seed": 2
+   },
+   {
+    "prompt": "Front view close-up of a simple compact brass ball valve on a horizontal steel water pipe. The valve body is a plain smooth brass cylinder with hexagonal ends, its top is smooth and round. On its front face a flat red lever handle is fixed with a single nut; the handle hangs straight down, at a right angle to the pipe.",
+    "caption": "закрыт",
+    "seed": 2
+   },
+   {
+    "prompt": "An old brass globe valve with a round handwheel on a vertical stem, mounted on a horizontal steel pipe, front view, close-up. Smooth unmarked body.",
+    "caption": "вентильный",
+    "seed": 2
+   }
+  ]
+ },
+ {
+  "file": "soedineniya",
+  "prompt": "Three plumbing joints side by side, each shown slightly pulled apart in a horizontal exploded view so the sealing part is visible. Left: a flexible hose end with a metal swivel union nut, a flat black rubber ring washer, and a brass male threaded pipe stub with a flat annular end face and an open bore clearly visible through it (not a solid plug). Middle: a male brass thread wrapped with white thin PTFE tape, about to enter a female threaded brass tee. Right: white plastic drain parts in this order from left to right: smooth plastic pipe with a plastic nut on it, then a conical rubber ring on the pipe whose wide flat side faces the nut and whose narrow tapered side points away from the nut to the socket, then a plastic socket with external thread. Labels below exactly: \"прокладка\", \"лента\", \"конусное кольцо\". No other text.",
+  "page": "03-soedineniya.md, вставлена",
+  "codex": true
+ },
+ {
+  "file": "kartridzh",
+  "prompt": "Three equal panels side by side: replacing the cartridge of a single-lever washbasin faucet, the sink drain is covered with a cloth. Panel 1: a hand with a small hex key loosens the hidden screw in the front of the raised lever. Panel 2: the lever and the dome cover are removed; one hand holds the faucet body, the other turns the brass retaining nut with an adjustable wrench. Panel 3: fingers lift out straight up a plastic cylindrical ceramic cartridge with a stem on the top, and at its bottom two small locating pins and rubber-sealed holes are visible. No water flows. Only small numbers \"1\", \"2\", \"3\" in the corners, no other text.",
+  "page": "04-smesiteli/01-zamena-buksy-i-kartridzha.md, вставлена"
+ },
+ {
+  "file": "aerator",
+  "page": "04-smesiteli/02-aerator-i-dush.md, после списка в «Аэратор»",
+  "panels": [
+   {
+    "prompt": "Close-up of a chrome bathroom faucet spout seen slightly from below, fingers hold and unscrew the small round chrome aerator at the tip of the spout. The faucet is dry.",
+    "caption": "открутить рукой",
+    "seed": 1
+   },
+   {
+    "prompt": "Parts of a faucet aerator laid out in a row on a white towel, close-up from above: a chrome threaded ring, a round plastic insert, a round fine metal mesh with rust grains and limescale, a black rubber ring. An old toothbrush beside.",
+    "caption": "разобрать и промыть",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "file": "podvodka-iznos",
+  "page": "04-smesiteli/03-smesitel-i-podvodka.md, после списка признаков",
+  "panels": [
+   {
+    "prompt": "Close-up of a braided stainless steel flexible water hose, horizontal, with rust-brown stains and several broken thin wires sticking out of the braid.",
+    "caption": "ржавчина, проволочки",
+    "seed": 1
+   },
+   {
+    "prompt": "Close-up of a braided stainless steel flexible water hose, horizontal, with a round bulge in the middle where the braid is stretched like a small balloon.",
+    "caption": "вздутие",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "file": "podvodka-koncy",
+  "page": "04-smesiteli/03-smesitel-i-podvodka.md, конец «Какую купить»",
+  "panels": [
+   {
+    "prompt": "Close-up of the end of a braided steel flexible faucet hose with a chrome hexagonal swivel nut, the opening faces the viewer, a black flat rubber washer lies inside the nut.",
+    "caption": "гайка с прокладкой, на трубу",
+    "seed": 1
+   },
+   {
+    "prompt": "Close-up of the end of a braided steel flexible faucet hose: a thin brass tube fitting with fine male thread at the tip and a small black rubber O-ring.",
+    "caption": "штуцер М10 с кольцом, в смеситель",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "file": "kolonka",
+  "page": "05-unitaz.md, после шагов про прокладку",
+  "prompt": "Close-up of hands holding a white plastic toilet flush valve removed from the cistern, tilted so that the flat round rubber seal ring on its bottom is clearly seen, a finger touches the rubber ring.",
+  "seed": 1
+ },
+ {
+  "file": "maevskij",
+  "page": "08-otoplenie.md, после шагов про кран Маевского",
+  "prompt": "Close-up of the upper corner of a white sectional heating radiator. A gloved hand turns a small bleed valve on the side plug with a small key, the other hand holds a mug under it, a thin trickle of water falls into the mug.",
+  "seed": 2
+ },
+ {
+  "file": "kondensat",
+  "page": "09-protechki.md, раздел «Конденсат»",
+  "panels": [
+   {
+    "prompt": "A smooth horizontal cold water pipe with one brass hexagonal nut in the middle, front view, close-up. The whole pipe and the nut are evenly covered with many tiny condensation droplets.",
+    "caption": "конденсат: капли всюду",
+    "seed": 2
+   },
+   {
+    "prompt": "A smooth dry horizontal water pipe with one brass hexagonal nut in the middle, front view, close-up. One water drop hangs from the bottom edge of the nut.",
+    "caption": "течь: мокро в одной точке",
+    "seed": 2
+   }
+  ]
+ }
+]

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 455" font-family="Arial, sans-serif">
+<rect width="760" height="455" fill="#fff"/><defs><marker id="a" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#00796b"/></marker><marker id="b" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#1565c0"/></marker></defs>
+<text x="180" y="34" font-size="19" text-anchor="middle" font-weight="700" fill="#222">Машина сзади</text>
+<text x="590" y="34" font-size="19" text-anchor="middle" font-weight="700" fill="#222">Что выкрутить и чем закрыть</text>
+<rect x="50" y="55" width="260" height="330" rx="8" fill="#f3f3f3" stroke="#333" stroke-width="3"/>
+<rect x="75" y="85" width="210" height="250" rx="14" fill="#e2e6e8" stroke="#333" stroke-width="2"/>
+<circle cx="105" cy="125" r="19" fill="#fff" stroke="#c62828" stroke-width="3"/>
+<polygon points="116.0,125.0 110.5,134.5 99.5,134.5 94.0,125.0 99.5,115.5 110.5,115.5" fill="#9e9e9e" stroke="#333" stroke-width="2"/>
+<circle cx="255" cy="125" r="19" fill="#fff" stroke="#c62828" stroke-width="3"/>
+<polygon points="266.0,125.0 260.5,134.5 249.5,134.5 244.0,125.0 249.5,115.5 260.5,115.5" fill="#9e9e9e" stroke="#333" stroke-width="2"/>
+<circle cx="105" cy="295" r="19" fill="#fff" stroke="#c62828" stroke-width="3"/>
+<polygon points="116.0,295.0 110.5,304.5 99.5,304.5 94.0,295.0 99.5,285.5 110.5,285.5" fill="#9e9e9e" stroke="#333" stroke-width="2"/>
+<circle cx="255" cy="295" r="19" fill="#fff" stroke="#c62828" stroke-width="3"/>
+<polygon points="266.0,295.0 260.5,304.5 249.5,304.5 244.0,295.0 249.5,285.5 260.5,285.5" fill="#9e9e9e" stroke="#333" stroke-width="2"/>
+<circle cx="180" cy="210" r="52" fill="#eceff1" stroke="#aaa" stroke-width="2"/>
+<text x="180" y="415" font-size="15" text-anchor="middle" font-weight="400" fill="#222">красным отмечены болты, их число</text>
+<text x="180" y="436" font-size="15" text-anchor="middle" font-weight="400" fill="#222">и место указаны в инструкции</text>
+<rect x="400" y="102" width="18" height="36" rx="2" fill="#9e9e9e" stroke="#333" stroke-width="2"/>
+<rect x="418" y="92" width="10" height="56" rx="3" fill="#cfd8dc" stroke="#333" stroke-width="2"/>
+<rect x="428" y="98" width="120" height="44" rx="8" fill="#cfd8dc" stroke="#333" stroke-width="2"/>
+<rect x="548" y="111" width="110" height="18" rx="0" fill="#b0b0b0" stroke="#333" stroke-width="2"/>
+<path d="M553 129 l5 -18" fill="none" stroke="#777" stroke-width="2" />
+<path d="M563 129 l5 -18" fill="none" stroke="#777" stroke-width="2" />
+<path d="M573 129 l5 -18" fill="none" stroke="#777" stroke-width="2" />
+<path d="M583 129 l5 -18" fill="none" stroke="#777" stroke-width="2" />
+<path d="M593 129 l5 -18" fill="none" stroke="#777" stroke-width="2" />
+<path d="M603 129 l5 -18" fill="none" stroke="#777" stroke-width="2" />
+<path d="M613 129 l5 -18" fill="none" stroke="#777" stroke-width="2" />
+<path d="M623 129 l5 -18" fill="none" stroke="#777" stroke-width="2" />
+<path d="M633 129 l5 -18" fill="none" stroke="#777" stroke-width="2" />
+<path d="M643 129 l5 -18" fill="none" stroke="#777" stroke-width="2" />
+<text x="409" y="176" font-size="15" text-anchor="middle" font-weight="400" fill="#222">головка</text>
+<text x="488" y="176" font-size="15" text-anchor="middle" font-weight="400" fill="#222">втулка</text>
+<text x="603" y="176" font-size="15" text-anchor="middle" font-weight="400" fill="#222">резьба</text>
+<text x="530" y="206" font-size="15" text-anchor="middle" font-weight="400" fill="#222">болт выходит вместе с втулкой, его хранят для переезда</text>
+<path d="M440 268 h12 v26 h-12 z" fill="#ddd" stroke="#333" stroke-width="2" />
+<rect x="452" y="258" width="10" height="46" rx="4" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M500 268 h12 v26 h-12 z" fill="#ddd" stroke="#333" stroke-width="2" />
+<rect x="512" y="258" width="10" height="46" rx="4" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M560 268 h12 v26 h-12 z" fill="#ddd" stroke="#333" stroke-width="2" />
+<rect x="572" y="258" width="10" height="46" rx="4" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M620 268 h12 v26 h-12 z" fill="#ddd" stroke="#333" stroke-width="2" />
+<rect x="632" y="258" width="10" height="46" rx="4" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="530" y="336" font-size="15" text-anchor="middle" font-weight="400" fill="#222">заглушки из комплекта: ими закрывают</text>
+<text x="530" y="357" font-size="15" text-anchor="middle" font-weight="400" fill="#222">отверстия после болтов</text>
+</svg>

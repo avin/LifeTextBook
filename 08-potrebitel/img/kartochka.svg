@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" font-family="Arial, sans-serif" font-size="16">
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e7d32"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1565c0"/></marker></defs>
+<rect width="880" height="440" fill="#fff"/>
+<rect x="20" y="20" width="470" height="400" rx="12" fill="#fafafa" stroke="#888" stroke-width="1.5" />
+<rect x="20" y="20" width="470" height="48" rx="12" fill="#00897b" stroke="#00897b" stroke-width="1.5" />
+<text x="45" y="52" font-size="20" text-anchor="start" fill="#fff" font-weight="bold">Площадка</text>
+<rect x="45" y="90" width="150" height="140" rx="6" fill="#eceff1" stroke="#bbb" stroke-width="1.5" />
+<path d="M90 195V150Q90 135 105 135H130Q145 135 145 150V195Z M145 150q22 0 22 18t-22 18 M90 175L66 145L74 141L90 158Z M112 135v-9h12v9" fill="#90a4ae" stroke="#455a64" stroke-width="3"/><text x="215" y="112" font-size="18" text-anchor="start" fill="#222" font-weight="bold">Чайник синий, 1,7 л</text>
+<text x="215" y="142" font-size="20" text-anchor="start" fill="#222" font-weight="bold">3 900 ₽</text>
+<text x="215" y="172" font-size="15" text-anchor="start" fill="#222">Мощность 2 200 Вт</text>
+<text x="215" y="194" font-size="15" text-anchor="start" fill="#222">Корпус: сталь</text>
+<text x="215" y="216" font-size="15" text-anchor="start" fill="#222">Доставка до 19 февраля</text>
+<path d="M45 250H465" fill="none" stroke="#ccc" stroke-width="1"  />
+<text x="45" y="285" font-size="16" text-anchor="start" fill="#222">Продавец: ИП Колесников А. И.</text>
+<text x="45" y="308" font-size="13" text-anchor="start" fill="#666">ОГРНИП, адрес</text>
+<text x="45" y="345" font-size="16" text-anchor="start" fill="#1565c0">Декларация о соответствии</text>
+<text x="45" y="385" font-size="16" text-anchor="start" fill="#1565c0">Условия возврата</text>
+<path d="M520 133H400" fill="none" stroke="#c62828" stroke-width="1.5" marker-end="url(#r)" />
+<circle cx="535" cy="133" r="14" fill="#c62828"/><text x="535" y="139" font-size="16" text-anchor="middle" fill="#fff" font-weight="bold">1</text>
+<text x="560" y="130" font-size="16" text-anchor="start" fill="#222">Название, свойства, цена, срок:</text>
+<text x="560" y="150" font-size="16" text-anchor="start" fill="#222">это обещание, с ним сравнивают товар</text>
+<path d="M520 280H300" fill="none" stroke="#c62828" stroke-width="1.5" marker-end="url(#r)" />
+<circle cx="535" cy="280" r="14" fill="#c62828"/><text x="535" y="286" font-size="16" text-anchor="middle" fill="#fff" font-weight="bold">2</text>
+<text x="560" y="277" font-size="16" text-anchor="start" fill="#222">С ним у вас договор.</text>
+<text x="560" y="297" font-size="16" text-anchor="start" fill="#222">Ему адресуют претензию</text>
+<path d="M520 340H262" fill="none" stroke="#c62828" stroke-width="1.5" marker-end="url(#r)" />
+<circle cx="535" cy="340" r="14" fill="#c62828"/><text x="535" y="346" font-size="16" text-anchor="middle" fill="#fff" font-weight="bold">3</text>
+<text x="560" y="337" font-size="16" text-anchor="start" fill="#222">Ссылка на сертификат или декларацию,</text>
+<text x="560" y="357" font-size="16" text-anchor="start" fill="#222">если товар им подлежит</text>
+<path d="M520 380H190" fill="none" stroke="#c62828" stroke-width="1.5" marker-end="url(#r)" />
+<circle cx="535" cy="380" r="14" fill="#c62828"/><text x="535" y="386" font-size="16" text-anchor="middle" fill="#fff" font-weight="bold">4</text>
+<text x="560" y="386" font-size="16" text-anchor="start" fill="#222">Сверьте с законом: семь дней на отказ</text>
+<text x="560" y="52" font-size="18" text-anchor="start" fill="#222" font-weight="bold">Снимите экран до оплаты</text>
+</svg>

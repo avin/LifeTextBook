@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="350" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Одна зарплата, два числа</text>
+<text x="20" y="68" font-size="16" fill="#222222" font-weight="bold">До вычета налога: 92 000 ₽</text>
+<rect x="20" y="78" width="720" height="44" rx="3" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+<text x="380" y="106" font-size="16" fill="#222222" text-anchor="middle">это число стоит в договоре</text>
+<text x="20" y="150" font-size="16" fill="#2e7d32" font-weight="bold">На руки: 80 040 ₽</text>
+<rect x="20" y="160" width="626.4" height="44" rx="3" fill="#e6f3e7" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="333.2" y="188" font-size="16" fill="#222222" text-anchor="middle">это число придёт на карту</text>
+<rect x="646.4" y="160" width="93.6" height="44" rx="3" fill="#fbe6e4" stroke="#b23b3b" stroke-width="1.5"/>
+<text x="693.2" y="188" font-size="16" fill="#b23b3b" font-weight="bold" text-anchor="middle">11 960 ₽</text>
+<text x="740" y="226" font-size="15" fill="#b23b3b" text-anchor="end">налог 13 %</text>
+<polyline points="20 244 740 244" fill="none" stroke="#ccc" stroke-width="1"/>
+<rect x="20" y="262" width="350" height="72" rx="6" fill="#e6f3e7" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="195" y="293.2" font-size="16" fill="#222222" text-anchor="middle">Знаете сумму до вычета?</text>
+<text x="195" y="313.2" font-size="16" fill="#222222" text-anchor="middle">Умножьте: 92 000 × 0,87 = 80 040 ₽</text>
+<rect x="390" y="262" width="350" height="72" rx="6" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+<text x="565" y="293.2" font-size="16" fill="#222222" text-anchor="middle">Знаете, сколько хотите на руки?</text>
+<text x="565" y="313.2" font-size="16" fill="#222222" text-anchor="middle">Разделите: 80 000 / 0,87 ≈ 92 000 ₽</text>
+</svg>

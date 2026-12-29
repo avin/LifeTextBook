@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 345" font-family="Arial, sans-serif" font-size="16">
+<rect width="900" height="345" fill="#fff"/>
+<text x="210" y="32" font-size="20" text-anchor="middle" fill="#2e7d32" font-weight="bold">Целая</text>
+<rect x="15" y="133" width="75" height="34" rx="0" fill="#cfd8dc" stroke="#444" stroke-width="1.5"/>
+<rect x="90" y="118" width="62" height="64" rx="4" fill="#d7b36a" stroke="#6b5320" stroke-width="1.5"/>
+<path d="M110 118V182M132 118V182" fill="none" stroke="#6b5320" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="152" y="128" width="30" height="44" rx="0" fill="#d7b36a" stroke="#6b5320" stroke-width="1.5"/>
+<circle cx="265" cy="150" r="86" fill="#fff" stroke="#1565c0" stroke-width="12"/><rect x="225" y="115" width="82" height="30" rx="0" fill="#222" stroke="#444" stroke-width="1.5"/>
+<text x="266" y="137" font-size="20" text-anchor="middle" fill="#fff" font-weight="bold">00319</text>
+<text x="266" y="170" font-size="14" text-anchor="middle" fill="#222">м³</text>
+<rect x="351" y="133" width="55" height="34" rx="0" fill="#cfd8dc" stroke="#444" stroke-width="1.5"/>
+<circle cx="121" cy="128" r="4" fill="#222"/><circle cx="186" cy="205" r="0"/><rect x="188" y="206" width="20" height="16" rx="3" fill="#90a4ae" stroke="#444" stroke-width="1.5"/>
+<circle cx="198" cy="214" r="4" fill="#222"/><path d="M121 128C125 200 135 235 150 247M198 214C190 235 175 245 158 249" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="153" cy="252" r="15" fill="#9e9e9e" stroke="#444" stroke-width="2"/><text x="650" y="32" font-size="20" text-anchor="middle" fill="#c62828" font-weight="bold">Повреждена</text>
+<rect x="455" y="133" width="75" height="34" rx="0" fill="#cfd8dc" stroke="#444" stroke-width="1.5"/>
+<rect x="530" y="118" width="62" height="64" rx="4" fill="#d7b36a" stroke="#6b5320" stroke-width="1.5"/>
+<path d="M550 118V182M572 118V182" fill="none" stroke="#6b5320" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="592" y="128" width="30" height="44" rx="0" fill="#d7b36a" stroke="#6b5320" stroke-width="1.5"/>
+<circle cx="705" cy="150" r="86" fill="#fff" stroke="#1565c0" stroke-width="12"/><rect x="665" y="115" width="82" height="30" rx="0" fill="#222" stroke="#444" stroke-width="1.5"/>
+<text x="706" y="137" font-size="20" text-anchor="middle" fill="#fff" font-weight="bold">00319</text>
+<text x="706" y="170" font-size="14" text-anchor="middle" fill="#222">м³</text>
+<rect x="791" y="133" width="55" height="34" rx="0" fill="#cfd8dc" stroke="#444" stroke-width="1.5"/>
+<circle cx="561" cy="128" r="4" fill="#222"/><circle cx="626" cy="205" r="0"/><rect x="628" y="206" width="20" height="16" rx="3" fill="#90a4ae" stroke="#444" stroke-width="1.5"/>
+<circle cx="638" cy="214" r="4" fill="#222"/><path d="M561 128C562 160 552 190 538 205M638 214C632 235 620 245 608 249M603 252L578 228" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="605" cy="254" r="15" fill="#9e9e9e" stroke="#444" stroke-width="2"/><path d="M168 258L195 290" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="130" y="308" font-size="16" text-anchor="start" fill="#222">пломба, через неё проходят оба конца</text>
+<text x="130" y="328" font-size="16" text-anchor="start" fill="#222">проволоки, петля замкнута</text>
+<path d="M535 212L520 290" fill="none" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<path d="M574 232L545 290" fill="none" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<text x="480" y="308" font-size="16" text-anchor="start" fill="#c62828">проволока разорвана: сфотографируйте</text>
+<text x="480" y="328" font-size="16" text-anchor="start" fill="#c62828">и сразу сообщите исполнителю</text>
+</svg>

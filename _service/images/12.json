@@ -1,0 +1,150 @@
+[
+ {
+  "file": "porcii",
+  "panels": [
+   {
+    "prompt": "Top view on a light table: an open adult human hand, palm up, five fingers spread. A thick wide rounded cooked meat steak lies on the palm and hides the whole palm, its upper edge is at the base of the fingers, all the fingers are completely free.",
+    "caption": "Мясо, рыба: с ладонь без пальцев",
+    "seed": 3
+   },
+   {
+    "prompt": "Top view on a light table: a human fist lying next to a small saucer with a small mound of cooked buckwheat porridge, tiny brown grains. The mound is the same size as the fist.",
+    "caption": "Крупа, макароны: с кулак",
+    "seed": 2
+   },
+   {
+    "prompt": "Top view on a light table: two human hands cupped together, filled with chopped tomatoes, cucumbers, carrots and cabbage.",
+    "caption": "Овощи: две горсти"
+   },
+   {
+    "prompt": "Top view on a light table: one human hand, palm up, holding a small heap of almonds and hazelnuts in the hollow of the palm.",
+    "caption": "Орехи: маленькая горсть"
+   }
+  ],
+  "place": "03-tarelka/README.md, «Порции без весов», после таблицы"
+ },
+ {
+  "file": "belok-20",
+  "panels": [
+   {
+    "prompt": "Top view on a light wooden table: one white plate with a single raw white fish fillet on it.",
+    "caption": "Минтай, 125 г"
+   },
+   {
+    "prompt": "Top view on a light wooden table: one white plate with a small mound of white crumbly cottage cheese.",
+    "caption": "Творог, 95 г"
+   },
+   {
+    "prompt": "Top view on a light wooden table: one white plate with one piece of raw lean red beef.",
+    "caption": "Говядина, 110 г"
+   },
+   {
+    "prompt": "Top view on a light wooden table: one white plate with a small mound of dry green lentils.",
+    "caption": "Чечевица сухая, 85 г"
+   },
+   {
+    "prompt": "Top view on a light wooden table: one white plate with three whole brown chicken eggs.",
+    "caption": "Яйца, 3 штуки"
+   },
+   {
+    "prompt": "Side view on a light wooden table: a large glass jug almost full of milk.",
+    "caption": "Молоко, 670 мл"
+   }
+  ],
+  "place": "01-kak-ustroena-eda/01-belki.md, «Сколько нужно», после таблицы"
+ },
+ {
+  "file": "chego-net",
+  "panels": [
+   {
+    "prompt": "Overhead view, light wooden tabletop fills the whole frame: a bowl of red borscht with cabbage and potato.",
+    "caption": "Борщ"
+   },
+   {
+    "prompt": "Top view on a light wooden table: a dinner plate completely filled with plov, rice with carrot and pieces of meat.",
+    "caption": "Плов"
+   },
+   {
+    "prompt": "Top view on a light wooden table: a dinner plate of plain macaroni with melted cheese.",
+    "caption": "Макароны с сыром"
+   },
+   {
+    "prompt": "Top view on a light wooden table: a bowl of red borscht with cabbage and potato, beside it a small plate with slices of boiled beef and a halved boiled egg.",
+    "caption": "+ мясо или яйцо"
+   },
+   {
+    "prompt": "Top view on a light wooden table: a dinner plate, one half filled with plov of rice, carrot and meat, the other half filled with fresh salad of tomatoes and cucumbers.",
+    "caption": "Меньше плова + салат"
+   },
+   {
+    "prompt": "Top view on a light wooden table: a dinner plate of macaroni mixed with chunky tomato sauce and flakes of canned tuna.",
+    "caption": "+ помидоры и тунец"
+   }
+  ],
+  "cols": 3,
+  "place": "03-tarelka/README.md, «Как приложить это к обычной еде», после абзаца про борщ и плов"
+ },
+ {
+  "file": "bylo-stalo",
+  "panels": [
+   {
+    "prompt": "Top view on a light wooden table: a glass mug of black tea and a small plate of plain biscuits.",
+    "caption": "Было: чай с печеньем"
+   },
+   {
+    "prompt": "Overhead view, light wooden tabletop fills the whole frame: a plate of plain macaroni with a piece of butter, two slices of white bread beside it.",
+    "caption": "Макароны, белый хлеб"
+   },
+   {
+    "prompt": "Overhead view, light wooden tabletop fills the whole frame: a plate of golden fried potato wedges, a small plate with two slices of white bread topped with cheese, a mug of tea.",
+    "caption": "Картошка, бутерброды",
+    "seed": 2
+   },
+   {
+    "prompt": "Overhead view, light wooden tabletop fills the whole frame: a bowl of oatmeal porridge cooked with milk, a spoon beside it.",
+    "caption": "Стало: овсянка на молоке"
+   },
+   {
+    "prompt": "Top view on a light wooden table: a plate of macaroni with two fried eggs, a raw carrot and a slice of dark rye bread beside it.",
+    "caption": "Макароны с яйцами, морковь"
+   },
+   {
+    "prompt": "Overhead view, light wooden tabletop fills the whole frame: a plate of golden fried potato wedges, a bowl of shredded white cabbage salad, a slice of dark bread with cheese and one red apple.",
+    "caption": "Картошка, салат, яблоко"
+   }
+  ],
+  "cols": 3,
+  "place": "04-magazin/02-primery-dnya.md, «Починка обычного дня», после абзаца «Стало»"
+ },
+ {
+  "file": "ne-est",
+  "panels": [
+   {
+    "prompt": "Close side view of a rusty plain tin can with brown rust, a wet leak running down from the seam.",
+    "caption": "Ржавчина и подтёки"
+   },
+   {
+    "prompt": "Close view of three ordinary yellow-brown potatoes on a light surface, large green areas on their skin, long thin white sprouts growing from the eyes.",
+    "caption": "Зелень и ростки",
+    "seed": 2
+   },
+   {
+    "prompt": "Close view of a sliced loaf of bread with fuzzy blue-green mould spots on the crumb.",
+    "caption": "Плесень на хлебе"
+   }
+  ],
+  "place": "08-bezopasnost.md, «Чего не есть», после списка"
+ },
+ {
+  "file": "vzdutaya-banka",
+  "codex": true,
+  "prompt": "Two identical home-canning glass jars of green beans standing side by side, eye-level close view, each closed with a thin rolled-on tin lid. Left jar: the lid is flat with a slightly sunken centre. Right jar: the whole lid is smoothly domed upward from rim to rim by gas pressure inside, brine is cloudy, a few drops leak from under the rim. The difference between the flat and the domed lid must be obvious from the side. Exact labels below: \"Обычная\" under the left jar, \"Вздутая: выбросить\" under the right jar. No knobs or handles on the lids, no open jar, no hands.",
+  "place": "08-bezopasnost.md, «Чего не есть», после списка, перед ne-est"
+ },
+ {
+  "file": "taliya",
+  "codex": true,
+  "prompt": "Front view of an adult person's torso from chest to hips, standing straight, wearing thin fitted light grey tank top and dark shorts, arms slightly away, head out of frame. The lower ribs and the top of the pelvic bones are gently shown as semi-transparent outlines through the clothes. A yellow measuring tape goes horizontally around the waist exactly halfway between the lowest rib and the upper edge of the pelvic bone, level, snug and not squeezing. Two thin teal horizontal dashed lines: one at the lowest rib, one at the top edge of the pelvic bone, with exact labels \"Нижнее ребро\" and \"Край тазовой кости\". The tape is in the middle of the two lines. No numbers on the tape, only plain tick marks.",
+  "place": "06-ves/README.md, «Два измерения», после абзаца о талии"
+ }
+]

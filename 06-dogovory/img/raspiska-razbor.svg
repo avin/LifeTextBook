@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" font-family="Arial, Helvetica, sans-serif" font-size="15"><rect width="760" height="560" fill="#fff"/>
+<text x="20.0" y="30.0" font-size="18" fill="#222" text-anchor="start" font-weight="bold">Расписка: какая строка от чего защищает</text>
+<text x="20.0" y="53.0" font-size="14" fill="#555" text-anchor="start">Сокращённый образец, полный текст ниже</text>
+<rect x="25.0" y="77.0" width="410.0" height="470.0" fill="#d9d9d9" rx="0"/>
+<rect x="20.0" y="72.0" width="410.0" height="470.0" fill="#fffef9" rx="0" stroke="#888" stroke-width="1.5"/>
+<text x="225.0" y="104.0" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">РАСПИСКА</text>
+<text x="38.0" y="134.0" font-size="14" fill="#222" text-anchor="start">г. Пермь, 1 марта 2027 года</text>
+<line x1="430.0" y1="132.0" x2="458.0" y2="132.0" stroke="#b5541c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="472.0" cy="130.0" r="13" fill="#b5541c"/>
+<text x="472.0" y="135.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="494.0" y="134.0" font-size="15" fill="#222" text-anchor="start" font-weight="bold">Дата и место</text>
+<text x="494.0" y="152.0" font-size="14" fill="#555" text-anchor="start">от них считают сроки</text>
+<text x="38.0" y="180.0" font-size="14" fill="#222" text-anchor="start">Я, Климов Арсений Денисович, 11.05.1996,</text>
+<text x="38.0" y="198.2" font-size="14" fill="#222" text-anchor="start">паспорт …, адрес …,</text>
+<line x1="430.0" y1="178.0" x2="458.0" y2="178.0" stroke="#b5541c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="472.0" cy="176.0" r="13" fill="#b5541c"/>
+<text x="472.0" y="181.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="494.0" y="180.0" font-size="15" fill="#222" text-anchor="start" font-weight="bold">Кто взял</text>
+<text x="494.0" y="198.0" font-size="14" fill="#555" text-anchor="start">однофамилец не подойдёт: нужны</text>
+<text x="494.0" y="214.8" font-size="14" fill="#555" text-anchor="start">дата рождения, паспорт, адрес</text>
+<text x="38.0" y="238.0" font-size="14" fill="#222" text-anchor="start">получил от Сомовой Веры Ильиничны,</text>
+<text x="38.0" y="256.2" font-size="14" fill="#222" text-anchor="start">03.10.1994, паспорт …, адрес …,</text>
+<line x1="430.0" y1="236.0" x2="458.0" y2="236.0" stroke="#b5541c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="472.0" cy="234.0" r="13" fill="#b5541c"/>
+<text x="472.0" y="239.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<text x="494.0" y="238.0" font-size="15" fill="#222" text-anchor="start" font-weight="bold">Кто дал</text>
+<text x="494.0" y="256.0" font-size="14" fill="#555" text-anchor="start">ему и должны вернуть</text>
+<text x="38.0" y="296.0" font-size="14" fill="#222" text-anchor="start">200 000 (двести тысяч) рублей наличными</text>
+<text x="38.0" y="314.2" font-size="14" fill="#222" text-anchor="start">в качестве займа. Деньги получены полностью.</text>
+<line x1="430.0" y1="294.0" x2="458.0" y2="294.0" stroke="#b5541c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="472.0" cy="292.0" r="13" fill="#b5541c"/>
+<text x="472.0" y="297.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+<text x="494.0" y="296.0" font-size="15" fill="#222" text-anchor="start" font-weight="bold">«Получены» и «заём»</text>
+<text x="494.0" y="314.0" font-size="14" fill="#555" text-anchor="start">без этих слов спорят, были ли</text>
+<text x="494.0" y="330.8" font-size="14" fill="#555" text-anchor="start">деньги и за что</text>
+<text x="38.0" y="354.0" font-size="14" fill="#222" text-anchor="start">Заём беспроцентный. Обязуюсь вернуть</text>
+<text x="38.0" y="372.2" font-size="14" fill="#222" text-anchor="start">не позднее 1 сентября 2027 года.</text>
+<line x1="430.0" y1="352.0" x2="458.0" y2="352.0" stroke="#b5541c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="472.0" cy="350.0" r="13" fill="#b5541c"/>
+<text x="472.0" y="355.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">5</text>
+<text x="494.0" y="354.0" font-size="15" fill="#222" text-anchor="start" font-weight="bold">Проценты и день возврата</text>
+<text x="494.0" y="372.0" font-size="14" fill="#555" text-anchor="start">без даты сначала требование</text>
+<text x="494.0" y="388.8" font-size="14" fill="#555" text-anchor="start">и 30 дней ожидания</text>
+<text x="38.0" y="412.0" font-size="14" fill="#222" text-anchor="start">За просрочку 0,1 % невозвращённой суммы</text>
+<text x="38.0" y="430.2" font-size="14" fill="#222" text-anchor="start">за каждый день.</text>
+<line x1="430.0" y1="410.0" x2="458.0" y2="410.0" stroke="#b5541c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="472.0" cy="408.0" r="13" fill="#b5541c"/>
+<text x="472.0" y="413.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">6</text>
+<text x="494.0" y="412.0" font-size="15" fill="#222" text-anchor="start" font-weight="bold">Пеня</text>
+<text x="494.0" y="430.0" font-size="14" fill="#555" text-anchor="start">200 ₽ в день; действует, только</text>
+<text x="494.0" y="446.8" font-size="14" fill="#555" text-anchor="start">если записана</text>
+<path d="M45 492 c10 -30 18 -28 14 -4 c10 -24 20 -20 18 0 c12 -14 18 -10 24 2 c14 -10 22 -6 34 -2" fill="none" stroke="#24407a" stroke-width="2"/>
+<text x="190.0" y="494.0" font-size="14" fill="#222" text-anchor="start">Климов Арсений Денисович</text>
+<line x1="38.0" y1="504.0" x2="405.0" y2="504.0" stroke="#999" stroke-width="1.5"/>
+<line x1="430.0" y1="486.0" x2="458.0" y2="486.0" stroke="#b5541c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="472.0" cy="484.0" r="13" fill="#b5541c"/>
+<text x="472.0" y="489.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">7</text>
+<text x="494.0" y="488.0" font-size="15" fill="#222" text-anchor="start" font-weight="bold">Подпись и фамилия рукой</text>
+<text x="494.0" y="506.0" font-size="14" fill="#555" text-anchor="start">лучше весь текст от руки: почерк</text>
+<text x="494.0" y="522.8" font-size="14" fill="#555" text-anchor="start">легче проверить</text>
+</svg>

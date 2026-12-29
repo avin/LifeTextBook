@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="430" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Круг практики на примере смены аккордов</text>
+<rect x="40" y="60" width="300" height="100" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="2"/>
+<circle cx="64" cy="86" r="12" fill="#1f6f78"/>
+<text x="64" y="91.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<text x="86" y="92" font-size="17" fill="#1f6f78" font-weight="bold">Выбрать одно</text>
+<text x="56" y="122" font-size="16" fill="#222222">Переход из G в C без паузы</text>
+<rect x="420" y="60" width="300" height="100" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="2"/>
+<circle cx="444" cy="86" r="12" fill="#1f6f78"/>
+<text x="444" y="91.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<text x="466" y="92" font-size="17" fill="#1f6f78" font-weight="bold">Сделать на границе умения</text>
+<text x="436" y="122" font-size="16" fill="#222222">Темп, где получается от половины</text>
+<text x="436" y="142.48" font-size="16" fill="#222222">до четырёх пятых попыток</text>
+<rect x="420" y="270" width="300" height="100" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="2"/>
+<circle cx="444" cy="296" r="12" fill="#1f6f78"/>
+<text x="444" y="301.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="466" y="302" font-size="17" fill="#1f6f78" font-weight="bold">Узнать результат</text>
+<text x="436" y="332" font-size="16" fill="#222222">Послушать запись: где пауза?</text>
+<rect x="40" y="270" width="300" height="100" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="2"/>
+<circle cx="64" cy="296" r="12" fill="#1f6f78"/>
+<text x="64" y="301.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<text x="86" y="302" font-size="17" fill="#1f6f78" font-weight="bold">Изменить одну вещь</text>
+<text x="56" y="332" font-size="16" fill="#222222">Начать двигать пальцы на долю</text>
+<text x="56" y="352.48" font-size="16" fill="#222222">раньше</text>
+<polyline points="342 110 408 110" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="416.0,110.0 406.1,105.2 406.1,114.8" fill="#666666"/>
+<polyline points="570 162 570 258" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="570.0,266.0 574.8,256.1 565.2,256.1" fill="#666666"/>
+<polyline points="418 320 352 320" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="344.0,320.0 353.9,324.8 353.9,315.2" fill="#666666"/>
+<polyline points="190 268 190 172" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="190.0,164.0 185.2,173.9 194.8,173.9" fill="#666666"/>
+<text x="380" y="206" font-size="16" fill="#222222" text-anchor="middle">Несколько кругов, отдых,</text>
+<text x="380" y="227" font-size="16" fill="#222222" text-anchor="middle">завтра снова</text>
+<text x="20" y="408" font-size="16" fill="#666666">Получается всегда — усложните. Почти никогда — упростите.</text>
+</svg>

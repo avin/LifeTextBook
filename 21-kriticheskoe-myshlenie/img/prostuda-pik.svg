@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Arial, sans-serif">
+<defs><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f6690"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d1603d"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7a7a"/></marker><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker></defs>
+<rect width="800" height="360" fill="#fff"/>
+<path d="M70 260L770 260" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M142 260L142 265" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="142" y="282.0" font-size="14" text-anchor="middle" fill="#7a7a7a">1</text>
+<path d="M204 260L204 265" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="204" y="282.0" font-size="14" text-anchor="middle" fill="#7a7a7a">2</text>
+<path d="M266 260L266 265" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="266" y="282.0" font-size="14" text-anchor="middle" fill="#7a7a7a">3</text>
+<path d="M328 260L328 265" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="328" y="282.0" font-size="14" text-anchor="middle" fill="#7a7a7a">4</text>
+<path d="M390 260L390 265" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="390" y="282.0" font-size="14" text-anchor="middle" fill="#7a7a7a">5</text>
+<path d="M452 260L452 265" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="452" y="282.0" font-size="14" text-anchor="middle" fill="#7a7a7a">6</text>
+<path d="M514 260L514 265" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="514" y="282.0" font-size="14" text-anchor="middle" fill="#7a7a7a">7</text>
+<path d="M576 260L576 265" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="576" y="282.0" font-size="14" text-anchor="middle" fill="#7a7a7a">8</text>
+<path d="M638 260L638 265" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="638" y="282.0" font-size="14" text-anchor="middle" fill="#7a7a7a">9</text>
+<path d="M700 260L700 265" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="700" y="282.0" font-size="14" text-anchor="middle" fill="#7a7a7a">10</text>
+<text x="765" y="305.0" font-size="14" text-anchor="end" fill="#7a7a7a">день болезни</text>
+<text transform="translate(45 160) rotate(-90)" font-size="15" text-anchor="middle" fill="#7a7a7a">насколько плохо</text>
+<rect x="204" y="60" width="124" height="200" rx="0" fill="#f6f0ea" stroke="none" stroke-width="1.5"/>
+<path d="M80.0 258.6L83.1 258.4L86.2 258.1L89.3 257.8L92.4 257.4L95.5 257.0L98.6 256.5L101.7 256.0L104.8 255.3L107.9 254.6L111.0 253.8L114.1 252.9L117.2 251.9L120.3 250.8L123.4 249.6L126.5 248.2L129.6 246.7L132.7 245.0L135.8 243.1L138.9 241.1L142.0 238.8L145.1 236.4L148.2 233.8L151.3 230.9L154.4 227.9L157.5 224.6L160.6 221.1L163.7 217.3L166.8 213.4L169.9 209.2L173.0 204.7L176.1 200.1L179.2 195.2L182.3 190.1L185.4 184.8L188.5 179.4L191.6 173.8L194.7 168.0L197.8 162.2L200.9 156.2L204.0 150.2L207.1 144.2L210.2 138.2L213.3 132.2L216.4 126.3L219.5 120.5L222.6 114.8L225.7 109.3L228.8 104.1L231.9 99.1L235.0 94.4L238.1 90.0L241.2 86.0L244.3 82.4L247.4 79.2L250.5 76.4L253.6 74.1L256.7 72.3L259.8 71.0L262.9 70.3L266.0 70.0L269.1 70.3L272.2 70.8L275.3 71.5L278.4 72.4L281.5 73.4L284.6 74.5L287.7 75.7L290.8 77.0L293.9 78.5L297.0 80.0L300.1 81.6L303.2 83.2L306.3 85.0L309.4 86.8L312.5 88.6L315.6 90.6L318.7 92.5L321.8 94.5L324.9 96.6L328.0 98.7L331.1 100.8L334.2 103.0L337.3 105.2L340.4 107.4L343.5 109.6L346.6 111.9L349.7 114.2L352.8 116.4L355.9 118.7L359.0 121.1L362.1 123.4L365.2 125.7L368.3 128.0L371.4 130.4L374.5 132.7L377.6 135.0L380.7 137.4L383.8 139.7L386.9 142.0L390.0 144.3L393.1 146.6L396.2 148.9L399.3 151.1L402.4 153.4L405.5 155.6L408.6 157.8L411.7 160.0L414.8 162.2L417.9 164.3L421.0 166.5L424.1 168.6L427.2 170.7L430.3 172.7L433.4 174.8L436.5 176.8L439.6 178.8L442.7 180.7L445.8 182.7L448.9 184.6L452.0 186.4L455.1 188.3L458.2 190.1L461.3 191.9L464.4 193.7L467.5 195.4L470.6 197.1L473.7 198.8L476.8 200.4L479.9 202.0L483.0 203.6L486.1 205.1L489.2 206.7L492.3 208.1L495.4 209.6L498.5 211.0L501.6 212.4L504.7 213.8L507.8 215.2L510.9 216.5L514.0 217.8L517.1 219.0L520.2 220.2L523.3 221.4L526.4 222.6L529.5 223.8L532.6 224.9L535.7 226.0L538.8 227.0L541.9 228.1L545.0 229.1L548.1 230.1L551.2 231.0L554.3 232.0L557.4 232.9L560.5 233.8L563.6 234.6L566.7 235.5L569.8 236.3L572.9 237.1L576.0 237.8L579.1 238.6L582.2 239.3L585.3 240.0L588.4 240.7L591.5 241.4L594.6 242.0L597.7 242.7L600.8 243.3L603.9 243.9L607.0 244.4L610.1 245.0L613.2 245.5L616.3 246.1L619.4 246.6L622.5 247.1L625.6 247.5L628.7 248.0L631.8 248.4L634.9 248.9L638.0 249.3L641.1 249.7L644.2 250.1L647.3 250.5L650.4 250.8L653.5 251.2L656.6 251.5L659.7 251.9L662.8 252.2L665.9 252.5L669.0 252.8L672.1 253.1L675.2 253.3L678.3 253.6L681.4 253.9L684.5 254.1L687.6 254.3L690.7 254.6L693.8 254.8L696.9 255.0L700.0 255.2" fill="none" stroke="#2f6690" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="266.0" cy="70.0" r="7" fill="#d1603d" stroke="none" stroke-width="1.5"/>
+<text x="266" y="32.0" font-size="16" text-anchor="middle" fill="#d1603d" font-weight="bold">купили спрей</text>
+<path d="M266 40L266 58" fill="none" stroke="#d1603d" stroke-width="2" stroke-linejoin="round" marker-end="url(#o)"/>
+<text x="452" y="110.0" font-size="16" text-anchor="middle" fill="#d1603d" font-weight="bold">«Помогло!»</text>
+<path d="M452 120L452 177.438" fill="none" stroke="#d1603d" stroke-width="2" stroke-linejoin="round" marker-end="url(#o)"/>
+<circle cx="452.0" cy="186.4" r="6" fill="#d1603d" stroke="none" stroke-width="1.5"/>
+<text x="519" y="150.0" font-size="15" text-anchor="start" fill="#222">Но кривая шла бы вниз</text>
+<text x="519" y="169.2" font-size="15" text-anchor="start" fill="#222">и без спрея: пик уже позади</text>
+<text x="400" y="345" font-size="14" text-anchor="middle" fill="#777">Кривая условная: показана общая форма, а не измерения</text>
+</svg>

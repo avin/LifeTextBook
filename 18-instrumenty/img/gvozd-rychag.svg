@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1f7a7a"/></marker></defs>
+<rect x="40" y="340" width="620" height="60" fill="#ecd3a8" stroke="#2f3437" stroke-width="2"/>
+<rect x="225" y="296" width="150" height="44" fill="#d8b27c" stroke="#2f3437" stroke-width="2"/>
+<path d="M181 236Q184 300 192 385" fill="none" stroke="#2f3437" stroke-width="11"/><path d="M181 236Q184 300 192 385" fill="none" stroke="#9aa3a8" stroke-width="7"/>
+<g transform="rotate(28 300 296)"><path d="M283 60H317V240H283Z" fill="#c98f4e" stroke="#2f3437" stroke-width="3"/><path d="M281 60H319V130H281Z" fill="#1f7a7a" stroke="#2f3437" stroke-width="3"/></g>
+<path d="M140 232Q200 246 262 232L330 246L352 230L394 252L372 296L330 288Q300 300 270 295Q195 284 140 240Z" fill="#b9c2c7" stroke="#2f3437" stroke-width="3" stroke-linejoin="round"/>
+<rect x="163" y="228" width="36" height="9" rx="3" fill="#9aa3a8" stroke="#2f3437" stroke-width="2.5"/>
+<path d="M470 110Q540 160 556 236" fill="none" stroke="#1f7a7a" stroke-width="7" marker-end="url(#a)"/>
+<g font-size="20" fill="#2f3437"><text x="40" y="190">шляпка лежит на лапах</text><text x="395" y="325">обрезок доски — опора</text><text x="520" y="120">рукоятку плавно</text><text x="520" y="145">от гвоздя и вниз</text></g>
+<path d="M150 197L176 224" stroke="#777" stroke-width="1.5"/>
+</svg>

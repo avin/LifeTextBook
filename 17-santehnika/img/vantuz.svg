@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 365" font-family="Arial, sans-serif">
+<rect width="880" height="365" fill="#fff"/><defs><marker id="a" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#00796b"/></marker><marker id="b" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#1565c0"/></marker></defs>
+<text x="230" y="34" font-size="19" text-anchor="middle" font-weight="700" fill="#222">Раковина в разрезе</text>
+<text x="560" y="34" font-size="19" text-anchor="middle" font-weight="700" fill="#222">Для раковины</text>
+<text x="780" y="34" font-size="19" text-anchor="middle" font-weight="700" fill="#222">Для унитаза</text>
+<clipPath id="v"><rect y="200" width="460" height="100"/></clipPath>
+<path d="M54 130 Q62 292 206 292 H254 Q398 292 406 130 Z" fill="#64b5f6" stroke="none" stroke-width="2" clip-path="url(#v)"/>
+<path d="M40 130 H54 Q62 292 206 292 V350 M420 130 H406 Q398 292 254 292 V350" fill="none" stroke="#333" stroke-width="5" />
+<path d="M398 168 H440 V320 H254" fill="none" stroke="#999" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="223" y="88" width="14" height="136" rx="0" fill="#d9b98a" stroke="#333" stroke-width="2"/>
+<path d="M168 288 Q170 236 214 228 V216 H246 V228 Q290 236 292 288 Z" fill="#b5473c" stroke="#333" stroke-width="2" />
+<circle cx="396" cy="168" r="15" fill="#90a4ae" stroke="#333" stroke-width="2"/>
+<path d="M388 160 l16 16 M404 160 l-16 16" fill="none" stroke="#546e7a" stroke-width="2" />
+<path d="M270 95 V165" fill="none" stroke="#00796b" stroke-width="5" marker-start="url(#u)" marker-end="url(#s)"/>
+<defs><marker id="s" markerWidth="5" markerHeight="5" refX="2" refY="2" orient="auto"><path d="M0 0 L4 2 L0 4 Z" fill="#00796b"/></marker><marker id="u" markerWidth="5" markerHeight="5" refX="2" refY="2" orient="auto-start-reverse"><path d="M0 0 L4 2 L0 4 Z" fill="#00796b"/></marker></defs>
+<path d="M396 152 L380 112" fill="none" stroke="#888" stroke-width="1.5" />
+<text x="372" y="102" font-size="15" text-anchor="middle" font-weight="400" fill="#222">тряпка в переливе</text>
+<path d="M174 284 L90 322" fill="none" stroke="#888" stroke-width="1.5" />
+<text x="20" y="340" font-size="15" text-anchor="start" font-weight="400" fill="#222">край вантуза под водой</text>
+<rect x="553" y="68" width="14" height="156" rx="0" fill="#d9b98a" stroke="#333" stroke-width="2"/>
+<path d="M498 288 Q500 236 544 228 V216 H576 V228 Q620 236 622 288 Z" fill="#b5473c" stroke="#333" stroke-width="2" />
+<text x="560" y="340" font-size="15" text-anchor="middle" font-weight="400" fill="#222">край плоский</text>
+<rect x="773" y="50" width="14" height="156" rx="0" fill="#d9b98a" stroke="#333" stroke-width="2"/>
+<path d="M748 268 L754 304 H806 L812 268 Z" fill="#8d3229" stroke="#333" stroke-width="2" />
+<path d="M718 270 Q720 218 764 210 V198 H796 V210 Q840 218 842 270 Z" fill="#b5473c" stroke="#333" stroke-width="2" />
+<path d="M808 290 L850 315" fill="none" stroke="#888" stroke-width="1.5" />
+<text x="780" y="340" font-size="15" text-anchor="middle" font-weight="400" fill="#222">снизу резиновая юбка</text>
+</svg>

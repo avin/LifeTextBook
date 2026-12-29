@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="370" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Скан, которым трудно воспользоваться в другом месте</text>
+<rect x="20" y="52" width="440" height="300" rx="8" fill="#fdfcf5" stroke="#777" stroke-width="1.5"/>
+<rect x="36" y="76" width="110" height="140" rx="6" fill="#f3f3f3" stroke="#bbb" stroke-width="1.5"/>
+<text x="91" y="151" font-size="15" fill="#666666" text-anchor="middle">фото</text>
+<text x="162" y="88" font-size="15" fill="#666666">Фамилия</text>
+<text x="162" y="108" font-size="17" fill="#222222">Соколова</text>
+<text x="162" y="131" font-size="15" fill="#b85f14" font-weight="bold">Для аренды квартиры,</text>
+<text x="162" y="150.2" font-size="15" fill="#b85f14" font-weight="bold">для Петровой А. С., 12.02.2027</text>
+<text x="162" y="176" font-size="15" fill="#666666">Имя</text>
+<text x="162" y="196" font-size="17" fill="#222222">Мария</text>
+<text x="162" y="219" font-size="15" fill="#b85f14" font-weight="bold">Для аренды квартиры,</text>
+<text x="162" y="238.2" font-size="15" fill="#b85f14" font-weight="bold">для Петровой А. С., 12.02.2027</text>
+<text x="162" y="264" font-size="15" fill="#666666">Дата рождения</text>
+<text x="162" y="284" font-size="17" fill="#222222">14.05.1995</text>
+<text x="36" y="310" font-size="15" fill="#b85f14" font-weight="bold">Для аренды квартиры, для Петровой А. С.,</text>
+<text x="36" y="329.2" font-size="15" fill="#b85f14" font-weight="bold">12.02.2027</text>
+<circle cx="490" cy="90" r="12" fill="#b85f14"/>
+<text x="490" y="95.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<text x="512" y="96" font-size="16" fill="#222222">Для чего дана копия.</text>
+<circle cx="490" cy="140" r="12" fill="#b85f14"/>
+<text x="490" y="145.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<text x="512" y="146" font-size="16" fill="#222222">Кому она дана.</text>
+<circle cx="490" cy="190" r="12" fill="#b85f14"/>
+<text x="490" y="195.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="512" y="196" font-size="16" fill="#222222">Когда.</text>
+<circle cx="490" cy="240" r="12" fill="#b85f14"/>
+<text x="490" y="245.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<text x="512" y="246" font-size="16" fill="#222222">Надпись идёт поверх снимка,</text>
+<text x="512" y="266.48" font-size="16" fill="#222222">но данные и лицо видны.</text>
+</svg>

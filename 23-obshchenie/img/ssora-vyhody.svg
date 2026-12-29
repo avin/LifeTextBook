@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" font-family="Arial, sans-serif">
+<defs><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f6690"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d1603d"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7a7a"/></marker><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker><marker id="n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2e7d32"/></marker></defs>
+<rect width="800" height="430" fill="#fff"/>
+<path d="M50 390L780 390" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M50 390L50 30" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<text transform="translate(30 210) rotate(-90)" font-size="15" text-anchor="middle" fill="#7a7a7a">накал</text>
+<text x="780" y="412.0" font-size="14" text-anchor="end" fill="#7a7a7a">время</text>
+<path d="M75 345L135 300L250 235L365 170" fill="none" stroke="#d1603d" stroke-width="4" stroke-linejoin="round"/>
+<path d="M365 170L480 105L585 46" fill="none" stroke="#d1603d" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#o)"/>
+<path d="M365 170C440 180 500 260 570 300S700 350 760 354" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linejoin="round"/>
+<text x="113" y="262.0" font-size="15" text-anchor="middle" fill="#222">«Тебе плевать</text>
+<text x="113" y="281.2" font-size="15" text-anchor="middle" fill="#222">на ребёнка!»</text>
+<text x="228" y="197.0" font-size="15" text-anchor="middle" fill="#222">«Мне не плевать!</text>
+<text x="228" y="216.2" font-size="15" text-anchor="middle" fill="#222">Я работал!»</text>
+<text x="343" y="132.0" font-size="15" text-anchor="middle" fill="#222">«Конечно, одна</text>
+<text x="343" y="151.2" font-size="15" text-anchor="middle" fill="#222">я не работаю!»</text>
+<text x="600" y="45.0" font-size="15" text-anchor="start" fill="#d1603d">спорить о «плевать»</text>
+<text x="600" y="64.2" font-size="15" text-anchor="start" fill="#d1603d">можно ещё час</text>
+<text x="480" y="180.0" font-size="16" text-anchor="start" fill="#2e7d32" font-weight="bold">«Стоп. Ты права,</text>
+<text x="480" y="200.5" font-size="16" text-anchor="start" fill="#2e7d32" font-weight="bold">я обещал и забыл»</text>
+<text x="595" y="270.0" font-size="15" text-anchor="start" fill="#2e7d32">«Напишу</text>
+<text x="595" y="289.2" font-size="15" text-anchor="start" fill="#2e7d32">учительнице сегодня»</text>
+<path d="M138 309L152 345" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#n)"/>
+<path d="M253 244L285 320" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#n)"/>
+<circle cx="135.0" cy="300.0" r="7" fill="#d1603d" stroke="none" stroke-width="1.5"/>
+<circle cx="250.0" cy="235.0" r="7" fill="#d1603d" stroke="none" stroke-width="1.5"/>
+<circle cx="365.0" cy="170.0" r="7" fill="#d1603d" stroke="none" stroke-width="1.5"/>
+<text x="160" y="368.0" font-size="14" text-anchor="middle" fill="#2e7d32">«Давай с начала»</text>
+<text x="300" y="343.0" font-size="14" text-anchor="middle" fill="#2e7d32">«Мне нужно полчаса.</text>
+<text x="300" y="360.9" font-size="14" text-anchor="middle" fill="#2e7d32">В девять вернусь»</text>
+</svg>

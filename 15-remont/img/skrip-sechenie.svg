@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 405" font-family="Arial, sans-serif" font-size="16">
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+</defs>
+<rect width="760" height="405" fill="#fff"/>
+<rect x="20" y="170" width="720" height="190" fill="#c9a878" stroke="#444" stroke-width="1.5"/>
+<text x="380" y="335" text-anchor="middle" >лага</text>
+<rect x="20" y="80" width="358" height="90" fill="#ead2a5" stroke="#444" stroke-width="1.5"/>
+<rect x="96" y="80" width="28" height="8" fill="#b9854a" stroke="none"/>
+<path d="M97 87H123L115 102V300L110 312L105 300V102z" fill="#78909c" stroke="#444" stroke-width="1.5"/>
+<path d="M101 185L119 180" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M101 196L119 191" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M101 207L119 202" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M101 218L119 213" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M101 229L119 224" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M101 240L119 235" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M101 251L119 246" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M101 262L119 257" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M101 273L119 268" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M101 284L119 279" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M101 295L119 290" stroke="#455a64" stroke-width="2" fill="none" />
+<rect x="274" y="80" width="28" height="8" fill="#b9854a" stroke="none"/>
+<path d="M275 87H301L293 102V300L288 312L283 300V102z" fill="#78909c" stroke="#444" stroke-width="1.5"/>
+<path d="M279 185L297 180" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M279 196L297 191" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M279 207L297 202" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M279 218L297 213" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M279 229L297 224" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M279 240L297 235" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M279 251L297 246" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M279 262L297 257" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M279 273L297 268" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M279 284L297 279" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M279 295L297 290" stroke="#455a64" stroke-width="2" fill="none" />
+<rect x="382" y="80" width="358" height="90" fill="#ead2a5" stroke="#444" stroke-width="1.5"/>
+<rect x="458" y="80" width="28" height="8" fill="#b9854a" stroke="none"/>
+<path d="M459 87H485L477 102V300L472 312L467 300V102z" fill="#78909c" stroke="#444" stroke-width="1.5"/>
+<path d="M463 185L481 180" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M463 196L481 191" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M463 207L481 202" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M463 218L481 213" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M463 229L481 224" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M463 240L481 235" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M463 251L481 246" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M463 262L481 257" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M463 273L481 268" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M463 284L481 279" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M463 295L481 290" stroke="#455a64" stroke-width="2" fill="none" />
+<rect x="636" y="80" width="28" height="8" fill="#b9854a" stroke="none"/>
+<path d="M637 87H663L655 102V300L650 312L645 300V102z" fill="#78909c" stroke="#444" stroke-width="1.5"/>
+<path d="M641 185L659 180" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M641 196L659 191" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M641 207L659 202" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M641 218L659 213" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M641 229L659 224" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M641 240L659 235" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M641 251L659 246" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M641 262L659 257" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M641 273L659 268" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M641 284L659 279" stroke="#455a64" stroke-width="2" fill="none" />
+<path d="M641 295L659 290" stroke="#455a64" stroke-width="2" fill="none" />
+<text x="200" y="130" text-anchor="middle" >доска 30 мм</text>
+<text x="561" y="130" text-anchor="middle" >доска</text>
+<path d="M20 60L110 60" stroke="#222" stroke-width="1.3" fill="none" marker-start="url(#k)" marker-end="url(#k)"/>
+<text x="65" y="50" text-anchor="middle" >3 см</text>
+<path d="M110 56L110 78" stroke="#888" stroke-width="1" fill="none" stroke-dasharray="4 3"/>
+<path d="M288 84L330 45" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="334" y="42" text-anchor="start" >шляпка утоплена и закрыта шпатлёвкой</text>
+<path d="M294 250L330 262" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="334" y="268" text-anchor="start" >саморез 75 мм</text>
+<text x="20" y="390" text-anchor="start" fill="#555">Разрез поперёк досок: в каждую лагу по два самореза на доску.</text>
+</svg>

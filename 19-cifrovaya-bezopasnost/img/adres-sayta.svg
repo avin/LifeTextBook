@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="470" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Хозяин сайта: две части перед первой чертой после https://</text>
+<text x="20" y="70" font-size="16" fill="#2e7d32" font-weight="bold">Сайт банка «Пример»</text>
+<rect x="20" y="82" width="78.043" height="40" rx="4" fill="#f3f3f3" stroke="#bbb" stroke-width="1.2"/>
+<text x="59.0215" y="109" font-size="20" fill="#222222" text-anchor="middle">https://</text>
+<rect x="102.043" y="82" width="38.0039" height="40" rx="4" fill="#f3f3f3" stroke="#bbb" stroke-width="1.2"/>
+<text x="121.045" y="109" font-size="20" fill="#222222" text-anchor="middle">lk.</text>
+<rect x="144.047" y="82" width="158.066" height="40" rx="4" fill="#e6f3e7" stroke="#2e7d32" stroke-width="2"/>
+<text x="223.08" y="109" font-size="20" fill="#222222" font-weight="bold" text-anchor="middle">bank-primer.ru</text>
+<rect x="306.113" y="82" width="66.9336" height="40" rx="4" fill="#f3f3f3" stroke="#bbb" stroke-width="1.2"/>
+<text x="339.58" y="109" font-size="20" fill="#222222" text-anchor="middle">/vhod</text>
+<text x="223.08" y="144" font-size="16" fill="#2e7d32" font-weight="bold" text-anchor="middle">хозяин</text>
+<text x="20" y="186" font-size="16" fill="#b23b3b" font-weight="bold">Чужой сайт: имя банка приписано слева</text>
+<rect x="20" y="198" width="78.043" height="40" rx="4" fill="#f3f3f3" stroke="#bbb" stroke-width="1.2"/>
+<text x="59.0215" y="225" font-size="20" fill="#222222" text-anchor="middle">https://</text>
+<rect x="102.043" y="198" width="152.512" height="40" rx="4" fill="#f3f3f3" stroke="#bbb" stroke-width="1.2"/>
+<text x="178.299" y="225" font-size="20" fill="#222222" text-anchor="middle">bank-primer.ru.</text>
+<rect x="258.555" y="198" width="145.844" height="40" rx="4" fill="#fbe6e4" stroke="#b23b3b" stroke-width="2"/>
+<text x="331.477" y="225" font-size="20" fill="#222222" font-weight="bold" text-anchor="middle">oplata-24.site</text>
+<rect x="408.398" y="198" width="66.9336" height="40" rx="4" fill="#f3f3f3" stroke="#bbb" stroke-width="1.2"/>
+<text x="441.865" y="225" font-size="20" fill="#222222" text-anchor="middle">/vhod</text>
+<polyline points="418.398 242 418.398 262" fill="none" stroke="#1f6f78" stroke-width="2"/>
+<circle cx="418.398" cy="275" r="12" fill="#1f6f78"/>
+<text x="418.398" y="280.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<text x="438.398" y="280" font-size="15" fill="#222222">первая черта</text>
+<text x="438.398" y="299.2" font-size="15" fill="#222222">после https://</text>
+<polyline points="331.477 242 331.477 262" fill="none" stroke="#1f6f78" stroke-width="2"/>
+<circle cx="331.477" cy="275" r="12" fill="#1f6f78"/>
+<text x="331.477" y="280.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<text x="331.477" y="305" font-size="15" fill="#222222" text-anchor="middle">две части</text>
+<text x="331.477" y="324.2" font-size="15" fill="#222222" text-anchor="middle">слева от неё:</text>
+<text x="331.477" y="343.4" font-size="15" fill="#222222" text-anchor="middle">хозяин</text>
+<polyline points="178.299 242 178.299 262" fill="none" stroke="#1f6f78" stroke-width="2"/>
+<circle cx="178.299" cy="275" r="12" fill="#1f6f78"/>
+<text x="178.299" y="280.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="178.299" y="305" font-size="15" fill="#222222" text-anchor="middle">всё, что левее,</text>
+<text x="178.299" y="324.2" font-size="15" fill="#222222" text-anchor="middle">хозяин придумал</text>
+<text x="178.299" y="343.4" font-size="15" fill="#222222" text-anchor="middle">сам</text>
+<polyline points="20 364 740 364" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="20" y="392" font-size="16" fill="#b23b3b" font-weight="bold">Похожие буквы</text>
+<rect x="20" y="404" width="250" height="48" rx="6" fill="#e6f3e7" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="145" y="437" font-size="26" fill="#222222" text-anchor="middle">bank-primer.ru</text>
+<rect x="290" y="404" width="250" height="48" rx="6" fill="#fbe6e4" stroke="#b23b3b" stroke-width="1.5"/>
+<text x="415" y="437" font-size="26" fill="#222222" text-anchor="middle">bank-prirner.ru</text>
+<text x="556" y="424" font-size="15" fill="#222222">справа вместо m</text>
+<text x="556" y="443.2" font-size="15" fill="#222222">стоят r и n</text>
+</svg>

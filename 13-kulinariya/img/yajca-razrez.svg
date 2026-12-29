@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" font-family="sans-serif" fill="#222">
+<defs>
+<radialGradient id="w" cx=".45" cy=".4" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".8" stop-color="#f8f6f0"/><stop offset="1" stop-color="#e6e1d6"/></radialGradient>
+<radialGradient id="y1" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#ffb53c"/><stop offset="1" stop-color="#f08a12"/></radialGradient>
+<radialGradient id="y2"><stop offset="0" stop-color="#ee8a14"/><stop offset=".55" stop-color="#f29a24"/><stop offset="1" stop-color="#f8bf45"/></radialGradient>
+<radialGradient id="y3"><stop offset="0" stop-color="#f3b134"/><stop offset=".5" stop-color="#f7c552"/><stop offset="1" stop-color="#fad878"/></radialGradient>
+<radialGradient id="y4"><stop offset="0" stop-color="#fae08c"/><stop offset="1" stop-color="#fbe6a2"/></radialGradient></defs>
+<rect width="1000" height="330" fill="#fff"/><rect x="10" y="10" width="980" height="228" rx="12" fill="#cfe0e0"/>
+<path d="M108 29C153 29 180 106 180 147C180 192 148 214 108 214C68 214 36 192 36 147C36 106 63 29 108 29Z" fill="url(#w)" stroke="#b98d63" stroke-width="3"/>
+<circle cx="108" cy="144" r="40" fill="url(#y1)"/><path d="M126 174C138 189 132 206 142 228C146 242 166 240 162 226C158 206 154 184 144 158Z" fill="#f29318"/><ellipse cx="95" cy="127" rx="12" ry="6" fill="#fff" opacity=".65" transform="rotate(-30 95 127)"/>
+<text x="108" y="272" text-anchor="middle" font-size="22" font-weight="bold">6 минут</text><text x="108" y="302" text-anchor="middle" font-size="18">желток жидкий</text>
+<path d="M304 29C349 29 376 106 376 147C376 192 344 214 304 214C264 214 232 192 232 147C232 106 259 29 304 29Z" fill="url(#w)" stroke="#b98d63" stroke-width="3"/>
+<circle cx="304" cy="144" r="40" fill="url(#y2)"/>
+<ellipse cx="291" cy="127" rx="9" ry="4" fill="#fff" opacity=".45" transform="rotate(-30 291 127)"/>
+<text x="304" y="272" text-anchor="middle" font-size="22" font-weight="bold">8 минут</text><text x="304" y="302" text-anchor="middle" font-size="18">густой, кремовый</text>
+<path d="M500 29C545 29 572 106 572 147C572 192 540 214 500 214C460 214 428 192 428 147C428 106 455 29 500 29Z" fill="url(#w)" stroke="#b98d63" stroke-width="3"/>
+<circle cx="500" cy="144" r="40" fill="url(#y3)"/>
+<text x="500" y="272" text-anchor="middle" font-size="22" font-weight="bold">10 минут</text><text x="500" y="302" text-anchor="middle" font-size="18">твёрдый, влажный</text>
+<path d="M696 29C741 29 768 106 768 147C768 192 736 214 696 214C656 214 624 192 624 147C624 106 651 29 696 29Z" fill="url(#w)" stroke="#b98d63" stroke-width="3"/>
+<circle cx="696" cy="144" r="40" fill="url(#y4)"/>
+<circle cx="680" cy="139" r="2" fill="#dfb84e"/>
+<circle cx="663" cy="149" r="2.5" fill="#dfb84e"/>
+<circle cx="705" cy="145" r="2" fill="#dfb84e"/>
+<circle cx="698" cy="162" r="2.5" fill="#dfb84e"/>
+<circle cx="708" cy="123" r="2" fill="#dfb84e"/>
+<circle cx="710" cy="127" r="1.5" fill="#dfb84e"/>
+<circle cx="715" cy="123" r="2.5" fill="#dfb84e"/>
+<circle cx="718" cy="146" r="1.5" fill="#dfb84e"/>
+<circle cx="709" cy="140" r="1.5" fill="#dfb84e"/>
+<circle cx="715" cy="148" r="2" fill="#dfb84e"/>
+<circle cx="691" cy="120" r="2" fill="#dfb84e"/>
+<circle cx="722" cy="130" r="2" fill="#dfb84e"/>
+<circle cx="670" cy="130" r="1.5" fill="#dfb84e"/>
+<circle cx="723" cy="163" r="1.5" fill="#dfb84e"/>
+<circle cx="695" cy="169" r="2.5" fill="#dfb84e"/>
+<circle cx="680" cy="127" r="2" fill="#dfb84e"/>
+<circle cx="707" cy="124" r="2.5" fill="#dfb84e"/>
+<circle cx="678" cy="133" r="2.5" fill="#dfb84e"/>
+<circle cx="687" cy="158" r="1.5" fill="#dfb84e"/>
+<circle cx="728" cy="142" r="2.5" fill="#dfb84e"/>
+<circle cx="687" cy="116" r="2" fill="#dfb84e"/>
+<circle cx="724" cy="125" r="2.5" fill="#dfb84e"/>
+<circle cx="690" cy="135" r="2.5" fill="#dfb84e"/>
+<circle cx="667" cy="130" r="2" fill="#dfb84e"/>
+<circle cx="684" cy="145" r="2.5" fill="#dfb84e"/>
+<circle cx="726" cy="162" r="1.5" fill="#dfb84e"/>
+<circle cx="709" cy="162" r="2" fill="#dfb84e"/>
+<circle cx="676" cy="156" r="1.5" fill="#dfb84e"/>
+<circle cx="690" cy="139" r="1.5" fill="#dfb84e"/>
+<circle cx="678" cy="133" r="2.5" fill="#dfb84e"/>
+<circle cx="729" cy="140" r="2.5" fill="#dfb84e"/>
+<circle cx="713" cy="148" r="1.5" fill="#dfb84e"/>
+<circle cx="688" cy="138" r="1.5" fill="#dfb84e"/>
+<circle cx="730" cy="138" r="2" fill="#dfb84e"/>
+<circle cx="711" cy="167" r="1.5" fill="#dfb84e"/>
+<circle cx="677" cy="173" r="2" fill="#dfb84e"/>
+<circle cx="723" cy="123" r="2" fill="#dfb84e"/>
+<circle cx="711" cy="128" r="2" fill="#dfb84e"/>
+<text x="696" y="272" text-anchor="middle" font-size="22" font-weight="bold">12 минут</text><text x="696" y="302" text-anchor="middle" font-size="18">рассыпчатый</text>
+<path d="M892 29C937 29 964 106 964 147C964 192 932 214 892 214C852 214 820 192 820 147C820 106 847 29 892 29Z" fill="url(#w)" stroke="#b98d63" stroke-width="3"/>
+<circle cx="892" cy="144" r="43" fill="#8d9b78"/>
+<circle cx="892" cy="144" r="36" fill="url(#y4)"/>
+<circle cx="871" cy="130" r="2.5" fill="#dfb84e"/>
+<circle cx="902" cy="142" r="2.5" fill="#dfb84e"/>
+<circle cx="881" cy="132" r="2.5" fill="#dfb84e"/>
+<circle cx="887" cy="158" r="2" fill="#dfb84e"/>
+<circle cx="871" cy="137" r="1.5" fill="#dfb84e"/>
+<circle cx="919" cy="142" r="2" fill="#dfb84e"/>
+<circle cx="889" cy="141" r="2.5" fill="#dfb84e"/>
+<circle cx="884" cy="136" r="2" fill="#dfb84e"/>
+<circle cx="883" cy="125" r="2" fill="#dfb84e"/>
+<circle cx="888" cy="168" r="2" fill="#dfb84e"/>
+<circle cx="896" cy="146" r="2.5" fill="#dfb84e"/>
+<circle cx="889" cy="147" r="2.5" fill="#dfb84e"/>
+<circle cx="875" cy="132" r="2" fill="#dfb84e"/>
+<circle cx="897" cy="156" r="2" fill="#dfb84e"/>
+<circle cx="889" cy="172" r="2" fill="#dfb84e"/>
+<circle cx="896" cy="135" r="2.5" fill="#dfb84e"/>
+<circle cx="909" cy="163" r="2.5" fill="#dfb84e"/>
+<circle cx="897" cy="130" r="1.5" fill="#dfb84e"/>
+<circle cx="884" cy="128" r="2.5" fill="#dfb84e"/>
+<circle cx="913" cy="159" r="2" fill="#dfb84e"/>
+<circle cx="878" cy="117" r="1.5" fill="#dfb84e"/>
+<circle cx="905" cy="128" r="1.5" fill="#dfb84e"/>
+<circle cx="892" cy="135" r="1.5" fill="#dfb84e"/>
+<circle cx="864" cy="153" r="1.5" fill="#dfb84e"/>
+<circle cx="919" cy="150" r="1.5" fill="#dfb84e"/>
+<circle cx="901" cy="129" r="2.5" fill="#dfb84e"/>
+<circle cx="890" cy="157" r="2.5" fill="#dfb84e"/>
+<circle cx="885" cy="138" r="2.5" fill="#dfb84e"/>
+<circle cx="889" cy="155" r="2" fill="#dfb84e"/>
+<circle cx="878" cy="128" r="2" fill="#dfb84e"/>
+<circle cx="875" cy="155" r="2" fill="#dfb84e"/>
+<circle cx="904" cy="144" r="2.5" fill="#dfb84e"/>
+<circle cx="864" cy="156" r="2.5" fill="#dfb84e"/>
+<circle cx="892" cy="129" r="2.5" fill="#dfb84e"/>
+<circle cx="918" cy="138" r="2.5" fill="#dfb84e"/>
+<circle cx="895" cy="162" r="1.5" fill="#dfb84e"/>
+<circle cx="920" cy="139" r="1.5" fill="#dfb84e"/>
+<circle cx="919" cy="152" r="2.5" fill="#dfb84e"/>
+<text x="892" y="272" text-anchor="middle" font-size="22" font-weight="bold">переварено</text><text x="892" y="302" text-anchor="middle" font-size="18">зеленоватый ободок</text>
+</svg>

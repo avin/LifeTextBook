@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 400" font-family="Arial, sans-serif" font-size="16">
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+</defs>
+<rect width="790" height="400" fill="#fff"/>
+<text x="190" y="28" text-anchor="middle" font-weight="bold">1. Свести детали</text>
+<rect x="20" y="50" width="60" height="260" fill="#e6cf9f" stroke="#444" stroke-width="1.5"/>
+<rect x="140" y="50" width="210" height="260" fill="#f1e2c0" stroke="#444" stroke-width="1.5"/>
+<rect x="140" y="121" width="52" height="18" fill="none" stroke="#888" stroke-dasharray="4 3"/>
+<rect x="140" y="231" width="60" height="18" fill="none" stroke="#888" stroke-dasharray="4 3"/>
+<circle cx="224" cy="130" r="34" fill="#cfd8dc" stroke="#444" stroke-width="2"/><g transform="rotate(0 224 130)"><path d="M190 119H216A12 12 0 0 1 216 141H190z" fill="#fff" stroke="#444" stroke-width="1.5"/></g><g transform="rotate(0 224 130)"><path d="M222 130H246M234 118V142" stroke="#444" stroke-width="4"/></g><rect x="42" y="122" width="38" height="16" fill="#90a4ae" stroke="#444" stroke-width="1.5"/>
+<rect x="78" y="118" width="6" height="24" fill="#607d8b" stroke="#444" stroke-width="1.5"/>
+<rect x="84" y="126" width="62" height="8" fill="#90a4ae" stroke="#444" stroke-width="1.5"/>
+<circle cx="150" cy="130" r="8" fill="#607d8b"/><rect x="50" y="232" width="86" height="16" fill="#c98f4e" stroke="#444" stroke-width="1.5"/>
+<text x="610" y="28" text-anchor="middle" font-weight="bold">2. Стянуть</text>
+<rect x="440" y="50" width="60" height="260" fill="#e6cf9f" stroke="#444" stroke-width="1.5"/>
+<rect x="500" y="50" width="270" height="260" fill="#f1e2c0" stroke="#444" stroke-width="1.5"/>
+<rect x="500" y="121" width="52" height="18" fill="none" stroke="#888" stroke-dasharray="4 3"/>
+<rect x="500" y="231" width="60" height="18" fill="none" stroke="#888" stroke-dasharray="4 3"/>
+<circle cx="584" cy="130" r="34" fill="#cfd8dc" stroke="#444" stroke-width="2"/><g transform="rotate(110 584 130)"><path d="M550 119H576A12 12 0 0 1 576 141H550z" fill="#fff" stroke="#444" stroke-width="1.5"/></g><g transform="rotate(110 584 130)"><path d="M582 130H606M594 118V142" stroke="#444" stroke-width="4"/></g><rect x="462" y="122" width="38" height="16" fill="#90a4ae" stroke="#444" stroke-width="1.5"/>
+<rect x="498" y="118" width="6" height="24" fill="#607d8b" stroke="#444" stroke-width="1.5"/>
+<rect x="504" y="126" width="62" height="8" fill="#90a4ae" stroke="#444" stroke-width="1.5"/>
+<circle cx="570" cy="130" r="8" fill="#607d8b"/><rect x="470" y="232" width="86" height="16" fill="#c98f4e" stroke="#444" stroke-width="1.5"/>
+<path d="M550 96A48 48 0 0 1 630 118" fill="none" stroke="#c62828" stroke-width="4" marker-end="url(#r)"/>
+<path d="M112 90L112 124" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="110" y="82" text-anchor="middle" >шток</text>
+<path d="M90 248L70 335" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="70" y="352" text-anchor="middle" >шкант</text>
+<path d="M224 160L240 335" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="240" y="352" text-anchor="middle" >бочка, прорезь к штоку</text>
+<text x="610" y="352" text-anchor="middle" fill="#c62828">бочку повернуть по часовой</text>
+<text x="20" y="385" text-anchor="start" fill="#555">Вид на плоскость полки, слева торец боковины. Пунктир: отверстия внутри плиты.</text>
+</svg>

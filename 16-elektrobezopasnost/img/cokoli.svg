@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 375" font-family="Arial, sans-serif">
+<rect width="820" height="375" fill="#fff"/><defs><marker id="a" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#00796b"/></marker><marker id="b" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#1565c0"/></marker></defs>
+<path d="M70 150 C70 120 40 105 40 72 A70 62 0 0 1 180 72 C180 105 150 120 150 150 Z" fill="#fff8dc" stroke="#333" stroke-width="2" />
+<rect x="69.5" y="150" width="81" height="72" rx="0" fill="#cfd2d4" stroke="#333" stroke-width="2"/>
+<path d="M69.5 167.4 L150.5 161.4" fill="none" stroke="#777" stroke-width="2.5" />
+<path d="M69.5 181.8 L150.5 175.8" fill="none" stroke="#777" stroke-width="2.5" />
+<path d="M69.5 196.2 L150.5 190.2" fill="none" stroke="#777" stroke-width="2.5" />
+<path d="M69.5 210.6 L150.5 204.6" fill="none" stroke="#777" stroke-width="2.5" />
+<path d="M69.5 222 L96.5 236 H123.5 L150.5 222 Z" fill="#444" stroke="#333" stroke-width="2" />
+<rect x="99.875" y="236" width="20.25" height="6" rx="0" fill="#cfd2d4" stroke="#333" stroke-width="2"/>
+<text x="110" y="305" font-size="22" text-anchor="middle" font-weight="700" fill="#222">E27</text>
+<text x="110" y="330" font-size="15" text-anchor="middle" font-weight="400" fill="#222">большой резьбовой</text>
+<text x="110" y="352" font-size="15" text-anchor="middle" font-weight="400" fill="#222">диаметр 27 мм</text>
+<path d="M289 150 C262 120 272 70 310 25 C348 70 358 120 331 150 Z" fill="#fff8dc" stroke="#333" stroke-width="2" />
+<rect x="289.0" y="150" width="42" height="60" rx="0" fill="#cfd2d4" stroke="#333" stroke-width="2"/>
+<path d="M289.0 165.0 L331.0 159.0" fill="none" stroke="#777" stroke-width="2.5" />
+<path d="M289.0 177.0 L331.0 171.0" fill="none" stroke="#777" stroke-width="2.5" />
+<path d="M289.0 189.0 L331.0 183.0" fill="none" stroke="#777" stroke-width="2.5" />
+<path d="M289.0 201.0 L331.0 195.0" fill="none" stroke="#777" stroke-width="2.5" />
+<path d="M289.0 210 L303.0 224 H317.0 L331.0 210 Z" fill="#444" stroke="#333" stroke-width="2" />
+<rect x="304.75" y="224" width="10.5" height="6" rx="0" fill="#cfd2d4" stroke="#333" stroke-width="2"/>
+<text x="310" y="305" font-size="22" text-anchor="middle" font-weight="700" fill="#222">E14</text>
+<text x="310" y="330" font-size="15" text-anchor="middle" font-weight="400" fill="#222">маленький, «миньон»</text>
+<text x="310" y="352" font-size="15" text-anchor="middle" font-weight="400" fill="#222">диаметр 14 мм</text>
+<path d="M435 40 H585 L548 140 H472 Z" fill="#fff8dc" stroke="#333" stroke-width="2" />
+<rect x="472" y="140" width="76" height="46" rx="0" fill="#e4e4e4" stroke="#333" stroke-width="2"/>
+<rect x="491" y="186" width="8" height="16" rx="0" fill="#b0b0b0" stroke="#333" stroke-width="2"/>
+<rect x="487" y="202" width="16" height="9" rx="2" fill="#b0b0b0" stroke="#333" stroke-width="2"/>
+<rect x="521" y="186" width="8" height="16" rx="0" fill="#b0b0b0" stroke="#333" stroke-width="2"/>
+<rect x="517" y="202" width="16" height="9" rx="2" fill="#b0b0b0" stroke="#333" stroke-width="2"/>
+<text x="510" y="305" font-size="22" text-anchor="middle" font-weight="700" fill="#222">GU10</text>
+<text x="510" y="330" font-size="15" text-anchor="middle" font-weight="400" fill="#222">штырьки с утолщением</text>
+<text x="510" y="352" font-size="15" text-anchor="middle" font-weight="400" fill="#222">нажать и повернуть</text>
+<path d="M635 40 H785 L748 140 H672 Z" fill="#fff8dc" stroke="#333" stroke-width="2" />
+<rect x="672" y="140" width="76" height="46" rx="0" fill="#e4e4e4" stroke="#333" stroke-width="2"/>
+<rect x="700" y="186" width="4" height="28" rx="0" fill="#b0b0b0" stroke="#333" stroke-width="1.5"/>
+<rect x="716" y="186" width="4" height="28" rx="0" fill="#b0b0b0" stroke="#333" stroke-width="1.5"/>
+<text x="710" y="305" font-size="22" text-anchor="middle" font-weight="700" fill="#222">GU5.3</text>
+<text x="710" y="330" font-size="15" text-anchor="middle" font-weight="400" fill="#222">тонкие прямые штырьки</text>
+<text x="710" y="352" font-size="15" text-anchor="middle" font-weight="400" fill="#222">тянуть прямо</text>
+</svg>

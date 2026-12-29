@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 370" font-family="Arial, sans-serif">
+<rect width="780" height="370" fill="#fff"/><defs><marker id="a" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#00796b"/></marker><marker id="b" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#1565c0"/></marker></defs>
+<path d="M20 130 H760" fill="none" stroke="#333" stroke-width="44" />
+<path d="M20 130 H760" fill="none" stroke="#e8dcb8" stroke-width="38" />
+<path d="M30 70 H110" fill="none" stroke="#1565c0" stroke-width="5" marker-end="url(#w)"/>
+<defs><marker id="w" markerWidth="5" markerHeight="5" refX="2" refY="2" orient="auto"><path d="M0 0 L4 2 L0 4 Z" fill="#1565c0"/></marker></defs>
+<text x="30" y="54" font-size="15" text-anchor="start" font-weight="400" fill="#1565c0">направление потока</text>
+<rect x="130" y="98" width="90" height="64" rx="6" fill="#d9b45b" stroke="#333" stroke-width="3"/>
+<circle cx="175" cy="130" r="15" fill="#b0b0b0" stroke="#333" stroke-width="2"/>
+<rect x="167" y="122" width="16" height="92" rx="6" fill="#c62828" stroke="#333" stroke-width="2"/>
+<text x="175" y="240" font-size="17" text-anchor="middle" font-weight="400" fill="#222">кран закрыт</text>
+<g transform="translate(360,130) rotate(45)"><rect x="0" y="-24" width="105" height="48" rx="0" fill="#d9b45b" stroke="#333" stroke-width="3"/><rect x="135" y="-15" width="95" height="30" rx="0" fill="#f5f5f5" stroke="#333" stroke-width="2"/><path d="M135 -15 L145 15 M145 -15 L135 15" fill="none" stroke="#999" stroke-width="1" /><path d="M145 -15 L155 15 M155 -15 L145 15" fill="none" stroke="#999" stroke-width="1" /><path d="M155 -15 L165 15 M165 -15 L155 15" fill="none" stroke="#999" stroke-width="1" /><path d="M165 -15 L175 15 M175 -15 L165 15" fill="none" stroke="#999" stroke-width="1" /><path d="M175 -15 L185 15 M185 -15 L175 15" fill="none" stroke="#999" stroke-width="1" /><path d="M185 -15 L195 15 M195 -15 L185 15" fill="none" stroke="#999" stroke-width="1" /><path d="M195 -15 L205 15 M205 -15 L195 15" fill="none" stroke="#999" stroke-width="1" /><path d="M205 -15 L215 15 M215 -15 L205 15" fill="none" stroke="#999" stroke-width="1" /><path d="M215 -15 L225 15 M225 -15 L215 15" fill="none" stroke="#999" stroke-width="1" /><rect x="255" y="-19" width="24" height="38" rx="0" fill="#d9b45b" stroke="#333" stroke-width="2"/><rect x="279" y="-27" width="24" height="54" rx="3" fill="#d9b45b" stroke="#333" stroke-width="3"/><path d="M107 0 H133 M232 0 H253" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="4 4"/></g>
+<rect x="305" y="98" width="150" height="64" rx="6" fill="#d9b45b" stroke="#333" stroke-width="3"/>
+<path d="M325 130 H425" fill="none" stroke="#1565c0" stroke-width="5" marker-end="url(#w)"/>
+<text x="330" y="200" font-size="17" text-anchor="middle" font-weight="400" fill="#222">фильтр</text>
+<path d="M500 252 L560 240" fill="none" stroke="#888" stroke-width="1.5" />
+<text x="566" y="245" font-size="17" text-anchor="start" font-weight="400" fill="#222">сетка</text>
+<path d="M585 340 L630 330" fill="none" stroke="#888" stroke-width="1.5" />
+<text x="636" y="335" font-size="17" text-anchor="start" font-weight="400" fill="#222">пробка</text>
+<circle cx="640" cy="125" r="56" fill="#cfe3ee" stroke="#333" stroke-width="3"/>
+<circle cx="640" cy="125" r="42" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="612" y="112" width="56" height="18" rx="0" fill="#eee" stroke="#333" stroke-width="2"/>
+<path d="M640 148 l0 -9 M640 139 l5 5" fill="none" stroke="#c62828" stroke-width="2" />
+<text x="640" y="205" font-size="17" text-anchor="middle" font-weight="400" fill="#222">счётчик</text>
+</svg>

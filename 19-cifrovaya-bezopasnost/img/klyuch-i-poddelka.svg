@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="330" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Вы попали на сайт-подделку. Что получит вор?</text>
+<text x="20" y="68" font-size="16" fill="#b23b3b" font-weight="bold">Вход с кодом из СМС или приложения</text>
+<rect x="20" y="80" width="160" height="78" rx="6" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+<text x="100" y="114.2" font-size="16" fill="#222222" text-anchor="middle">Вы вводите</text>
+<text x="100" y="134.2" font-size="16" fill="#222222" text-anchor="middle">пароль и код</text>
+<polyline points="182 119 194 119" fill="none" stroke="#b23b3b" stroke-width="2.5"/>
+<polygon points="202.0,119.0 192.1,114.2 192.1,123.8" fill="#b23b3b"/>
+<rect x="204" y="80" width="160" height="78" rx="6" fill="#fbe6e4" stroke="#b23b3b" stroke-width="1.5"/>
+<text x="284" y="114.2" font-size="16" fill="#222222" text-anchor="middle">Подделка тут же</text>
+<text x="284" y="134.2" font-size="16" fill="#222222" text-anchor="middle">передаёт их вору</text>
+<polyline points="366 119 378 119" fill="none" stroke="#b23b3b" stroke-width="2.5"/>
+<polygon points="386.0,119.0 376.1,114.2 376.1,123.8" fill="#b23b3b"/>
+<rect x="388" y="80" width="160" height="78" rx="6" fill="#fbe6e4" stroke="#b23b3b" stroke-width="1.5"/>
+<text x="468" y="114.2" font-size="16" fill="#222222" text-anchor="middle">Вор вводит их на</text>
+<text x="468" y="134.2" font-size="16" fill="#222222" text-anchor="middle">настоящем сайте</text>
+<polyline points="550 119 562 119" fill="none" stroke="#b23b3b" stroke-width="2.5"/>
+<polygon points="570.0,119.0 560.1,114.2 560.1,123.8" fill="#b23b3b"/>
+<rect x="572" y="80" width="160" height="78" rx="6" fill="#fbe6e4" stroke="#b23b3b" stroke-width="1.5"/>
+<text x="652" y="124.2" font-size="16" fill="#222222" text-anchor="middle">В аккаунте чужой</text>
+<text x="20" y="202" font-size="16" fill="#2e7d32" font-weight="bold">Вход с ключом доступа</text>
+<rect x="20" y="214" width="160" height="78" rx="6" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+<text x="100" y="248.2" font-size="16" fill="#222222" text-anchor="middle">Вы пытаетесь</text>
+<text x="100" y="268.2" font-size="16" fill="#222222" text-anchor="middle">войти</text>
+<polyline points="182 253 194 253" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<polygon points="202.0,253.0 192.1,248.2 192.1,257.8" fill="#2e7d32"/>
+<rect x="204" y="214" width="230" height="78" rx="6" fill="#e6f3e7" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="319" y="248.2" font-size="16" fill="#222222" text-anchor="middle">Ключ сверяет адрес: сайт</text>
+<text x="319" y="268.2" font-size="16" fill="#222222" text-anchor="middle">не тот, где его создали</text>
+<polyline points="436 253 448 253" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<polygon points="456.0,253.0 446.1,248.2 446.1,257.8" fill="#2e7d32"/>
+<rect x="458" y="214" width="274" height="78" rx="6" fill="#e6f3e7" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="595" y="248.2" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">Ключ не срабатывает, вору</text>
+<text x="595" y="268.2" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">ничего не досталось</text>
+</svg>

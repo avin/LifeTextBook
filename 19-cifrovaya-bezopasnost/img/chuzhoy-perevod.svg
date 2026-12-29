@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="400" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Пришли 14 000 ₽ от незнакомца, и он просит их вернуть</text>
+<text x="20" y="72" font-size="16" fill="#b23b3b" font-weight="bold">Переводите сами «на эту карту»</text>
+<rect x="20" y="86" width="210" height="64" rx="6" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+<text x="125" y="113.2" font-size="16" fill="#222222" text-anchor="middle">Отправитель, возможно,</text>
+<text x="125" y="133.2" font-size="16" fill="#222222" text-anchor="middle">обманутый</text>
+<rect x="270" y="86" width="210" height="64" rx="6" fill="#fbeedd" stroke="#b85f14" stroke-width="1.5"/>
+<text x="375" y="123.2" font-size="16" fill="#222222" text-anchor="middle">Ваша карта</text>
+<rect x="520" y="86" width="210" height="64" rx="6" fill="#fbe6e4" stroke="#b23b3b" stroke-width="1.5"/>
+<text x="625" y="113.2" font-size="16" fill="#222222" text-anchor="middle">Другая карта, у</text>
+<text x="625" y="133.2" font-size="16" fill="#222222" text-anchor="middle">мошенника</text>
+<polyline points="232 118 260 118" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="268.0,118.0 258.1,113.2 258.1,122.8" fill="#666666"/>
+<polyline points="482 118 510 118" fill="none" stroke="#b23b3b" stroke-width="2.5"/>
+<polygon points="518.0,118.0 508.1,113.2 508.1,122.8" fill="#b23b3b"/>
+<text x="20" y="178" font-size="16" fill="#b23b3b">Если деньги украдены, то дальше их отправили вы.</text>
+<polyline points="20 204 740 204" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="20" y="236" font-size="16" fill="#2e7d32" font-weight="bold">Просите свой банк вернуть отправителю</text>
+<rect x="20" y="250" width="210" height="64" rx="6" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+<text x="125" y="277.2" font-size="16" fill="#222222" text-anchor="middle">Отправитель, возможно,</text>
+<text x="125" y="297.2" font-size="16" fill="#222222" text-anchor="middle">обманутый</text>
+<rect x="270" y="250" width="210" height="64" rx="6" fill="#fbeedd" stroke="#b85f14" stroke-width="1.5"/>
+<text x="375" y="287.2" font-size="16" fill="#222222" text-anchor="middle">Ваша карта</text>
+<rect x="520" y="250" width="210" height="64" rx="6" fill="#e6f3e7" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="625" y="287.2" font-size="16" fill="#222222" text-anchor="middle">Ваш банк</text>
+<polyline points="232 282 260 282" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="268.0,282.0 258.1,277.2 258.1,286.8" fill="#666666"/>
+<polyline points="482 282 510 282" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<polygon points="518.0,282.0 508.1,277.2 508.1,286.8" fill="#2e7d32"/>
+<text x="500" y="270" font-size="15" fill="#222222"></text>
+<polyline points="625 316 625 344 125 344 125 326" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<polygon points="125.0,318.0 120.2,327.9 129.8,327.9" fill="#2e7d32"/>
+<text x="375" y="372" font-size="16" fill="#2e7d32" text-anchor="middle">Банк возвращает деньги туда, откуда они пришли.</text>
+</svg>

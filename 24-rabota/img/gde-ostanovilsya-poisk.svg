@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="430" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Где остановился поиск, там и чините</text>
+<rect x="18" y="54" width="128" height="58" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="82" y="88.2" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">Отклики</text>
+<polyline points="146 83 158 83" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="166.0,83.0 156.1,78.2 156.1,87.8" fill="#666666"/>
+<rect x="166" y="54" width="128" height="58" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="230" y="88.2" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">Звонок</text>
+<polyline points="294 83 306 83" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="314.0,83.0 304.1,78.2 304.1,87.8" fill="#666666"/>
+<rect x="314" y="54" width="128" height="58" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="378" y="88.2" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">Встреча</text>
+<polyline points="442 83 454 83" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="462.0,83.0 452.1,78.2 452.1,87.8" fill="#666666"/>
+<rect x="462" y="54" width="128" height="58" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="526" y="88.2" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">Предложение</text>
+<polyline points="590 83 602 83" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="610.0,83.0 600.1,78.2 600.1,87.8" fill="#666666"/>
+<rect x="610" y="54" width="128" height="58" rx="6" fill="#e6f3e7" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="674" y="78.2" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">Договор</text>
+<text x="674" y="98.2" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">подписан</text>
+<rect x="20" y="140" width="330" height="56" rx="6" fill="#fbeedd" stroke="#b85f14" stroke-width="1.5"/>
+<circle cx="44" cy="168" r="12" fill="#b85f14"/>
+<text x="44" y="173.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<text x="66" y="164" font-size="16" fill="#222222">30 продуманных откликов, а</text>
+<text x="66" y="184.48" font-size="16" fill="#222222">звонков нет</text>
+<polyline points="352 168 376 168" fill="none" stroke="#b85f14" stroke-width="2.5"/>
+<polygon points="384.0,168.0 374.1,163.2 374.1,172.8" fill="#b85f14"/>
+<text x="394" y="164" font-size="16" fill="#222222">Дело в резюме, выбранной должности или</text>
+<text x="394" y="184.48" font-size="16" fill="#222222">сумме.</text>
+<circle cx="156" cy="54" r="12" fill="#b85f14"/>
+<text x="156" y="59.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<rect x="20" y="210" width="330" height="56" rx="6" fill="#fbeedd" stroke="#b85f14" stroke-width="1.5"/>
+<circle cx="44" cy="238" r="12" fill="#b85f14"/>
+<text x="44" y="243.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<text x="66" y="244" font-size="16" fill="#222222">Звонят, но на встречу не зовут</text>
+<polyline points="352 238 376 238" fill="none" stroke="#b85f14" stroke-width="2.5"/>
+<polygon points="384.0,238.0 374.1,233.2 374.1,242.8" fill="#b85f14"/>
+<text x="394" y="234" font-size="16" fill="#222222">Заметьте, на каком вопросе разговор</text>
+<text x="394" y="254.48" font-size="16" fill="#222222">остывает.</text>
+<circle cx="304" cy="54" r="12" fill="#b85f14"/>
+<text x="304" y="59.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<rect x="20" y="280" width="330" height="56" rx="6" fill="#fbeedd" stroke="#b85f14" stroke-width="1.5"/>
+<circle cx="44" cy="308" r="12" fill="#b85f14"/>
+<text x="44" y="313.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="66" y="314" font-size="16" fill="#222222">Встречи есть, предложений нет</text>
+<polyline points="352 308 376 308" fill="none" stroke="#b85f14" stroke-width="2.5"/>
+<polygon points="384.0,308.0 374.1,303.2 374.1,312.8" fill="#b85f14"/>
+<text x="394" y="314" font-size="16" fill="#222222">Репетируйте ответы вслух.</text>
+<circle cx="452" cy="54" r="12" fill="#b85f14"/>
+<text x="452" y="59.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<rect x="20" y="350" width="330" height="56" rx="6" fill="#fbeedd" stroke="#b85f14" stroke-width="1.5"/>
+<circle cx="44" cy="378" r="12" fill="#b85f14"/>
+<text x="44" y="383.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<text x="66" y="384" font-size="16" fill="#222222">Есть предложение, но нет договора</text>
+<polyline points="352 378 376 378" fill="none" stroke="#b85f14" stroke-width="2.5"/>
+<polygon points="384.0,378.0 374.1,373.2 374.1,382.8" fill="#b85f14"/>
+<text x="394" y="374" font-size="16" fill="#222222">Не увольняйтесь с нынешнего места и</text>
+<text x="394" y="394.48" font-size="16" fill="#222222">продолжайте поиск.</text>
+<circle cx="600" cy="54" r="12" fill="#b85f14"/>
+<text x="600" y="59.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+</svg>

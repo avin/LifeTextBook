@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 455" font-family="Arial, sans-serif" font-size="16">
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+</defs>
+<rect width="800" height="455" fill="#fff"/>
+<rect x="20" y="30" width="130" height="370" fill="#ddd6c9" stroke="#444" stroke-width="1.5"/>
+<rect x="150" y="30" width="50" height="370" fill="#eef3f5" stroke="#444" stroke-width="1.5"/>
+<text x="85" y="70" text-anchor="middle" >стена</text>
+<path d="M150 120L200 120" stroke="#999" stroke-width="3" fill="none" />
+<path d="M252 250Q252 220 282 220H640V250H330Q300 250 300 290V400H252z" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<path d="M200 172Q214 212 300 220H282Q252 220 252 250V262H200z" fill="#f5f0dc" stroke="#444" stroke-width="2"/>
+<circle cx="226" cy="286" r="27" fill="#b0bec5" stroke="#444" stroke-width="1.5"/><rect x="200" y="92" width="6" height="78" fill="#5c9bd1" stroke="none"/>
+<rect x="302" y="213" width="90" height="6" fill="#5c9bd1" stroke="none"/>
+<path d="M208 115L290 70" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="296" y="68" text-anchor="start" >малярная лента: снять сразу после заглаживания</text>
+<path d="M350 212L350 78" stroke="#222" stroke-width="1.3" fill="none" />
+<path d="M240 205L400 150" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="405" y="148" text-anchor="start" >силикон: край вогнутый, держится за плитку и борт</text>
+<path d="M250 292L400 312" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="405" y="318" text-anchor="start" >шнур из вспененного полиэтилена</text>
+<text x="470" y="275" text-anchor="middle" >борт ванны</text>
+<path d="M175 340L240 430" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="246" y="440" text-anchor="start" >плитка</text>
+</svg>

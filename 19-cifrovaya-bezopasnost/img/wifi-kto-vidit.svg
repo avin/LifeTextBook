@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="450" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Бесплатный Wi-Fi: кто что видит</text>
+<text x="20" y="68" font-size="16" fill="#2e7d32" font-weight="bold">Обычный сайт через сеть кафе</text>
+<rect x="150" y="108" width="460" height="24" rx="12" fill="#e6f3e7" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="380" y="125" font-size="15" fill="#2e7d32" text-anchor="middle">зашифрованная связь</text>
+<rect x="20" y="90" width="130" height="60" rx="6" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+<text x="85" y="125.2" font-size="16" fill="#222222" text-anchor="middle">Ваш телефон</text>
+<rect x="610" y="90" width="130" height="60" rx="6" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+<text x="675" y="125.2" font-size="16" fill="#222222" text-anchor="middle">Сайт</text>
+<rect x="20" y="170" width="220" height="92" rx="6" fill="#fff" stroke="#bbb" stroke-width="1.2"/>
+<text x="32" y="192" font-size="16" fill="#222222" font-weight="bold">Сосед по залу</text>
+<text x="32" y="213" font-size="15" fill="#222222">Не прочтёт ни пароль, ни</text>
+<text x="32" y="232.2" font-size="15" fill="#222222">переписку</text>
+<rect x="255" y="170" width="240" height="92" rx="6" fill="#fff" stroke="#bbb" stroke-width="1.2"/>
+<text x="267" y="192" font-size="16" fill="#222222" font-weight="bold">Хозяин сети</text>
+<text x="267" y="213" font-size="15" fill="#222222">Может узнать, какие сайты вы</text>
+<text x="267" y="232.2" font-size="15" fill="#222222">открывали, но не что вы там</text>
+<text x="267" y="251.4" font-size="15" fill="#222222">писали</text>
+<rect x="510" y="170" width="230" height="92" rx="6" fill="#fff" stroke="#bbb" stroke-width="1.2"/>
+<text x="522" y="192" font-size="16" fill="#222222" font-weight="bold">Сам сайт</text>
+<text x="522" y="213" font-size="15" fill="#222222">Видит всё, что вы ввели</text>
+<polyline points="20 284 740 284" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="20" y="312" font-size="16" fill="#b23b3b" font-weight="bold">Поддельная страница входа в сеть</text>
+<rect x="20" y="330" width="190" height="84" rx="6" fill="#fbe6e4" stroke="#b23b3b" stroke-width="1.5"/>
+<text x="115" y="357.2" font-size="16" fill="#222222" text-anchor="middle">Просит пароль от</text>
+<text x="115" y="377.2" font-size="16" fill="#222222" text-anchor="middle">почты или номер</text>
+<text x="115" y="397.2" font-size="16" fill="#222222" text-anchor="middle">карты</text>
+<polyline points="212 372 254 372" fill="none" stroke="#b23b3b" stroke-width="2.5"/>
+<polygon points="262.0,372.0 252.1,367.2 252.1,376.8" fill="#b23b3b"/>
+<rect x="264" y="330" width="220" height="84" rx="6" fill="#fbe6e4" stroke="#b23b3b" stroke-width="1.5"/>
+<text x="374" y="367.2" font-size="16" fill="#222222" text-anchor="middle">Вы вводите, замочек в</text>
+<text x="374" y="387.2" font-size="16" fill="#222222" text-anchor="middle">строке адреса горит</text>
+<polyline points="486 372 528 372" fill="none" stroke="#b23b3b" stroke-width="2.5"/>
+<polygon points="536.0,372.0 526.1,367.2 526.1,376.8" fill="#b23b3b"/>
+<rect x="538" y="330" width="202" height="84" rx="6" fill="#fbe6e4" stroke="#b23b3b" stroke-width="1.5"/>
+<text x="639" y="367.2" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">Всё получает хозяин</text>
+<text x="639" y="387.2" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">подделки</text>
+</svg>

@@ -42,7 +42,7 @@ def check(slug):
     base, errors, warns, words = ROOT / slug, [], [], 0
     pages = sorted(p for p in base.rglob("*.md"))
     readme = base / "README.md"
-    linked = set()
+    linked, used = set(), set()
     if not readme.exists():
         errors.append("нет README.md")
     for p in pages:
@@ -78,6 +78,10 @@ def check(slug):
                 errors.append(f"{rel}:{i}: прямые кавычки")
             if m := TY.search(re.sub(r"«[^»]*»", "", clean)):
                 warns.append(f"{rel}:{i}: обращение на «ты»: {m[0]}")
+        for m in re.finditer(r"!\[([^]]*)\]\(([^)\s]+)\)", text):
+            used.add((p.parent / unquote(m[2])).resolve())
+            if len(m[1].split()) < 5:
+                errors.append(f"{rel}: слишком короткий alt у {m[2]}")
         for m in re.finditer(r"\]\(([^)\s]+)\)", text):
             url = unquote(m[1])
             if re.match(r"[a-z]+:", url):
@@ -98,6 +102,11 @@ def check(slug):
     for p in pages:
         if p != readme and p.resolve() not in linked:
             errors.append(f"README.md не ссылается на {p.relative_to(base).as_posix()}")
+    for f in sorted((base / "img").glob("*")):
+        if f.resolve() not in used:
+            errors.append(f"img/{f.name}: картинка нигде не вставлена")
+        if f.stat().st_size > 400_000:
+            warns.append(f"img/{f.name}: тяжёлая, {f.stat().st_size // 1024} КБ")
     target = BOOKS.get(slug, 0) * 1200
     if words < target * 0.85:
         warns.append(f"объём {words} слов меньше ориентира {target}")

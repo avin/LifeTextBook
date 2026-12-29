@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" font-family="sans-serif" font-size="20" fill="#222">
+<rect width="960" height="290" fill="#fff"/>
+<g fill="#d9b98a"><rect x="30" y="180" width="420" height="22" rx="5"/><rect x="510" y="180" width="420" height="22" rx="5"/></g>
+<path d="M100 180C78 176 74 90 110 66C150 44 200 62 250 96C310 134 370 142 400 154C414 162 412 178 398 180Z" fill="#f0b9ae" stroke="#c98072" stroke-width="3"/>
+<path d="M544 180C530 178 530 134 546 132C640 126 780 128 892 132C908 134 908 178 894 180Z" fill="#f0b9ae" stroke="#c98072" stroke-width="3"/>
+<g stroke="#2f7f86" stroke-width="2.5" fill="none"><path d="M60 60V180M52 60H68M52 180H68M426 152V180M418 152H434M418 180H434M524 130V180M516 130H532M516 180H532M914 130V180M906 130H922M906 180H922"/></g>
+<g font-weight="bold"><text x="60" y="48" text-anchor="middle">4 см</text><text x="426" y="140" text-anchor="middle">1 см</text><text x="720" y="112" text-anchor="middle">1,5–2 см по всей длине</text></g>
+<g text-anchor="middle"><text x="240" y="238">Как есть: тонкий край пересохнет,</text><text x="240" y="264">пока толстый прожарится</text><text x="720" y="238">Отбито: всё филе</text><text x="720" y="264">готово одновременно</text></g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="Arial, Helvetica, sans-serif" font-size="15"><rect width="760" height="430" fill="#fff"/>
+<text x="20.0" y="30.0" font-size="18" fill="#222" text-anchor="start" font-weight="bold">Что на карте и в телефоне можно показывать, а что нет</text>
+<rect x="30.0" y="60.0" width="310.0" height="180.0" fill="#e9eef2" rx="14" stroke="#555" stroke-width="1.5"/>
+<text x="50.0" y="92.0" font-size="16" fill="#555" text-anchor="start" font-weight="bold">БАНК</text>
+<rect x="50.0" y="112.0" width="40.0" height="28.0" fill="#cdb97a" rx="4"/>
+<text x="50.0" y="176.0" font-size="20" fill="#222" text-anchor="start">2200 0000 0000 0000</text>
+<text x="50.0" y="214.0" font-size="14" fill="#555" text-anchor="start">IVAN IVANOV</text>
+<text x="320.0" y="214.0" font-size="16" fill="#222" text-anchor="end">08/30</text>
+<rect x="420.0" y="60.0" width="310.0" height="180.0" fill="#e9eef2" rx="14" stroke="#555" stroke-width="1.5"/>
+<rect x="420.0" y="82.0" width="310.0" height="34.0" fill="#444" rx="0"/>
+<rect x="440.0" y="140.0" width="190.0" height="30.0" fill="#fff" rx="0" stroke="#555" stroke-width="1.5"/>
+<text x="646.0" y="162.0" font-size="18" fill="#222" text-anchor="start">123</text>
+<text x="440.0" y="215.0" font-size="14" fill="#555" text-anchor="start">оборот карты</text>
+<rect x="44.0" y="153.0" width="232.0" height="32.0" fill="none" rx="5" stroke="#3f7a4c" stroke-width="3"/>
+<rect x="270.0" y="195.0" width="60.0" height="28.0" fill="none" rx="5" stroke="#b5541c" stroke-width="3"/>
+<rect x="640.0" y="141.0" width="48.0" height="30.0" fill="none" rx="5" stroke="#b5541c" stroke-width="3"/>
+<line x1="215.0" y1="262.0" x2="215.0" y2="196.0" stroke="#3f7a4c" stroke-width="2"/>
+<path d="M215.0 188.0 L210.7 197.0 L219.3 197.0 Z" fill="#3f7a4c"/>
+<line x1="306.0" y1="262.0" x2="302.9" y2="234.0" stroke="#b5541c" stroke-width="2"/>
+<path d="M302.0 226.0 L298.7 235.4 L307.3 234.5 Z" fill="#b5541c"/>
+<line x1="610.0" y1="262.0" x2="651.4" y2="181.1" stroke="#b5541c" stroke-width="2"/>
+<path d="M655.0 174.0 L647.0 180.0 L654.8 184.0 Z" fill="#b5541c"/>
+<rect x="20.0" y="266.0" width="225.0" height="64.0" fill="#e0efe3" rx="6" stroke="#3f7a4c" stroke-width="1.5"/>
+<text x="32.0" y="290.0" font-size="14" fill="#222" text-anchor="start">Номер карты: тому, кто</text>
+<text x="32.0" y="310.0" font-size="14" fill="#222" text-anchor="start">переводит вам деньги</text>
+<rect x="262.0" y="266.0" width="478.0" height="64.0" fill="#f6ddd0" rx="6" stroke="#b5541c" stroke-width="1.5"/>
+<text x="274.0" y="290.0" font-size="14" fill="#222" text-anchor="start">Срок и код с оборота: только форме оплаты, когда</text>
+<text x="274.0" y="310.0" font-size="14" fill="#222" text-anchor="start">платите вы сами. По ним деньги списывают</text>
+<rect x="20.0" y="346.0" width="225.0" height="64.0" fill="#e0efe3" rx="6" stroke="#3f7a4c" stroke-width="1.5"/>
+<text x="32.0" y="370.0" font-size="14" fill="#222" text-anchor="start">Телефон и реквизиты счёта:</text>
+<text x="32.0" y="390.0" font-size="14" fill="#222" text-anchor="start">можно, по ним вам переводят</text>
+<rect x="262.0" y="346.0" width="478.0" height="64.0" fill="#b5541c" rx="6"/>
+<text x="274.0" y="370.0" font-size="15" fill="#fff" text-anchor="start" font-weight="bold">ПИН-код, код из СМС, пароль от приложения:</text>
+<text x="274.0" y="391.0" font-size="15" fill="#fff" text-anchor="start">никому и никогда, даже «сотруднику банка»</text>
+</svg>

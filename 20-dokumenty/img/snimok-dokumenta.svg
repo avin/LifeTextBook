@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="330" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Снимок документа для заявления</text>
+<clipPath id="c0"><rect x="20" y="50" width="230" height="200"/></clipPath><g clip-path="url(#c0)">
+<rect x="20" y="50" width="230" height="200" rx="0" fill="#b9a48c" stroke="#b9a48c" stroke-width="0"/>
+<rect x="-2" y="72" width="190" height="210" rx="2" fill="#fdfcf5" stroke="#777" stroke-width="1.5"/>
+<polyline points="59 94 127 94" fill="none" stroke="#555" stroke-width="5"/>
+<polyline points="14 120 172 120" fill="none" stroke="#aaa" stroke-width="3"/>
+<polyline points="14 138 172 138" fill="none" stroke="#aaa" stroke-width="3"/>
+<polyline points="14 156 138 156" fill="none" stroke="#aaa" stroke-width="3"/>
+<polyline points="14 174 172 174" fill="none" stroke="#aaa" stroke-width="3"/>
+<polyline points="14 192 172 192" fill="none" stroke="#aaa" stroke-width="3"/>
+<polyline points="14 210 138 210" fill="none" stroke="#aaa" stroke-width="3"/>
+</g>
+<rect x="20" y="50" width="230" height="200" rx="0" fill="none" stroke="#b23b3b" stroke-width="3"/>
+<circle cx="33" cy="274" r="13" fill="#b23b3b"/>
+<polyline points="28 269 38 279" fill="none" stroke="#fff" stroke-width="3"/>
+<polyline points="28 279 38 269" fill="none" stroke="#fff" stroke-width="3"/>
+<text x="54" y="280" font-size="16" fill="#222222">Угол обрезан, часть</text>
+<text x="54" y="300.48" font-size="16" fill="#222222">текста пропала</text>
+<clipPath id="c1"><rect x="265" y="50" width="230" height="200"/></clipPath><g clip-path="url(#c1)">
+<rect x="265" y="50" width="230" height="200" rx="0" fill="#b9a48c" stroke="#b9a48c" stroke-width="0"/>
+<rect x="310" y="66" width="140" height="168" rx="2" fill="#fdfcf5" stroke="#777" stroke-width="1.5"/>
+<polyline points="346 88 414 88" fill="none" stroke="#555" stroke-width="5"/>
+<polyline points="326 114 434 114" fill="none" stroke="#aaa" stroke-width="3"/>
+<polyline points="326 132 434 132" fill="none" stroke="#aaa" stroke-width="3"/>
+<polyline points="326 150 400 150" fill="none" stroke="#aaa" stroke-width="3"/>
+<polyline points="326 168 434 168" fill="none" stroke="#aaa" stroke-width="3"/>
+<polyline points="326 186 434 186" fill="none" stroke="#aaa" stroke-width="3"/>
+<polyline points="326 204 400 204" fill="none" stroke="#aaa" stroke-width="3"/>
+<defs><radialGradient id="g"><stop offset="0.45" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><ellipse cx="390" cy="146" rx="75" ry="52" fill="url(#g)"/>
+</g>
+<rect x="265" y="50" width="230" height="200" rx="0" fill="none" stroke="#b23b3b" stroke-width="3"/>
+<circle cx="278" cy="274" r="13" fill="#b23b3b"/>
+<polyline points="273 269 283 279" fill="none" stroke="#fff" stroke-width="3"/>
+<polyline points="273 279 283 269" fill="none" stroke="#fff" stroke-width="3"/>
+<text x="299" y="280" font-size="16" fill="#222222">Блик от лампы закрыл</text>
+<text x="299" y="300.48" font-size="16" fill="#222222">строки</text>
+<clipPath id="c2"><rect x="510" y="50" width="230" height="200"/></clipPath><g clip-path="url(#c2)">
+<rect x="510" y="50" width="230" height="200" rx="0" fill="#b9a48c" stroke="#b9a48c" stroke-width="0"/>
+<rect x="555" y="66" width="140" height="168" rx="2" fill="#fdfcf5" stroke="#777" stroke-width="1.5"/>
+<polyline points="591 88 659 88" fill="none" stroke="#555" stroke-width="5"/>
+<polyline points="571 114 679 114" fill="none" stroke="#aaa" stroke-width="3"/>
+<polyline points="571 132 679 132" fill="none" stroke="#aaa" stroke-width="3"/>
+<polyline points="571 150 645 150" fill="none" stroke="#aaa" stroke-width="3"/>
+<polyline points="571 168 679 168" fill="none" stroke="#aaa" stroke-width="3"/>
+<polyline points="571 186 679 186" fill="none" stroke="#aaa" stroke-width="3"/>
+<polyline points="571 204 645 204" fill="none" stroke="#aaa" stroke-width="3"/>
+</g>
+<rect x="510" y="50" width="230" height="200" rx="0" fill="none" stroke="#2e7d32" stroke-width="3"/>
+<circle cx="523" cy="274" r="13" fill="#2e7d32"/>
+<polyline points="517 274 521.5 279 529 269" fill="none" stroke="#fff" stroke-width="3"/>
+<text x="544" y="280" font-size="16" fill="#222222">Видны четыре угла,</text>
+<text x="544" y="300.48" font-size="16" fill="#222222">текст читается</text>
+</svg>

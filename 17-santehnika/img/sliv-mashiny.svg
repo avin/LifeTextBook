@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 465" font-family="Arial, sans-serif">
+<rect width="740" height="465" fill="#fff"/><defs><marker id="a" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#00796b"/></marker><marker id="b" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#1565c0"/></marker></defs>
+<rect x="30" y="150" width="200" height="270" rx="8" fill="#f3f3f3" stroke="#333" stroke-width="3"/>
+<circle cx="130" cy="290" r="62" fill="#dfe9ee" stroke="#333" stroke-width="2"/>
+<circle cx="130" cy="290" r="44" fill="#cfe3ee" stroke="#333" stroke-width="2"/>
+<rect x="45" y="165" width="170" height="28" rx="4" fill="#e4e4e4" stroke="#333" stroke-width="2"/>
+<text x="130" y="447" font-size="16" text-anchor="middle" font-weight="400" fill="#222">стиральная машина</text>
+<path d="M230 385 H262 Q282 385 282 360 V150 Q282 118 312 118 Q345 118 345 155 V212 Q345 236 370 236 H448" fill="none" stroke="#555" stroke-width="16" />
+<path d="M230 385 H262 Q282 385 282 360 V150 Q282 118 312 118 Q345 118 345 155 V212 Q345 236 370 236 H448" fill="none" stroke="#ddd" stroke-width="11" />
+<path d="M230 385 H262 Q282 385 282 360 V150 Q282 118 312 118 Q345 118 345 155 V212 Q345 236 370 236 H448" fill="none" stroke="#888" stroke-width="11" stroke-dasharray="2 5"/>
+<path d="M400 70 Q412 130 504 130 M640 70 Q628 130 536 130" fill="none" stroke="#333" stroke-width="4" />
+<rect x="478" y="205" width="84" height="183" rx="6" fill="#fff" stroke="#333" stroke-width="3"/>
+<rect x="479.5" y="290" width="81" height="97" rx="5" fill="#64b5f6" stroke="none" stroke-width="2"/>
+<rect x="448" y="222" width="31" height="28" rx="0" fill="#fff" stroke="#333" stroke-width="3"/>
+<rect x="504" y="130" width="32" height="215" rx="0" fill="#fff" stroke="#333" stroke-width="3"/>
+<rect x="505.5" y="290" width="29" height="54" rx="0" fill="#64b5f6" stroke="none" stroke-width="2"/>
+<path d="M506 346 H534" fill="none" stroke="#64b5f6" stroke-width="4" />
+<path d="M562 258 H700 M562 290 H700" fill="none" stroke="#333" stroke-width="3" />
+<rect x="560" y="260" width="5" height="28" rx="0" fill="#fff" stroke="none" stroke-width="2"/>
+<path d="M702 200 V350" fill="none" stroke="#333" stroke-width="5" />
+<rect x="455" y="217" width="10" height="38" rx="2" fill="#c62828" stroke="none" stroke-width="2"/>
+<rect x="456" y="209" width="8" height="8" rx="0" fill="#c62828" stroke="none" stroke-width="2"/>
+<rect x="274" y="150" width="16" height="12" rx="2" fill="#00796b" stroke="none" stroke-width="2"/>
+<path d="M312 108 L312 78" fill="none" stroke="#888" stroke-width="1.5" />
+<text x="312" y="66" font-size="16" text-anchor="middle" font-weight="400" fill="#222">петля поднята и закреплена</text>
+<path d="M460 256 L430 330" fill="none" stroke="#888" stroke-width="1.5" />
+<text x="400" y="350" font-size="16" text-anchor="middle" font-weight="400" fill="#222">хомут</text>
+<path d="M478 238 L478 238" fill="none" stroke="#888" stroke-width="1.5" />
+<text x="630" y="315" font-size="15" text-anchor="middle" font-weight="400" fill="#222">в стену</text>
+<path d="M470 220 L420 182" fill="none" stroke="#888" stroke-width="1.5" />
+<text x="395" y="176" font-size="15" text-anchor="middle" font-weight="400" fill="#222">патрубок</text>
+<text x="520" y="417" font-size="16" text-anchor="middle" font-weight="400" fill="#222">сифон раковины</text>
+</svg>

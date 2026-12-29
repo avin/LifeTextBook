@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="400" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Код пришёл. Кто начал действие?</text>
+<text x="20" y="68" font-size="16" fill="#2e7d32" font-weight="bold">Вы сами</text>
+<rect x="20" y="78" width="220" height="70" rx="6" fill="#e6f3e7" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="130" y="108.2" font-size="16" fill="#222222" text-anchor="middle">Вы нажали «Войти» в</text>
+<text x="130" y="128.2" font-size="16" fill="#222222" text-anchor="middle">сервисе</text>
+<polyline points="242 113 260 113" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="268.0,113.0 258.1,108.2 258.1,117.8" fill="#666666"/>
+<rect x="270" y="78" width="220" height="70" rx="6" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+<text x="380" y="118.2" font-size="16" fill="#222222" text-anchor="middle">Пришёл код</text>
+<polyline points="492 113 510 113" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="518.0,113.0 508.1,108.2 508.1,117.8" fill="#666666"/>
+<rect x="520" y="78" width="220" height="70" rx="6" fill="#e6f3e7" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="630" y="118.2" font-size="16" fill="#222222" text-anchor="middle">Ввели на том же экране</text>
+<text x="20" y="182" font-size="16" fill="#b23b3b" font-weight="bold">Вам позвонили</text>
+<rect x="20" y="192" width="220" height="70" rx="6" fill="#fbe6e4" stroke="#b23b3b" stroke-width="1.5"/>
+<text x="130" y="222.2" font-size="16" fill="#222222" text-anchor="middle">Незнакомец говорит с</text>
+<text x="130" y="242.2" font-size="16" fill="#222222" text-anchor="middle">вами по телефону</text>
+<polyline points="242 227 260 227" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="268.0,227.0 258.1,222.2 258.1,231.8" fill="#666666"/>
+<rect x="270" y="192" width="220" height="70" rx="6" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+<text x="380" y="232.2" font-size="16" fill="#222222" text-anchor="middle">Пришёл код</text>
+<polyline points="492 227 510 227" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="518.0,227.0 508.1,222.2 508.1,231.8" fill="#666666"/>
+<rect x="520" y="192" width="220" height="70" rx="6" fill="#fbe6e4" stroke="#b23b3b" stroke-width="1.5"/>
+<text x="630" y="222.2" font-size="16" fill="#222222" text-anchor="middle">Просит продиктовать.</text>
+<text x="630" y="242.2" font-size="16" fill="#222222" text-anchor="middle">Кладите трубку</text>
+<text x="20" y="296" font-size="16" fill="#b23b3b" font-weight="bold">Вы ничего не делали</text>
+<rect x="20" y="306" width="220" height="70" rx="6" fill="#fbe6e4" stroke="#b23b3b" stroke-width="1.5"/>
+<text x="130" y="346.2" font-size="16" fill="#222222" text-anchor="middle">Вы никуда не входили</text>
+<polyline points="242 341 260 341" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="268.0,341.0 258.1,336.2 258.1,345.8" fill="#666666"/>
+<rect x="270" y="306" width="220" height="70" rx="6" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+<text x="380" y="346.2" font-size="16" fill="#222222" text-anchor="middle">Пришёл код</text>
+<polyline points="492 341 510 341" fill="none" stroke="#666666" stroke-width="2.5"/>
+<polygon points="518.0,341.0 508.1,336.2 508.1,345.8" fill="#666666"/>
+<rect x="520" y="306" width="220" height="70" rx="6" fill="#fbe6e4" stroke="#b23b3b" stroke-width="1.5"/>
+<text x="630" y="336.2" font-size="16" fill="#222222" text-anchor="middle">Никуда не вводите.</text>
+<text x="630" y="356.2" font-size="16" fill="#222222" text-anchor="middle">Смените пароль</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 495" font-family="Arial, sans-serif" font-size="16">
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+</defs>
+<rect width="800" height="495" fill="#fff"/>
+<text x="220" y="28" text-anchor="middle" font-weight="bold">Верх наклонён к ручке</text>
+<path d="M96 50H344V420H326V68H114V420H96z" fill="#d9c7a6" stroke="#444" stroke-width="1.5"/>
+<path d="M70 420L370 420" stroke="#444" stroke-width="3" fill="none" />
+<g transform="rotate(1.7 120 355)"><rect x="120" y="76" width="198" height="336" fill="#f7f1e4" stroke="#444" stroke-width="1.5"/><circle cx="300" cy="250" r="7" fill="#888"/></g><rect x="111" y="110" width="11" height="30" fill="#777" stroke="#444" stroke-width="1.5"/>
+<rect x="111" y="340" width="11" height="30" fill="#777" stroke="#444" stroke-width="1.5"/>
+<rect x="111" y="334" width="11" height="42" fill="#1f7a7a" stroke="#444" stroke-width="1.5"/>
+<circle cx="326" cy="84" r="15" fill="none" stroke="#c62828" stroke-width="3"/><circle cx="312" cy="414" r="15" fill="none" stroke="#c62828" stroke-width="3"/><path d="M88 355L108 355" stroke="#1f7a7a" stroke-width="3" fill="none" />
+<text x="84" y="350" text-anchor="end" fill="#1f7a7a">картон</text>
+<text x="84" y="369" text-anchor="end" fill="#1f7a7a">сюда</text>
+<text x="220" y="448" text-anchor="middle" >подкладка под нижнюю петлю</text>
+<text x="610" y="28" text-anchor="middle" font-weight="bold">Верх наклонён к петлям</text>
+<path d="M486 50H734V420H716V68H504V420H486z" fill="#d9c7a6" stroke="#444" stroke-width="1.5"/>
+<path d="M460 420L760 420" stroke="#444" stroke-width="3" fill="none" />
+<g transform="rotate(-1.7 510 125)"><rect x="510" y="76" width="198" height="336" fill="#f7f1e4" stroke="#444" stroke-width="1.5"/><circle cx="690" cy="250" r="7" fill="#888"/></g><rect x="501" y="110" width="11" height="30" fill="#777" stroke="#444" stroke-width="1.5"/>
+<rect x="501" y="340" width="11" height="30" fill="#777" stroke="#444" stroke-width="1.5"/>
+<rect x="501" y="104" width="11" height="42" fill="#1f7a7a" stroke="#444" stroke-width="1.5"/>
+<circle cx="716" cy="405" r="15" fill="none" stroke="#c62828" stroke-width="3"/><path d="M478 125L498 125" stroke="#1f7a7a" stroke-width="3" fill="none" />
+<text x="474" y="120" text-anchor="end" fill="#1f7a7a">картон</text>
+<text x="474" y="139" text-anchor="end" fill="#1f7a7a">сюда</text>
+<text x="610" y="448" text-anchor="middle" >подкладка под верхнюю петлю</text>
+<text x="30" y="480" text-anchor="start" fill="#555">Красные кружки: где дверь задевает. Петли слева, наклон преувеличен.</text>
+</svg>

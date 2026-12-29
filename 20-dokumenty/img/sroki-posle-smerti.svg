@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 385" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="385" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Сроки после смерти близкого</text>
+<polyline points="290 92 290 372" fill="none" stroke="#ddd" stroke-width="1"/>
+<text x="290" y="82" font-size="15" fill="#666666" text-anchor="middle">0</text>
+<polyline points="398 92 398 372" fill="none" stroke="#ddd" stroke-width="1"/>
+<text x="398" y="82" font-size="15" fill="#666666" text-anchor="middle">3 мес.</text>
+<polyline points="506 92 506 372" fill="none" stroke="#ddd" stroke-width="1"/>
+<text x="506" y="82" font-size="15" fill="#666666" text-anchor="middle">6 мес.</text>
+<polyline points="614 92 614 372" fill="none" stroke="#ddd" stroke-width="1"/>
+<text x="614" y="82" font-size="15" fill="#666666" text-anchor="middle">9 мес.</text>
+<polyline points="722 92 722 372" fill="none" stroke="#ddd" stroke-width="1"/>
+<text x="722" y="82" font-size="15" fill="#666666" text-anchor="middle">12 мес.</text>
+<text x="20" y="120" font-size="16" fill="#222222">Свидетельство о смерти в</text>
+<text x="20" y="140.48" font-size="16" fill="#222222">ЗАГСе</text>
+<rect x="290" y="108" width="5" height="32" rx="2" fill="#b23b3b" stroke="#b23b3b" stroke-width="0"/>
+<text x="304" y="130" font-size="16" fill="#b23b3b" font-weight="bold">3 дня</text>
+<text x="20" y="184" font-size="16" fill="#222222">Пособие на погребение</text>
+<rect x="290" y="162" width="216" height="32" rx="2" fill="#1f6f78" stroke="#1f6f78" stroke-width="0"/>
+<text x="300" y="184" font-size="15" fill="#fff">со дня записи в ЗАГСе</text>
+<text x="20" y="228" font-size="16" fill="#222222">Заявление о наследстве</text>
+<text x="20" y="248.48" font-size="16" fill="#222222">нотариусу</text>
+<rect x="290" y="216" width="216" height="32" rx="2" fill="#b85f14" stroke="#b85f14" stroke-width="0"/>
+<text x="300" y="238" font-size="15" fill="#fff">со дня смерти</text>
+<text x="20" y="282" font-size="16" fill="#222222">Невыплаченная пенсия,</text>
+<text x="20" y="302.48" font-size="16" fill="#222222">накопительная часть</text>
+<rect x="290" y="270" width="216" height="32" rx="2" fill="#1f6f78" stroke="#1f6f78" stroke-width="0"/>
+<text x="300" y="292" font-size="15" fill="#fff">в Социальный фонд</text>
+<text x="20" y="346" font-size="16" fill="#222222">Пенсия по потере кормильца</text>
+<rect x="290" y="324" width="432" height="32" rx="2" fill="#1f6f78" stroke="#1f6f78" stroke-width="0"/>
+<text x="300" y="346" font-size="15" fill="#fff">позже тоже можно, но не со дня смерти</text>
+</svg>

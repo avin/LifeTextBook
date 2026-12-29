@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" font-family="Arial, Helvetica, sans-serif" font-size="15"><rect width="760" height="390" fill="#fff"/>
+<text x="20.0" y="30.0" font-size="18" fill="#222" text-anchor="start" font-weight="bold">Сколько стоит час Рустама</text>
+<text x="20.0" y="53.0" font-size="14" fill="#555" text-anchor="start">Обычный час 500 ₽. Показан минимум по закону, до налога</text>
+<line x1="60.0" y1="290.0" x2="740.0" y2="290.0" stroke="#999" stroke-width="1"/>
+<text x="52.0" y="295.0" font-size="14" fill="#555" text-anchor="end">0</text>
+<line x1="60.0" y1="242.5" x2="740.0" y2="242.5" stroke="#ddd" stroke-width="1"/>
+<text x="52.0" y="247.5" font-size="14" fill="#555" text-anchor="end">250</text>
+<line x1="60.0" y1="195.0" x2="740.0" y2="195.0" stroke="#ddd" stroke-width="1"/>
+<text x="52.0" y="200.0" font-size="14" fill="#555" text-anchor="end">500</text>
+<line x1="60.0" y1="147.5" x2="740.0" y2="147.5" stroke="#ddd" stroke-width="1"/>
+<text x="52.0" y="152.5" font-size="14" fill="#555" text-anchor="end">750</text>
+<line x1="60.0" y1="100.0" x2="740.0" y2="100.0" stroke="#ddd" stroke-width="1"/>
+<text x="52.0" y="105.0" font-size="14" fill="#555" text-anchor="end">1 000</text>
+<rect x="80.0" y="195.0" width="100.0" height="95.0" fill="#2f6f9f" rx="0"/>
+<text x="130.0" y="187.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">500 ₽</text>
+<text x="130.0" y="312.0" font-size="14" fill="#222" text-anchor="middle">обычный</text>
+<text x="130.0" y="330.2" font-size="14" fill="#222" text-anchor="middle">час</text>
+<rect x="214.0" y="195.0" width="100.0" height="95.0" fill="#2f6f9f" rx="0"/>
+<rect x="214.0" y="176.0" width="100.0" height="19.0" fill="#e39a3b" rx="0"/>
+<text x="264.0" y="168.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">600 ₽</text>
+<text x="264.0" y="312.0" font-size="14" fill="#222" text-anchor="middle">ночной,</text>
+<text x="264.0" y="330.2" font-size="14" fill="#222" text-anchor="middle">22:00–6:00</text>
+<rect x="348.0" y="195.0" width="100.0" height="95.0" fill="#2f6f9f" rx="0"/>
+<rect x="348.0" y="147.5" width="100.0" height="47.5" fill="#e39a3b" rx="0"/>
+<text x="398.0" y="139.5" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">750 ₽</text>
+<text x="398.0" y="312.0" font-size="14" fill="#222" text-anchor="middle">сверхурочный:</text>
+<text x="398.0" y="330.2" font-size="14" fill="#222" text-anchor="middle">первые два</text>
+<rect x="482.0" y="195.0" width="100.0" height="95.0" fill="#2f6f9f" rx="0"/>
+<rect x="482.0" y="100.0" width="100.0" height="95.0" fill="#e39a3b" rx="0"/>
+<text x="532.0" y="92.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">1 000 ₽</text>
+<text x="532.0" y="312.0" font-size="14" fill="#222" text-anchor="middle">сверхурочный:</text>
+<text x="532.0" y="330.2" font-size="14" fill="#222" text-anchor="middle">с третьего</text>
+<rect x="616.0" y="195.0" width="100.0" height="95.0" fill="#2f6f9f" rx="0"/>
+<rect x="616.0" y="100.0" width="100.0" height="95.0" fill="#e39a3b" rx="0"/>
+<text x="666.0" y="92.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">1 000 ₽</text>
+<text x="666.0" y="312.0" font-size="14" fill="#222" text-anchor="middle">в свой</text>
+<text x="666.0" y="330.2" font-size="14" fill="#222" text-anchor="middle">выходной</text>
+<text x="20.0" y="362.0" font-size="14" fill="#555" text-anchor="start">Синее — обычная цена часа, оранжевое — обязательная прибавка. Компания вправе платить больше.</text>
+<text x="20.0" y="382.0" font-size="14" fill="#555" text-anchor="start">Со 121-го часа переработки за год двойной оплаты требует каждый час, включая первые два.</text>
+</svg>

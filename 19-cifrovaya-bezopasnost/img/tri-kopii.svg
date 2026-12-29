@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="420" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Три экземпляра одних и тех же фотографий</text>
+<rect x="258" y="50" width="144" height="132" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="330" y="150" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">Телефон</text>
+<text x="330" y="171" font-size="15" fill="#666666" text-anchor="middle">у вас с собой</text>
+<rect x="418" y="50" width="144" height="132" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="490" y="150" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">Облако</text>
+<text x="490" y="171" font-size="15" fill="#666666" text-anchor="middle">в интернете</text>
+<rect x="578" y="50" width="144" height="132" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="650" y="150" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">Внешний диск</text>
+<text x="650" y="171" font-size="15" fill="#666666" text-anchor="middle">у сестры</text>
+<rect x="313" y="66" width="34" height="60" rx="5" fill="#fff" stroke="#1f6f78" stroke-width="3"/><circle cx="330" cy="118" r="2.5" fill="#1f6f78"/>
+<path d="M464 118 a15 15 0 0 1 2 -30 a21 21 0 0 1 40 -5 a17 17 0 0 1 8 35 z" fill="#fff" stroke="#1f6f78" stroke-width="3"/>
+<rect x="618" y="76" width="64" height="44" rx="5" fill="#fff" stroke="#1f6f78" stroke-width="3"/><line x1="626" y1="108" x2="654" y2="108" stroke="#1f6f78" stroke-width="3"/><circle cx="672" cy="108" r="3" fill="#1f6f78"/>
+<text x="20" y="120" font-size="16" fill="#222222" font-weight="bold">Где лежит копия</text>
+<polyline points="20 193 740 193" fill="none" stroke="#ddd" stroke-width="1"/>
+<text x="20" y="224" font-size="16" fill="#222222">Телефон украли или утопили</text>
+<circle cx="330" cy="218" r="13" fill="#b23b3b"/>
+<polyline points="325 213 335 223" fill="none" stroke="#fff" stroke-width="3"/>
+<polyline points="325 223 335 213" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="490" cy="218" r="13" fill="#2e7d32"/>
+<polyline points="484 218 488.5 223 496 213" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="650" cy="218" r="13" fill="#2e7d32"/>
+<polyline points="644 218 648.5 223 656 213" fill="none" stroke="#fff" stroke-width="3"/>
+<polyline points="20 243 740 243" fill="none" stroke="#ddd" stroke-width="1"/>
+<text x="20" y="274" font-size="16" fill="#222222">Забыли пароль от облака</text>
+<circle cx="330" cy="268" r="13" fill="#2e7d32"/>
+<polyline points="324 268 328.5 273 336 263" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="490" cy="268" r="13" fill="#b23b3b"/>
+<polyline points="485 263 495 273" fill="none" stroke="#fff" stroke-width="3"/>
+<polyline points="485 273 495 263" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="650" cy="268" r="13" fill="#2e7d32"/>
+<polyline points="644 268 648.5 273 656 263" fill="none" stroke="#fff" stroke-width="3"/>
+<polyline points="20 293 740 293" fill="none" stroke="#ddd" stroke-width="1"/>
+<text x="20" y="315" font-size="16" fill="#222222">Удалили снимок в телефоне,</text>
+<text x="20" y="335.48" font-size="16" fill="#222222">и он пропал в облаке</text>
+<circle cx="330" cy="318" r="13" fill="#b23b3b"/>
+<polyline points="325 313 335 323" fill="none" stroke="#fff" stroke-width="3"/>
+<polyline points="325 323 335 313" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="490" cy="318" r="13" fill="#b23b3b"/>
+<polyline points="485 313 495 323" fill="none" stroke="#fff" stroke-width="3"/>
+<polyline points="485 323 495 313" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="650" cy="318" r="13" fill="#2e7d32"/>
+<polyline points="644 318 648.5 323 656 313" fill="none" stroke="#fff" stroke-width="3"/>
+<polyline points="20 343 740 343" fill="none" stroke="#ddd" stroke-width="1"/>
+<text x="20" y="374" font-size="16" fill="#222222">Диск сломался</text>
+<circle cx="330" cy="368" r="13" fill="#2e7d32"/>
+<polyline points="324 368 328.5 373 336 363" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="490" cy="368" r="13" fill="#2e7d32"/>
+<polyline points="484 368 488.5 373 496 363" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="650" cy="368" r="13" fill="#b23b3b"/>
+<polyline points="645 363 655 373" fill="none" stroke="#fff" stroke-width="3"/>
+<polyline points="645 373 655 363" fill="none" stroke="#fff" stroke-width="3"/>
+</svg>

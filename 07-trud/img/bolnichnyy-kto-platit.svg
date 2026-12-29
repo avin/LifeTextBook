@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Arial, Helvetica, sans-serif" font-size="15"><rect width="760" height="300" fill="#fff"/>
+<text x="20.0" y="30.0" font-size="18" fill="#222" text-anchor="start" font-weight="bold">Десять дней болезни: кто за какие платит</text>
+<text x="20.0" y="53.0" font-size="14" fill="#555" text-anchor="start">Зарплата 70 000 ₽ в месяц, стаж шесть лет (80 %), до налога</text>
+<rect x="22.0" y="80.0" width="68.0" height="60.0" fill="#e39a3b" rx="4"/>
+<text x="56.0" y="106.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">1-й</text>
+<text x="56.0" y="128.0" font-size="14" fill="#222" text-anchor="middle">1 841 ₽</text>
+<rect x="94.0" y="80.0" width="68.0" height="60.0" fill="#e39a3b" rx="4"/>
+<text x="128.0" y="106.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">2-й</text>
+<text x="128.0" y="128.0" font-size="14" fill="#222" text-anchor="middle">1 841 ₽</text>
+<rect x="166.0" y="80.0" width="68.0" height="60.0" fill="#e39a3b" rx="4"/>
+<text x="200.0" y="106.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">3-й</text>
+<text x="200.0" y="128.0" font-size="14" fill="#222" text-anchor="middle">1 841 ₽</text>
+<rect x="238.0" y="80.0" width="68.0" height="60.0" fill="#7fb38a" rx="4"/>
+<text x="272.0" y="106.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">4-й</text>
+<text x="272.0" y="128.0" font-size="14" fill="#222" text-anchor="middle">1 841 ₽</text>
+<rect x="310.0" y="80.0" width="68.0" height="60.0" fill="#7fb38a" rx="4"/>
+<text x="344.0" y="106.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">5-й</text>
+<text x="344.0" y="128.0" font-size="14" fill="#222" text-anchor="middle">1 841 ₽</text>
+<rect x="382.0" y="80.0" width="68.0" height="60.0" fill="#7fb38a" rx="4"/>
+<text x="416.0" y="106.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">6-й</text>
+<text x="416.0" y="128.0" font-size="14" fill="#222" text-anchor="middle">1 841 ₽</text>
+<rect x="454.0" y="80.0" width="68.0" height="60.0" fill="#7fb38a" rx="4"/>
+<text x="488.0" y="106.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">7-й</text>
+<text x="488.0" y="128.0" font-size="14" fill="#222" text-anchor="middle">1 841 ₽</text>
+<rect x="526.0" y="80.0" width="68.0" height="60.0" fill="#7fb38a" rx="4"/>
+<text x="560.0" y="106.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">8-й</text>
+<text x="560.0" y="128.0" font-size="14" fill="#222" text-anchor="middle">1 841 ₽</text>
+<rect x="598.0" y="80.0" width="68.0" height="60.0" fill="#7fb38a" rx="4"/>
+<text x="632.0" y="106.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">9-й</text>
+<text x="632.0" y="128.0" font-size="14" fill="#222" text-anchor="middle">1 841 ₽</text>
+<rect x="670.0" y="80.0" width="68.0" height="60.0" fill="#7fb38a" rx="4"/>
+<text x="704.0" y="106.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">10-й</text>
+<text x="704.0" y="128.0" font-size="14" fill="#222" text-anchor="middle">1 841 ₽</text>
+<line x1="24.0" y1="152.0" x2="232.0" y2="152.0" stroke="#9a5c0c" stroke-width="3"/>
+<line x1="240.0" y1="152.0" x2="736.0" y2="152.0" stroke="#3f7a4c" stroke-width="3"/>
+<text x="20.0" y="178.0" font-size="16" fill="#9a5c0c" text-anchor="start" font-weight="bold">Работодатель</text>
+<text x="20.0" y="200.0" font-size="15" fill="#222" text-anchor="start">3 дня, 5 523 ₽</text>
+<text x="20.0" y="221.0" font-size="14" fill="#555" text-anchor="start">с ближайшей зарплатой</text>
+<text x="240.0" y="178.0" font-size="16" fill="#3f7a4c" text-anchor="start" font-weight="bold">Социальный фонд</text>
+<text x="240.0" y="200.0" font-size="15" fill="#222" text-anchor="start">7 дней, 12 888 ₽</text>
+<text x="240.0" y="221.0" font-size="14" fill="#555" text-anchor="start">на карту, до 10 рабочих дней после сведений от работодателя</text>
+<text x="20.0" y="262.0" font-size="14" fill="#555" text-anchor="start">Всего 18 411 ₽, на руки около 16 000 ₽. Считают все дни подряд, с выходными. Когда вы ухаживаете</text>
+<text x="20.0" y="282.0" font-size="14" fill="#555" text-anchor="start">за больным ребёнком или родственником, фонд платит с первого дня.</text>
+</svg>

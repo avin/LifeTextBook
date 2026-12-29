@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 445" font-family="sans-serif"><rect width="800" height="445" fill="#fff"/>
+<text x="400" y="32" font-size="20" font-weight="bold" text-anchor="middle" fill="#222">Ткань под краном, вид сбоку</text><path d="M135 62 H197 Q219 62 219 84 V104 H191 V92 H135 Z" fill="#b9c6ca" stroke="#5d6d72" stroke-width="2"/>
+<path d="M197 104 V216 H213 V104 Z" fill="#a9d6e8"/>
+<path d="M55 200 Q205 250 355 200" fill="none" stroke="#5d6d72" stroke-width="16"/><path d="M55 200 Q205 250 355 200" fill="none" stroke="#f3f1ea" stroke-width="12"/>
+<path d="M160 232 Q205 246 250 232 L243 246 Q205 262 167 246 Z" fill="#a3324a"/><path d="M181 280 q-8 14 0 20 q8 -6 0 -20" fill="#d98a9a"/><path d="M209 296 q-8 14 0 20 q8 -6 0 -20" fill="#d98a9a"/><path d="M231 276 q-8 14 0 20 q8 -6 0 -20" fill="#d98a9a"/><path d="M197 326 q-8 14 0 20 q8 -6 0 -20" fill="#d98a9a"/><path d="M223 336 q-8 14 0 20 q8 -6 0 -20" fill="#d98a9a"/><path d="M275 180 V290 m-9 -14 l9 14 l9 -14" fill="none" stroke="#1f7a74" stroke-width="4"/>
+<g font-size="17" fill="#333"><text x="45" y="180">изнанка</text><text x="45" y="262">пятно на лице</text></g>
+<text x="205" y="395" font-size="20" font-weight="bold" fill="#1f7a74" text-anchor="middle">Струя с изнанки</text>
+<text x="205" y="421" font-size="17" fill="#333" text-anchor="middle">грязь выходит наружу</text><path d="M525 62 H587 Q609 62 609 84 V104 H581 V92 H525 Z" fill="#b9c6ca" stroke="#5d6d72" stroke-width="2"/>
+<path d="M587 104 V206 H603 V104 Z" fill="#a9d6e8"/>
+<path d="M445 200 Q595 250 745 200" fill="none" stroke="#5d6d72" stroke-width="16"/><path d="M445 200 Q595 250 745 200" fill="none" stroke="#f3f1ea" stroke-width="12"/>
+<path d="M550 218 Q595 232 640 218 L633 205 Q595 212 557 205 Z" fill="#a3324a"/><path d="M573 236 q-6 14 0 18 q6 -4 0 -18" fill="#e8c3ca"/><path d="M657 160 V200 M648 187 l9 14 l9 -14" fill="none" stroke="#b5392c" stroke-width="4"/>
+<g font-size="17" fill="#333"><text x="435" y="180">пятно на лице</text><text x="435" y="262">изнанка</text></g>
+<text x="595" y="395" font-size="20" font-weight="bold" fill="#b5392c" text-anchor="middle">Струя на пятно</text>
+<text x="595" y="421" font-size="17" fill="#333" text-anchor="middle">грязь уходит глубже в ткань</text></svg>

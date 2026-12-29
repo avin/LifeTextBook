@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" font-family="Arial, Helvetica, sans-serif" font-size="15"><rect width="760" height="350" fill="#fff"/>
+<text x="20.0" y="30.0" font-size="18" fill="#222" text-anchor="start" font-weight="bold">Лестница из 600 000 ₽: три вклада с разными сроками</text>
+<line x1="170.0" y1="60.0" x2="170.0" y2="252.0" stroke="#ddd" stroke-width="1"/>
+<text x="170.0" y="275.0" font-size="14" fill="#555" text-anchor="middle">сегодня</text>
+<line x1="305.0" y1="60.0" x2="305.0" y2="252.0" stroke="#ddd" stroke-width="1"/>
+<text x="305.0" y="275.0" font-size="14" fill="#555" text-anchor="middle">3 мес.</text>
+<line x1="440.0" y1="60.0" x2="440.0" y2="252.0" stroke="#ddd" stroke-width="1"/>
+<text x="440.0" y="275.0" font-size="14" fill="#555" text-anchor="middle">6 мес.</text>
+<line x1="575.0" y1="60.0" x2="575.0" y2="252.0" stroke="#ddd" stroke-width="1"/>
+<text x="575.0" y="275.0" font-size="14" fill="#555" text-anchor="middle">9 мес.</text>
+<line x1="710.0" y1="60.0" x2="710.0" y2="252.0" stroke="#ddd" stroke-width="1"/>
+<text x="710.0" y="275.0" font-size="14" fill="#555" text-anchor="middle">12 мес.</text>
+<text x="150.0" y="98.0" font-size="15" fill="#222" text-anchor="end" font-weight="bold">200 000 ₽</text>
+<rect x="170.0" y="70.0" width="135.0" height="44.0" fill="#e39a3b" rx="0"/>
+<text x="180.0" y="98.0" font-size="15" fill="#222" text-anchor="start">вклад на 3 мес.</text>
+<circle cx="305.0" cy="92.0" r="8" fill="#fff" stroke="#b5541c" stroke-width="2"/>
+<text x="321.0" y="98.0" font-size="15" fill="#b5541c" text-anchor="start">решаете заново: потратить или вложить</text>
+<text x="150.0" y="160.0" font-size="15" fill="#222" text-anchor="end" font-weight="bold">200 000 ₽</text>
+<rect x="170.0" y="132.0" width="270.0" height="44.0" fill="#7fb38a" rx="0"/>
+<text x="180.0" y="160.0" font-size="15" fill="#222" text-anchor="start">вклад на 6 мес.</text>
+<circle cx="440.0" cy="154.0" r="8" fill="#fff" stroke="#b5541c" stroke-width="2"/>
+<text x="456.0" y="160.0" font-size="15" fill="#b5541c" text-anchor="start">решаете заново: потратить или вложить</text>
+<text x="150.0" y="222.0" font-size="15" fill="#222" text-anchor="end" font-weight="bold">200 000 ₽</text>
+<rect x="170.0" y="194.0" width="540.0" height="44.0" fill="#2f6f9f" rx="0"/>
+<text x="180.0" y="222.0" font-size="15" fill="#fff" text-anchor="start">вклад на 12 мес.</text>
+<circle cx="710.0" cy="216.0" r="8" fill="#fff" stroke="#b5541c" stroke-width="2"/>
+<text x="20.0" y="310.0" font-size="14" fill="#555" text-anchor="start">Деньги нужны срочно? Закрываете один вклад и теряете проценты только по нему.</text>
+<text x="20.0" y="331.0" font-size="14" fill="#555" text-anchor="start">Ставки изменились? На каждой ступени треть суммы можно положить по новым условиям.</text>
+</svg>

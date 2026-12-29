@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" font-family="Arial, sans-serif" font-size="16">
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+</defs>
+<rect width="800" height="310" fill="#fff"/>
+<text x="135" y="28" text-anchor="middle" font-weight="bold">1. Заклеить, прорезать</text>
+<rect x="20" y="220" width="230" height="45" fill="#c4c4c0" stroke="none"/>
+<rect x="20" y="160" width="112" height="60" fill="#c98f4e" stroke="#444" stroke-width="1.5"/>
+<rect x="20" y="160" width="112" height="8" fill="#9b6a35" stroke="none"/>
+<rect x="138" y="160" width="112" height="60" fill="#c98f4e" stroke="#444" stroke-width="1.5"/>
+<rect x="138" y="160" width="112" height="8" fill="#9b6a35" stroke="none"/>
+<rect x="65" y="152" width="66" height="8" fill="#f0dc9a" stroke="#444" stroke-width="1.5"/>
+<rect x="139" y="152" width="66" height="8" fill="#f0dc9a" stroke="#444" stroke-width="1.5"/>
+<path d="M135 170L141 150V80H129V140z" fill="#b0bec5" stroke="#444" stroke-width="1.5"/>
+<rect x="125" y="48" width="20" height="40" fill="#1f7a7a" stroke="#444" stroke-width="1.5"/>
+<text x="395" y="28" text-anchor="middle" font-weight="bold">2. Ввести иглу</text>
+<rect x="280" y="220" width="230" height="45" fill="#c4c4c0" stroke="none"/>
+<rect x="280" y="160" width="112" height="60" fill="#c98f4e" stroke="#444" stroke-width="1.5"/>
+<rect x="280" y="160" width="112" height="8" fill="#9b6a35" stroke="none"/>
+<rect x="398" y="160" width="112" height="60" fill="#c98f4e" stroke="#444" stroke-width="1.5"/>
+<rect x="398" y="160" width="112" height="8" fill="#9b6a35" stroke="none"/>
+<rect x="392" y="172" width="6" height="48" fill="#1f7a7a" stroke="none"/>
+<rect x="325" y="152" width="66" height="8" fill="#f0dc9a" stroke="#444" stroke-width="1.5"/>
+<rect x="399" y="152" width="66" height="8" fill="#f0dc9a" stroke="#444" stroke-width="1.5"/>
+<path d="M355 146Q395 138 435 146V152H355z" fill="#1f7a7a" stroke="none" fill-opacity="0.6"/>
+<rect x="393" y="85" width="4" height="108" fill="#607d8b" stroke="#444" stroke-width="1.5"/>
+<path d="M380 48H410V72L399 88H391L380 72z" fill="#cfd8dc" stroke="#444" stroke-width="1.5"/>
+<path d="M430 143L445 118" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="420" y="110" text-anchor="start" >полоска 5 мм</text>
+<text x="655" y="28" text-anchor="middle" font-weight="bold">3. Снять ленту</text>
+<rect x="540" y="220" width="230" height="45" fill="#c4c4c0" stroke="none"/>
+<rect x="540" y="160" width="112" height="60" fill="#c98f4e" stroke="#444" stroke-width="1.5"/>
+<rect x="540" y="160" width="112" height="8" fill="#9b6a35" stroke="none"/>
+<rect x="658" y="160" width="112" height="60" fill="#c98f4e" stroke="#444" stroke-width="1.5"/>
+<rect x="658" y="160" width="112" height="8" fill="#9b6a35" stroke="none"/>
+<rect x="652" y="162" width="6" height="58" fill="#1f7a7a" stroke="none"/>
+<path d="M75 155L50 125" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="20" y="118" text-anchor="start" >лента</text>
+<path d="M655 195L690 130" stroke="#222" stroke-width="1.3" fill="none" />
+<text x="620" y="120" text-anchor="start" >шов сварен насквозь</text>
+<text x="60" y="205" text-anchor="start" fill="#fff" font-size="14">линолеум</text>
+<text x="135" y="248" text-anchor="middle" >основание</text>
+<text x="20" y="295" text-anchor="start" fill="#555">Шов в разрезе. Лента не даёт составу попасть на рисунок.</text>
+</svg>

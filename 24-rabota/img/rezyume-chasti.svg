@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 570" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="570" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Резюме, которое понятно за десять секунд</text>
+<rect x="20" y="50" width="410" height="504" rx="2" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="36" y="82" font-size="20" fill="#222222" font-weight="bold">Тимур Сафин</text>
+<text x="36" y="106" font-size="15" fill="#222222">Казань. 900 000-00-00, timur.safin@example.com</text>
+<text x="36" y="142" font-size="18" fill="#1f6f78" font-weight="bold">Старший смены склада</text>
+<text x="36" y="170" font-size="15" fill="#222222">От 95 000 ₽ на руки. График 2/2</text>
+<text x="36" y="206" font-size="15" fill="#222222">5 лет на складах: сборка, приёмка, отгрузка.</text>
+<text x="36" y="225.2" font-size="15" fill="#222222">Последний год замещаю старшего смены</text>
+<text x="36" y="244.4" font-size="15" fill="#222222">(8 человек).</text>
+<text x="36" y="282" font-size="15" fill="#666666" font-weight="bold">ОПЫТ</text>
+<text x="36" y="304" font-size="15" fill="#222222" font-weight="bold">Март 2023 – сейчас. «Вектор-Л», склад</text>
+<text x="36" y="323.2" font-size="15" fill="#222222" font-weight="bold">бытовой техники, 6 000 м². Кладовщик</text>
+<text x="36" y="348" font-size="15" fill="#222222">– Принимаю 10–12 машин за смену.</text>
+<text x="36" y="367.2" font-size="15" fill="#222222">– Предложил отдельную зону для брака:</text>
+<text x="36" y="386.4" font-size="15" fill="#222222">   потерянных коробок стало 2–3 в месяц</text>
+<text x="36" y="405.6" font-size="15" fill="#222222">   вместо 10.</text>
+<text x="36" y="444" font-size="15" fill="#666666" font-weight="bold">ОБРАЗОВАНИЕ</text>
+<text x="36" y="466" font-size="15" fill="#222222">Автотранспортный колледж, техник, 2016</text>
+<text x="36" y="512" font-size="15" fill="#666666" font-weight="bold">НАВЫКИ</text>
+<text x="36" y="534" font-size="15" fill="#222222">1С, сканер, допуск к погрузчику</text>
+<polyline points="434 94 452 94" fill="none" stroke="#1f6f78" stroke-width="1.5"/>
+<circle cx="466" cy="94" r="12" fill="#1f6f78"/>
+<text x="466" y="99.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<text x="488" y="90" font-size="16" fill="#222222">Имя, город, связь. Без паспорта,</text>
+<text x="488" y="110.48" font-size="16" fill="#222222">адреса и семьи.</text>
+<polyline points="434 142 452 142" fill="none" stroke="#1f6f78" stroke-width="1.5"/>
+<circle cx="466" cy="142" r="12" fill="#1f6f78"/>
+<text x="466" y="147.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<text x="488" y="138" font-size="16" fill="#222222">Одна должность, названная как</text>
+<text x="488" y="158.48" font-size="16" fill="#222222">в вакансиях.</text>
+<polyline points="434 190 452 190" fill="none" stroke="#1f6f78" stroke-width="1.5"/>
+<circle cx="466" cy="190" r="12" fill="#1f6f78"/>
+<text x="466" y="195.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="488" y="186" font-size="16" fill="#222222">Деньги и график. Сумму можно</text>
+<text x="488" y="206.48" font-size="16" fill="#222222">не указывать.</text>
+<polyline points="434 236 452 236" fill="none" stroke="#1f6f78" stroke-width="1.5"/>
+<circle cx="466" cy="236" r="12" fill="#1f6f78"/>
+<text x="466" y="241.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<text x="488" y="232" font-size="16" fill="#222222">Два-четыре факта о себе</text>
+<text x="488" y="252.48" font-size="16" fill="#222222">вместо «ответственный».</text>
+<polyline points="434 306 452 306" fill="none" stroke="#1f6f78" stroke-width="1.5"/>
+<circle cx="466" cy="306" r="12" fill="#1f6f78"/>
+<text x="466" y="311.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">5</text>
+<text x="488" y="302" font-size="16" fill="#222222">Опыт с последнего места: даты,</text>
+<text x="488" y="322.48" font-size="16" fill="#222222">компания, должность.</text>
+<polyline points="434 376 452 376" fill="none" stroke="#1f6f78" stroke-width="1.5"/>
+<circle cx="466" cy="376" r="12" fill="#1f6f78"/>
+<text x="466" y="381.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">6</text>
+<text x="488" y="372" font-size="16" fill="#222222">Действие, объём, результат.</text>
+<text x="488" y="392.48" font-size="16" fill="#222222">Цифры настоящие.</text>
+<polyline points="434 460 452 460" fill="none" stroke="#1f6f78" stroke-width="1.5"/>
+<circle cx="466" cy="460" r="12" fill="#1f6f78"/>
+<text x="466" y="465.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">7</text>
+<text x="488" y="456" font-size="16" fill="#222222">Образование коротко. Если</text>
+<text x="488" y="476.48" font-size="16" fill="#222222">опыта нет, поднимите его выше.</text>
+<polyline points="434 528 452 528" fill="none" stroke="#1f6f78" stroke-width="1.5"/>
+<circle cx="466" cy="528" r="12" fill="#1f6f78"/>
+<text x="466" y="533.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">8</text>
+<text x="488" y="524" font-size="16" fill="#222222">Только то, о чём готовы</text>
+<text x="488" y="544.48" font-size="16" fill="#222222">говорить пять минут.</text>
+</svg>

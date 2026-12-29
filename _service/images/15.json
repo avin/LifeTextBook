@@ -1,0 +1,91 @@
+[
+ {
+  "file": "snyat-polosku",
+  "prompt": "Two side-by-side close-ups of removing a stretch-release adhesive strip from a painted wall, front view of the wall. A white plastic hook has already been taken off. Left panel: a hand holds the tab at the lower end of the thin white strip and pulls it straight DOWN, parallel to and almost touching the wall; the strip is stretched long and thin, the paint above is undamaged; a teal arrow points straight down along the wall; a small green check mark in the corner. Right panel: a hand pulls the strip away from the wall towards the viewer at a right angle, a flake of paint is torn off with the strip leaving a bare spot; a small red cross in the corner. No text.",
+  "codex": true
+ },
+ {
+  "file": "gipsokarton-zaplata",
+  "prompt": "Two-step sequence, two equal panels left to right, front view of a white plasterboard wall. Panel 1: a neat rectangular opening cut in the sheet, dark cavity visible inside; two horizontal wooden strips behind the sheet, one near the top edge and one near the bottom edge of the opening, each longer than the opening so their ends are hidden behind the sheet, about half of each strip's width visible in the opening; each strip is fixed by two screws through the sheet, left and right of the opening. Panel 2: a rectangular plasterboard patch exactly filling the opening, screwed to the two strips with four screws at its corners, thin joints visible all around. No text.",
+  "codex": true,
+  "note": "Обрезан третий кадр: серпянка лежала мимо стыка."
+ },
+ {
+  "file": "steny-pyl",
+  "cols": 2,
+  "panels": [
+   {
+    "prompt": "Close-up of a wall sample block standing on a white table, its face to the viewer, one small round drilled hole in the middle of the face, a small heap of drilling dust on the table in front of it. The block is dense grey concrete with visible stones in the cut edge. The heap is fine grey powder.",
+    "caption": "Бетон: тонкая серая пыль",
+    "seed": 1
+   },
+   {
+    "prompt": "Close-up of a wall sample block standing on a white table, its face to the viewer, one small round drilled hole in the middle of the face, a small heap of drilling dust on the table in front of it. The block is a solid red clay brick. The heap is brick-red powder.",
+    "caption": "Кирпич: красная пыль",
+    "seed": 1
+   },
+   {
+    "prompt": "Close-up of a wall sample block standing on a white table, its face to the viewer, one small round drilled hole in the middle of the face, a small heap of drilling dust on the table in front of it. The block is light grey aerated concrete full of small round pores. The heap is coarse light grey crumbs.",
+    "caption": "Газобетон: крупная светлая крошка",
+    "seed": 1
+   },
+   {
+    "prompt": "Close-up of a broken piece of drywall sheet standing upright on a white table, its broken edge towards the viewer: bright white crumbly gypsum inside, covered on both faces with a very thin layer of torn grey paper. One small round drilled hole in the smooth light grey paper face, a small heap of pure white powder on the table in front of it.",
+    "caption": "Гипсокартон: белая пыль, за листом пусто",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "file": "vynut-dyubel",
+  "panels": [
+   {
+    "prompt": "Close-up of a white wall. A small grey ribbed plastic wall plug is halfway pulled out of a small neat hole, a thin steel screw is screwed into the plug, pliers held by a hand grip the head of the screw.",
+    "caption": "Вытащить дюбель за шуруп",
+    "seed": 1
+   },
+   {
+    "prompt": "Close-up of a light painted interior wall. A hand presses white filler into a small round hole in the wall with the tip of a narrow putty knife.",
+    "caption": "Вдавить шпаклёвку вглубь",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "file": "kosoy-svet",
+  "prompt": "Dark room, a white wall covered with dried filler seen from the front. A bright work lamp stands on the floor close to the wall at the edge of the picture and shines along the wall surface. Every ridge from the putty knife, every bump and dent casts a long shadow.",
+  "seed": 1
+ },
+ {
+  "file": "pokraska-valikom",
+  "prompt": "Person in safety glasses seen from behind standing on the floor, painting a white wall with a teal paint roller on a pole. A fresh zigzag track of teal paint on the white wall, next to an area already evenly painted teal. Plastic film covers the floor, a paint tray stands on it.",
+  "seed": 1
+ },
+ {
+  "file": "capfa",
+  "prompt": "Close-up of the narrow side edge of an open white plastic window sash with a long steel hardware strip along it. A round steel locking pin sticks out of the strip, a hand turns the pin with a small hex key inserted in its centre.",
+  "seed": 1
+ },
+ {
+  "file": "petlya-spichki",
+  "prompt": "Three-step sequence in three equal panels left to right, the same close-up in each: a light wooden door frame with one steel butt hinge leaf screwed flat to it, four screw holes in the leaf; three holes have countersunk screws, the second hole from the top is being repaired. Panel 1: that hole is empty; fingers push several thin plain wooden toothpicks, wet with white wood glue, through the hole of the leaf into the wood, tightly filling it. Panel 2: a utility knife cuts the protruding toothpicks off flush with the wood. Panel 3: a screwdriver drives a countersunk screw into the repaired hole. No text.",
+  "codex": true
+ },
+ {
+  "file": "cilindr-vynut",
+  "prompt": "Close-up of the open edge of an entrance door, seen at an angle so that the narrow edge (left) and the flat inner face (right) of the door are both visible. The lock cylinder is a EURO PROFILE cylinder: its cross-section is a round top with a narrow straight tab below, like a keyhole silhouette, and the opening in the door face has the same keyhole-shaped outline. A hand holds the key inserted in the cylinder, turned about 30 degrees from vertical, and pulls the brass cylinder by the key straight out of the door face; it is halfway out, its small rotating cam is hidden inside the profile. In the narrow edge of the door, in the steel lock plate, level with the cylinder, one long thin fixing screw is already unscrewed almost completely and sticks out. No text.",
+  "codex": true,
+  "note": "Ретушь: кадр обрезан, ключ был нарисован неповёрнутым; справа добавлена схема кулачка. --force вернёт ошибку."
+ },
+ {
+  "file": "oboi-zaplata",
+  "prompt": "Three-step sequence in three equal panels, left to right, close-ups on a wall with cream wallpaper with small green leaves. Panel 1: a square scrap of the same wallpaper is fixed with masking tape over a torn hole, its leaves exactly aligned with the leaves of the wall. Panel 2: a hand with a snap-off cutter knife cuts along a metal ruler or along the leaf outline INSIDE the taped scrap, through both layers of wallpaper at once; the cut line is a closed square smaller than the scrap. Panel 3: scrap and damaged piece are gone; fingers press the cut-out patch into the opening of exactly the same shape and size, the leaf pattern continues without a break. No text.",
+  "codex": true,
+  "note": "Ретушь: в первом кадре убраны края дыры, торчавшие из-под куска (дыра должна быть меньше заплаты). --force вернёт ошибку."
+ },
+ {
+  "file": "plitka-kley",
+  "prompt": "Re-installing one ceramic tile into a wall of white tiles. In the wall one empty place where a tile is missing, clean straight edges, filled with fresh grey adhesive combed into parallel ridges; the tops of the ridges lie slightly deeper than the faces of the neighbouring tiles. Two gloved hands hold the tile at its edges just in front of the empty place, tilted so that its back is visible: the back is covered with a thin smooth layer of grey adhesive. Below on cardboard lie a square-notched trowel and a few small plastic tile spacers. No text.",
+  "codex": true
+ }
+]

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" font-family="Arial, sans-serif" font-size="16">
+<rect width="900" height="390" fill="#fff"/>
+<text x="150" y="34" font-size="19" text-anchor="middle" fill="#2e7d32" font-weight="bold">Стена ровная</text>
+<path d="M60 60H140V340H60Z" fill="#d7ccc8" stroke="#6d4c41" stroke-width="2"/><rect x="141" y="75" width="16" height="250" rx="2" fill="#90a4ae" stroke="#37474f" stroke-width="1.5"/>
+<text x="420" y="34" font-size="19" text-anchor="middle" fill="#c62828" font-weight="bold">Впадина</text>
+<path d="M330 60H410C410 130 378 150 378 200S410 270 410 340H330Z" fill="#d7ccc8" stroke="#6d4c41" stroke-width="2"/><rect x="411" y="75" width="16" height="250" rx="2" fill="#90a4ae" stroke="#37474f" stroke-width="1.5"/>
+<text x="690" y="34" font-size="19" text-anchor="middle" fill="#c62828" font-weight="bold">Выступ</text>
+<path d="M600 60H680C680 130 708 160 708 200S680 270 680 340H600Z" fill="#d7ccc8" stroke="#6d4c41" stroke-width="2"/><g transform="rotate(-9 708 200)"><rect x="709" y="75" width="16" height="250" rx="2" fill="#90a4ae" stroke="#37474f" stroke-width="1.5"/>
+</g><path d="M388 200H450" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="456" y="196" font-size="16" text-anchor="start" fill="#222">просвет</text>
+<text x="456" y="216" font-size="16" text-anchor="start" fill="#222">в середине</text>
+<text x="745" y="196" font-size="16" text-anchor="start" fill="#222">правило качается,</text>
+<text x="745" y="216" font-size="16" text-anchor="start" fill="#222">просвет с края</text>
+<text x="20" y="372" font-size="15" text-anchor="start" fill="#666">Вид сбоку: стена в разрезе и приложенное к ней длинное правило. Кривизна преувеличена</text>
+</svg>

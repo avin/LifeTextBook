@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 420" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<path d="M60 40V350H560" fill="none" stroke="#9aa3a8" stroke-width="12"/>
+<path d="M66 104L386 344" stroke="#1f7a7a" stroke-width="4"/>
+<path d="M66 344V104M66 344H386" stroke="#2f3437" stroke-width="3"/>
+<path d="M66 322H88V344" fill="none" stroke="#c0392b" stroke-width="3"/>
+<g fill="#c0392b"><circle cx="66" cy="104" r="7"/><circle cx="386" cy="344" r="7"/></g>
+<g font-size="22" fill="#2f3437"><text x="80" y="232">60 см</text><text x="220" y="386" text-anchor="middle">80 см</text><text x="246" y="212" fill="#1f7a7a">ровно 100 см — угол прямой</text></g>
+<g font-size="19" fill="#2f3437"><text x="246" y="70">меньше 100 см — угол острый</text><text x="246" y="98">больше 100 см — угол тупой</text></g>
+</svg>

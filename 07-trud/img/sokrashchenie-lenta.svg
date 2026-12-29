@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="Arial, Helvetica, sans-serif" font-size="15"><rect width="760" height="430" fill="#fff"/>
+<text x="20.0" y="30.0" font-size="18" fill="#222" text-anchor="start" font-weight="bold">Сокращение Инны: что и когда платят</text>
+<text x="20.0" y="53.0" font-size="14" fill="#555" text-anchor="start">Уволена 31 марта 2027 года, средний заработок 70 000 ₽, новая работа с 1 июня</text>
+<rect x="40.0" y="150.0" width="134.0" height="64.0" fill="#dce9f2" rx="0"/>
+<text x="107.0" y="176.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">февраль</text>
+<text x="107.0" y="199.0" font-size="15" fill="#222" text-anchor="middle">зарплата</text>
+<rect x="176.0" y="150.0" width="134.0" height="64.0" fill="#dce9f2" rx="0"/>
+<text x="243.0" y="176.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">март</text>
+<text x="243.0" y="199.0" font-size="15" fill="#222" text-anchor="middle">зарплата</text>
+<rect x="312.0" y="150.0" width="134.0" height="64.0" fill="#7fb38a" rx="0"/>
+<text x="379.0" y="176.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">апрель</text>
+<text x="379.0" y="199.0" font-size="15" fill="#222" text-anchor="middle">70 000 ₽</text>
+<rect x="448.0" y="150.0" width="134.0" height="64.0" fill="#7fb38a" rx="0"/>
+<text x="515.0" y="176.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">май</text>
+<text x="515.0" y="199.0" font-size="15" fill="#222" text-anchor="middle">70 000 ₽</text>
+<rect x="584.0" y="150.0" width="134.0" height="64.0" fill="#eee" rx="0"/>
+<text x="651.0" y="176.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">июнь</text>
+<text x="651.0" y="199.0" font-size="15" fill="#222" text-anchor="middle">новая работа</text>
+<text x="176.0" y="85.0" font-size="14" fill="#222" text-anchor="middle">Не позднее 31 января</text>
+<text x="176.0" y="103.2" font-size="14" fill="#222" text-anchor="middle">уведомление под подпись</text>
+<line x1="44.0" y1="125.0" x2="44.0" y2="140.0" stroke="#b5541c" stroke-width="2"/>
+<path d="M44.0 148.0 L48.3 139.0 L39.7 139.0 Z" fill="#b5541c"/>
+<line x1="44.0" y1="125.0" x2="100.0" y2="112.0" stroke="#b5541c" stroke-width="1.5"/>
+<line x1="312.0" y1="118.0" x2="312.0" y2="240.0" stroke="#b5541c" stroke-width="3"/>
+<text x="318.0" y="85.0" font-size="14" fill="#222" text-anchor="start">31 марта: увольнение. Выплатили зарплату,</text>
+<text x="318.0" y="103.2" font-size="14" fill="#222" text-anchor="start">компенсацию отпуска и 70 000 ₽ пособия</text>
+<line x1="515.0" y1="250.0" x2="515.0" y2="226.0" stroke="#3f7a4c" stroke-width="2"/>
+<path d="M515.0 218.0 L510.7 227.0 L519.3 227.0 Z" fill="#3f7a4c"/>
+<text x="452.0" y="270.0" font-size="14" fill="#222" text-anchor="start">за май деньги приходят по заявлению:</text>
+<text x="452.0" y="288.2" font-size="14" fill="#222" text-anchor="start">подать не позже 15 рабочих дней</text>
+<text x="452.0" y="306.4" font-size="14" fill="#222" text-anchor="start">после конца мая</text>
+<text x="20.0" y="270.0" font-size="14" fill="#222" text-anchor="start">Встать на учёт в службе занятости:</text>
+<text x="20.0" y="288.2" font-size="14" fill="#222" text-anchor="start">в течение 14 рабочих дней после</text>
+<text x="20.0" y="306.4" font-size="14" fill="#222" text-anchor="start">увольнения. Без этого не заплатят</text>
+<text x="20.0" y="324.6" font-size="14" fill="#222" text-anchor="start">за третий месяц</text>
+<line x1="312.0" y1="240.0" x2="272.0" y2="256.0" stroke="#b5541c" stroke-width="1.5"/>
+<rect x="20.0" y="352.0" width="720.0" height="58.0" fill="#fbe9d0" rx="6" stroke="#e39a3b" stroke-width="1.5"/>
+<text x="34.0" y="376.0" font-size="14" fill="#222" text-anchor="start">Если бы работы не было и в июне, третий средний заработок возможен в исключительных</text>
+<text x="34.0" y="396.0" font-size="14" fill="#222" text-anchor="start">случаях, по решению службы занятости.</text>
+</svg>

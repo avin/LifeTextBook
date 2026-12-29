@@ -1,0 +1,83 @@
+[
+ {
+  "file": "osvobodit",
+  "prompt": "Rescue from electric shock at home, side view, dry room with wooden floor. A person lies on the floor on their back, unconscious, clothed; a damaged black appliance cord with a small bare spot lies across the open palm of their hand. A second person, clothed and wearing dry rubber-soled shoes, stands on a dry wooden board at arm's length and uses a long dry wooden broom handle, held with one hand at its far end, to push the cord away from the victim's hand. The rescuer does not touch the victim or the cord. No sparks, no water, no wounds, calm and clear. No text. The board lies fully under both feet of the rescuer. The other end of the stick touches only the cord.",
+  "page": "08-beda/README.md, раздел «Освобождение подробнее»",
+  "codex": true,
+  "note": "после Codex дорисован шнур за палкой до края кадра; --force сотрёт правку"
+ },
+ {
+  "file": "udliniteli",
+  "page": "03-nagruzka/02-udliniteli.md, после «Навсегда.»",
+  "codex": true,
+  "prompt": "Four equal panels in a 2x2 grid showing dangerous uses of extension leads at home. Top left: an extension lead plugged into the socket block of another extension lead, and a cube adapter with several plugs plugged into the second one (a chain). Top right: a cable reel with the cable still tightly wound on the drum, while a heavy tool's plug is inserted in the reel's socket. Bottom left: an extension cord running under a rug, a visible bump, the edge of the rug lifted to show the cord. Bottom right: a socket block lying on the floor behind a sofa in fluffy dust next to a curtain hem touching it. European round sockets and plugs only. A dry label under each panel, exactly: \"цепочка\", \"не размотан\", \"под ковром\", \"в пыли\". No people, no other text, no flames.",
+  "note": "после Codex дорисован обрезанный шнур у тройника; --force сотрёт правку"
+ },
+ {
+  "file": "uzo-knopka",
+  "page": "01-kak-ustroeno/02-shchit.md, раздел «Проверка УЗО раз в месяц»",
+  "prompt": "Close-up of a home electrical distribution board with its plastic front cover closed and in place, only the switch levers and buttons protrude through the slot. In the row, from left to right: one two-module-wide residual current device with a lever in the UP position and a small square test button marked \"Т\", then four narrow single-module circuit breakers with levers UP and no buttons. A dry index finger of an adult presses the test button. No wires visible, no open terminals. The only text is the single letter \"Т\" on the button. The screw terminals of all devices are hidden behind the closed cover.",
+  "codex": true
+ },
+ {
+  "file": "shnur",
+  "page": "03-nagruzka/02-udliniteli.md, после абзаца о ремонте изолентой",
+  "codex": true,
+  "prompt": "Four pieces of appliance power cord shown one under another on an off-white background, each with a different defect, large close-ups. 1 (top): cord torn at the place where it enters the plug, outer sheath pulled out of the plug body, inner coloured insulated cores visible. 2: cord with cracked, dried outer sheath, inner cores visible through the cracks. 3: cord crushed flat and frayed in the middle, a little bare copper visible. 4 (bottom): cord with a clumsy lump of black electrical tape wrapped around the middle. None of the cords is plugged in. Labels to the right of each cord, exactly: \"оторван у вилки\", \"трещины\", \"видна медь\", \"изолента\". No hands, no other text.",
+  "note": "после Codex убрана жёлто-зелёная жила у вилки без заземления; --force сотрёт правку"
+ },
+ {
+  "file": "peregrev",
+  "page": "04-priznaki-bedy.md, после таблицы",
+  "panels": [
+   {
+    "prompt": "A white round European wall socket on a light wall, front view, close-up. The plastic around the right hole is scorched brown and slightly melted, a sooty stain spreads above it.",
+    "caption": "розетка потемнела",
+    "seed": 1
+   },
+   {
+    "prompt": "A white European mains plug with two round metal pins lying on a light table, close-up. One pin is blackened, the plastic around the base of this pin is brown and melted.",
+    "caption": "вилка оплавилась",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "file": "pribory",
+  "page": "07-otklyuchenie-i-proverka.md, раздел «Чем проверяют»",
+  "panels": [
+   {
+    "prompt": "A two-pole voltage tester: two separate insulated handles with finger guards and thin metal probe tips, joined by one flexible cable, a column of small indicator lights on one handle. Lying on a table, seen from above.",
+    "caption": "двухполюсный указатель",
+    "seed": 1
+   },
+   {
+    "prompt": "A small mains tester screwdriver with a transparent plastic handle, a tiny neon lamp and spring inside the handle, thin flat blade. Lying on a table, seen from above.",
+    "caption": "индикаторная отвёртка",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "file": "obogrevatel",
+  "page": "06-po-domu/02-obogrevateli.md, после первого абзаца или списка правил",
+  "panels": [
+   {
+    "prompt": "A white electric oil-filled radiator heater on wheels standing in a bedroom right against a long curtain and a bed with a hanging blanket, a towel is drying on top of the heater.",
+    "caption": "так нельзя",
+    "seed": 1
+   },
+   {
+    "prompt": "A white electric oil-filled radiator heater on wheels standing on a bare wooden floor in an empty room with a plain light wall, plenty of empty space around it.",
+    "caption": "так можно",
+    "seed": 1
+   }
+  ]
+ },
+ {
+  "file": "probki",
+  "page": "04-priznaki-bedy.md, после абзаца «Пробки»",
+  "prompt": "An old screw-in automatic fuse for a home electrical panel standing on a table, close-up: round black bakelite body, brass Edison screw base below, one large white button and one small red button on its top face.",
+  "seed": 1
+ }
+]

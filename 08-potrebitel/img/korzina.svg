@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 370" font-family="Arial, sans-serif" font-size="16">
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e7d32"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1565c0"/></marker></defs>
+<rect width="820" height="370" fill="#fff"/>
+<rect x="20" y="20" width="480" height="330" rx="12" fill="#fafafa" stroke="#888" stroke-width="1.5" />
+<text x="45" y="58" font-size="20" text-anchor="start" fill="#222" font-weight="bold">Корзина</text>
+<rect x="45" y="85" width="24" height="24" rx="4" fill="#26a69a" stroke="#00796b" stroke-width="1.5" />
+<path d="M50 97l5 6l9 -12" fill="none" stroke="#fff" stroke-width="3"  />
+<text x="85" y="104" font-size="17" text-anchor="start" fill="#222">Ноутбук</text>
+<text x="475" y="104" font-size="17" text-anchor="end" fill="#222">54 990 ₽</text>
+<rect x="35" y="125" width="450" height="148" rx="8" fill="#ffebee" stroke="none" stroke-width="1.5" />
+<rect x="45" y="135" width="24" height="24" rx="4" fill="#26a69a" stroke="#00796b" stroke-width="1.5" />
+<path d="M50 147l5 6l9 -12" fill="none" stroke="#fff" stroke-width="3"  />
+<text x="85" y="154" font-size="17" text-anchor="start" fill="#222">Настройка</text>
+<text x="475" y="154" font-size="17" text-anchor="end" fill="#222">4 990 ₽</text>
+<rect x="45" y="185" width="24" height="24" rx="4" fill="#26a69a" stroke="#00796b" stroke-width="1.5" />
+<path d="M50 197l5 6l9 -12" fill="none" stroke="#fff" stroke-width="3"  />
+<text x="85" y="204" font-size="17" text-anchor="start" fill="#222">Страховка экрана</text>
+<text x="475" y="204" font-size="17" text-anchor="end" fill="#222">2 490 ₽</text>
+<rect x="45" y="235" width="24" height="24" rx="4" fill="#26a69a" stroke="#00796b" stroke-width="1.5" />
+<path d="M50 247l5 6l9 -12" fill="none" stroke="#fff" stroke-width="3"  />
+<text x="85" y="254" font-size="17" text-anchor="start" fill="#222">Продлённая гарантия</text>
+<text x="475" y="254" font-size="17" text-anchor="end" fill="#222">6 990 ₽</text>
+<path d="M40 285H480" fill="none" stroke="#888" stroke-width="1"  />
+<text x="45" y="325" font-size="19" text-anchor="start" fill="#222" font-weight="bold">Итого</text>
+<text x="475" y="325" font-size="20" text-anchor="end" fill="#222" font-weight="bold">69 460 ₽</text>
+<path d="M545 200H492" fill="none" stroke="#c62828" stroke-width="2.5" marker-end="url(#r)" />
+<text x="555" y="170" font-size="17" text-anchor="start" fill="#c62828">Галочки уже стоят, хотя вы</text>
+<text x="555" y="191" font-size="17" text-anchor="start" fill="#c62828">ничего не выбирали.</text>
+<text x="555" y="212" font-size="17" text-anchor="start" fill="#c62828">Это не ваше согласие:</text>
+<text x="555" y="233" font-size="17" text-anchor="start" fill="#c62828">снимите все три</text>
+<text x="555" y="308" font-size="18" text-anchor="start" fill="#222" font-weight="bold">Без них платить</text>
+<text x="555" y="330" font-size="18" text-anchor="start" fill="#222" font-weight="bold">54 990 ₽</text>
+</svg>

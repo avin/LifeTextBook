@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" font-family="Arial, Helvetica, sans-serif" font-size="15"><rect width="760" height="390" fill="#fff"/>
+<text x="20.0" y="30.0" font-size="18" fill="#222" text-anchor="start" font-weight="bold">Инга отдала 50 000 ₽ за мотоцикл, и сделка сорвалась</text>
+<text x="20.0" y="53.0" font-size="14" fill="#555" text-anchor="start">Что с деньгами, если второй стороне не причинён доказанный убыток</text>
+<rect x="170.0" y="75.0" width="280.0" height="36.0" fill="#2f6f9f" rx="4"/>
+<text x="310.0" y="99.0" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">Аванс</text>
+<rect x="460.0" y="75.0" width="280.0" height="36.0" fill="#e39a3b" rx="4"/>
+<text x="600.0" y="99.0" font-size="17" fill="#222" text-anchor="middle" font-weight="bold">Задаток</text>
+<text x="20.0" y="165.0" font-size="15" fill="#222" text-anchor="start" font-weight="bold">Передумала</text>
+<text x="20.0" y="184.5" font-size="15" fill="#222" text-anchor="start" font-weight="bold">Инга</text>
+<text x="20.0" y="285.0" font-size="15" fill="#222" text-anchor="start" font-weight="bold">Продал другому</text>
+<text x="20.0" y="304.5" font-size="15" fill="#222" text-anchor="start" font-weight="bold">продавец</text>
+<rect x="170.0" y="122.0" width="280.0" height="108.0" fill="#dce9f2" rx="4"/>
+<text x="186.0" y="152.0" font-size="17" fill="#222" text-anchor="start" font-weight="bold">Инге 50 000 ₽</text>
+<text x="186.0" y="174.0" font-size="14" fill="#555" text-anchor="start">возвращают</text>
+<rect x="186.0" y="190.0" width="120.0" height="24.0" fill="#7fb38a" rx="3"/>
+<text x="246.0" y="207.0" font-size="14" fill="#222" text-anchor="middle">50 000</text>
+<rect x="460.0" y="122.0" width="280.0" height="108.0" fill="#fbe9d0" rx="4"/>
+<text x="476.0" y="152.0" font-size="17" fill="#222" text-anchor="start" font-weight="bold">Инге 0 ₽</text>
+<text x="476.0" y="174.0" font-size="14" fill="#555" text-anchor="start">50 000 ₽ остаются продавцу</text>
+<rect x="476.0" y="190.0" width="120.0" height="24.0" fill="none" rx="3" stroke="#555" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="536.0" y="207.0" font-size="14" fill="#555" text-anchor="middle">0</text>
+<rect x="170.0" y="242.0" width="280.0" height="108.0" fill="#dce9f2" rx="4"/>
+<text x="186.0" y="272.0" font-size="17" fill="#222" text-anchor="start" font-weight="bold">Инге 50 000 ₽</text>
+<text x="186.0" y="294.0" font-size="14" fill="#555" text-anchor="start">возвращают</text>
+<rect x="186.0" y="310.0" width="120.0" height="24.0" fill="#7fb38a" rx="3"/>
+<text x="246.0" y="327.0" font-size="14" fill="#222" text-anchor="middle">50 000</text>
+<rect x="460.0" y="242.0" width="280.0" height="108.0" fill="#fbe9d0" rx="4"/>
+<text x="476.0" y="272.0" font-size="17" fill="#222" text-anchor="start" font-weight="bold">Инге 100 000 ₽</text>
+<text x="476.0" y="294.0" font-size="14" fill="#555" text-anchor="start">свои 50 000 ₽ и ещё столько же</text>
+<rect x="476.0" y="310.0" width="120.0" height="24.0" fill="#7fb38a" rx="3"/>
+<text x="536.0" y="327.0" font-size="14" fill="#222" text-anchor="middle">50 000</text>
+<rect x="602.0" y="310.0" width="120.0" height="24.0" fill="#b5541c" rx="3"/>
+<text x="662.0" y="327.0" font-size="14" fill="#fff" text-anchor="middle">+50 000</text>
+<text x="20.0" y="380.0" font-size="14" fill="#555" text-anchor="start">Слово «задаток» должно стоять в письменном соглашении. Иначе это аванс.</text>
+</svg>

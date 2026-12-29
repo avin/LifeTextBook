@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" font-family="Arial, sans-serif" font-size="17">
+<rect width="860" height="430" fill="#fff"/>
+<rect x="80" y="14" width="330" height="42" rx="8" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="245" y="41" text-anchor="middle">бачок</text>
+<ellipse cx="245" cy="235" rx="185" ry="180" fill="#fafafa" stroke="#555" stroke-width="2"/>
+<ellipse cx="245" cy="240" rx="145" ry="145" fill="#e8ecee" stroke="#777" stroke-width="2"/>
+<ellipse cx="245" cy="315" rx="72" ry="50" fill="#90caf9" stroke="#1565c0" stroke-width="2"/>
+<path d="M205 101C203 150 209 190 212 271M285 101C288 160 280 210 277 270" fill="none" stroke="#42a5f5" stroke-width="4" stroke-dasharray="14 7"/>
+<rect x="180" y="125" width="130" height="95" fill="#fff" stroke="#777" stroke-width="1.5"/>
+<path d="M188 126C186 160 190 190 184 219H306C300 190 306 160 302 126Z" fill="#b3d4ea"/>
+<g stroke="#222" stroke-width="1.5"><path d="M310 150H470"/><path d="M310 198H470"/><path d="M317 315H470"/><path d="M284 245H470"/></g>
+<text x="478" y="155">полоска бумаги на задней стенке,</text><text x="478" y="176">воды в чаше не касается</text>
+<text x="478" y="204" font-weight="bold" fill="#c62828">намокла: бачок подтекает</text>
+<text x="478" y="251">струйка из бачка, на глаз почти не видна</text>
+<text x="478" y="321">вода в чаше стоит всегда</text>
+<text x="478" y="60" font-weight="bold" font-size="19">Через полчаса после смыва</text>
+</svg>

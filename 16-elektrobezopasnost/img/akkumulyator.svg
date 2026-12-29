@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 250" font-family="Arial, sans-serif">
+<rect width="850" height="250" fill="#fff"/><defs><marker id="a" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#00796b"/></marker><marker id="b" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#1565c0"/></marker></defs>
+<text x="210" y="34" font-size="19" text-anchor="middle" font-weight="700" fill="#222">Исправный, вид сбоку</text>
+<text x="630" y="34" font-size="19" text-anchor="middle" font-weight="700" fill="#222">Аккумулятор вздулся</text>
+<rect x="50" y="140" width="320" height="34" rx="14" fill="#cfd8dc" stroke="#333" stroke-width="3"/>
+<rect x="56" y="132" width="308" height="10" rx="4" fill="#263238" stroke="#333" stroke-width="2"/>
+<rect x="120" y="150" width="170" height="14" rx="3" fill="#b0bec5" stroke="#333" stroke-width="2"/>
+<path d="M20 176 H400" fill="none" stroke="#aaa" stroke-width="3" />
+<text x="210" y="215" font-size="15" text-anchor="middle" font-weight="400" fill="#222">экран прижат, корпус ровный</text>
+<path d="M470 158 Q470 140 486 140 H774 Q790 140 790 158 Q790 176 770 178 Q630 206 490 178 Q470 176 470 158 Z" fill="#cfd8dc" stroke="#333" stroke-width="3" />
+<path d="M540 156 Q545 116 625 106 Q710 112 716 156 Q700 180 628 182 Q552 180 540 156 Z" fill="#eceff1" stroke="#c62828" stroke-width="3" />
+<path d="M476 136 Q560 128 640 98 Q720 72 786 62 L788 72 Q722 84 644 109 Q562 138 477 145 Z" fill="#263238" stroke="#333" stroke-width="2" />
+<path d="M430 195 H830" fill="none" stroke="#aaa" stroke-width="3" />
+<text x="630" y="152" font-size="14" text-anchor="middle" font-weight="400" fill="#c62828">вздутие</text>
+<path d="M770 105 L800 120" fill="none" stroke="#888" stroke-width="1.5" />
+<text x="806" y="136" font-size="15" text-anchor="middle" font-weight="400" fill="#222">щель</text>
+<text x="630" y="228" font-size="15" text-anchor="middle" font-weight="400" fill="#222">экран приподнялся, спинка выгнулась</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1f7a7a"/></marker></defs>
+<path d="M120 150H250V250H300Q340 250 360 232H690Q712 232 712 205Q712 178 690 178H380Q350 178 330 140Q290 82 215 86Q150 92 120 150Z" fill="#cfd6da" stroke="#2f3437" stroke-width="3" stroke-linejoin="round"/>
+<path d="M128 250H312V288Q250 318 190 306Q145 294 128 250Z" fill="#e2b04a" stroke="#2f3437" stroke-width="3" stroke-linejoin="round"/>
+<rect x="262" y="206" width="38" height="40" rx="4" fill="#8d989e" stroke="#2f3437" stroke-width="2"/><path d="M264 216L298 210M264 226L298 220M264 236L298 230" stroke="#2f3437" stroke-width="2"/>
+<polygon points="248,200 219,250 161,250 132,200 161,150 219,150" fill="#9fb4bd" stroke="#2f3437" stroke-width="3"/><circle cx="190" cy="200" r="27" fill="#fff" stroke="#2f3437" stroke-width="2.5"/>
+<path d="M640 245Q632 300 596 340" fill="none" stroke="#1f7a7a" stroke-width="7" marker-end="url(#a)"/>
+<g font-size="20" fill="#2f3437"><text x="60" y="50">неподвижная губка держит нагрузку</text><text x="60" y="362">подвижная губка — с той стороны, куда идёт рукоятка</text><text x="655" y="285">тянем</text></g>
+<path d="M200 60V84M180 340V308" stroke="#777" stroke-width="1.5"/>
+</svg>

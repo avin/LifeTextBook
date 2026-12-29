@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 385" font-family="Arial, sans-serif" font-size="16">
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e7d32"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1565c0"/></marker></defs>
+<rect width="900" height="385" fill="#fff"/>
+<text x="70" y="32" font-size="18" text-anchor="start" fill="#222" font-weight="bold">Куда уходит платёж 70 100 ₽ в месяц: 4,5 млн ₽ на 25 лет под 18,5 %</text>
+<rect x="75" y="72.76568585409834" width="32" height="247.23431414590166" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="75" y="70" width="32" height="2.7656858540983364" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<text x="91.0" y="342" font-size="15" text-anchor="middle" fill="#222">1</text>
+<rect x="107" y="73.32303027536429" width="32" height="246.6769697246357" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="107" y="70" width="32" height="3.323030275364289" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="139" y="73.99269143117763" width="32" height="246.00730856882237" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="139" y="70" width="32" height="3.992691431177633" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="171" y="74.79730352828409" width="32" height="245.2026964717159" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="171" y="70" width="32" height="4.79730352828409" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="203" y="75.76406204666259" width="32" height="244.2359379533374" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="203" y="70" width="32" height="5.764062046662588" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<text x="219.0" y="342" font-size="15" text-anchor="middle" fill="#222">5</text>
+<rect x="235" y="76.9256429329291" width="32" height="243.0743570670709" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="235" y="70" width="32" height="6.925642932929094" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="267" y="78.32130703072542" width="32" height="241.67869296927458" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="267" y="70" width="32" height="8.321307030725421" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="299" y="79.99822707728211" width="32" height="240.0017729227179" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="299" y="70" width="32" height="9.99822707728211" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="331" y="82.01308211796419" width="32" height="237.9869178820358" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="331" y="70" width="32" height="12.013082117964188" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="363" y="84.43397322919986" width="32" height="235.56602677080014" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="363" y="70" width="32" height="14.433973229199864" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<text x="379.0" y="342" font-size="15" text-anchor="middle" fill="#222">10</text>
+<rect x="395" y="87.34272530025515" width="32" height="232.65727469974485" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="395" y="70" width="32" height="17.342725300255154" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="427" y="90.83765267290727" width="32" height="229.16234732709273" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="427" y="70" width="32" height="20.837652672907268" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="459" y="95.0368821162341" width="32" height="224.9631178837659" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="459" y="70" width="32" height="25.036882116234096" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="491" y="100.08234545137685" width="32" height="219.91765454862315" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="491" y="70" width="32" height="30.082345451376852" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="523" y="106.14457677496509" width="32" height="213.8554232250349" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="523" y="70" width="32" height="36.14457677496509" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<text x="539.0" y="342" font-size="15" text-anchor="middle" fill="#222">15</text>
+<rect x="555" y="113.42847642491748" width="32" height="206.57152357508252" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="555" y="70" width="32" height="43.42847642491748" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="587" y="122.18023650773358" width="32" height="197.81976349226642" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="587" y="70" width="32" height="52.18023650773358" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="619" y="132.6956620665789" width="32" height="187.3043379334211" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="619" y="70" width="32" height="62.695662066578905" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="651" y="145.33016914141606" width="32" height="174.66983085858394" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="651" y="70" width="32" height="75.33016914141606" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="683" y="160.51079765053348" width="32" height="159.48920234946652" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="683" y="70" width="32" height="90.51079765053348" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<text x="699.0" y="342" font-size="15" text-anchor="middle" fill="#222">20</text>
+<rect x="715" y="178.7506451227625" width="32" height="141.2493548772375" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="715" y="70" width="32" height="108.7506451227625" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="747" y="200.6662091331964" width="32" height="119.3337908668036" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="747" y="70" width="32" height="130.6662091331964" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="779" y="226.99822460792515" width="32" height="93.00177539207485" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="779" y="70" width="32" height="156.99822460792515" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="811" y="258.63670028809645" width="32" height="61.36329971190352" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="811" y="70" width="32" height="188.63670028809648" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<rect x="843" y="296.6510005730657" width="32" height="23.34899942693429" rx="0" fill="#ef9a9a" stroke="none" stroke-width="1.5" />
+<rect x="843" y="70" width="32" height="226.65100057306572" rx="0" fill="#66bb6a" stroke="none" stroke-width="1.5" />
+<text x="859.0" y="342" font-size="15" text-anchor="middle" fill="#222">25</text>
+<path d="M70 320H880" fill="none" stroke="#222" stroke-width="2"  />
+<text x="470" y="366" font-size="16" text-anchor="middle" fill="#666">год выплат</text>
+<text x="200" y="220" font-size="19" text-anchor="start" fill="#7f1d1d" font-weight="bold">проценты банку</text>
+<text x="866" y="100" font-size="17" text-anchor="end" fill="#123d16" font-weight="bold">погашение долга</text>
+</svg>

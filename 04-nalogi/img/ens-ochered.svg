@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" font-family="Arial, Helvetica, sans-serif" font-size="15"><rect width="760" height="350" fill="#fff"/>
+<text x="20.0" y="30.0" font-size="18" fill="#222" text-anchor="start" font-weight="bold">Почему за машину заплатили, а долг за неё остался</text>
+<rect x="20.0" y="110.0" width="170.0" height="84.0" fill="#dce9f2" rx="6" stroke="#2f6f9f" stroke-width="1.5"/>
+<text x="105.0" y="137.8" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">Ваш платёж</text>
+<text x="105.0" y="157.2" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">3 075 ₽</text>
+<text x="105.0" y="176.8" font-size="15" fill="#222" text-anchor="middle">«за машину»</text>
+<rect x="270.0" y="100.0" width="190.0" height="104.0" fill="#e0efe3" rx="6" stroke="#3f7a4c" stroke-width="1.5"/>
+<text x="365.0" y="128.0" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">Единый налоговый</text>
+<text x="365.0" y="147.5" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">счёт</text>
+<text x="365.0" y="167.0" font-size="15" fill="#222" text-anchor="middle">делит сам, по порядку,</text>
+<text x="365.0" y="186.5" font-size="15" fill="#222" text-anchor="middle">заданному законом</text>
+<line x1="192.0" y1="152.0" x2="259.0" y2="152.0" stroke="#2f6f9f" stroke-width="3"/>
+<path d="M267.0 152.0 L258.0 147.7 L258.0 156.3 Z" fill="#2f6f9f"/>
+<rect x="540.0" y="60.0" width="200.0" height="74.0" fill="#e0efe3" rx="6" stroke="#3f7a4c" stroke-width="1.5"/>
+<text x="640.0" y="92.5" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">1. Старый долг за гараж</text>
+<text x="640.0" y="112.0" font-size="15" fill="#222" text-anchor="middle">1 200 ₽ из 1 200 ₽</text>
+<rect x="540.0" y="180.0" width="200.0" height="92.0" fill="#f6ddd0" rx="6" stroke="#b5541c" stroke-width="1.5"/>
+<text x="640.0" y="212.7" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">2. Налог на машину</text>
+<text x="640.0" y="230.9" font-size="14" fill="#222" text-anchor="middle">досталось 1 875 ₽ из 3 075 ₽</text>
+<text x="640.0" y="249.1" font-size="14" fill="#222" text-anchor="middle">не хватает 1 200 ₽</text>
+<line x1="462.0" y1="135.0" x2="529.8" y2="103.4" stroke="#3f7a4c" stroke-width="3"/>
+<path d="M537.0 100.0 L527.0 99.9 L530.7 107.7 Z" fill="#3f7a4c"/>
+<line x1="462.0" y1="170.0" x2="530.3" y2="215.6" stroke="#b5541c" stroke-width="3"/>
+<path d="M537.0 220.0 L531.9 211.4 L527.1 218.6 Z" fill="#b5541c"/>
+<text x="20.0" y="305.0" font-size="14" fill="#555" text-anchor="start">Назначение платежа на очередь не влияет. Перед оплатой смотрите на сальдо счёта: в этом примере</text>
+<text x="20.0" y="325.0" font-size="14" fill="#555" text-anchor="start">надо было внести 1 200 + 3 075 = 4 275 ₽. Пени здесь не показаны.</text>
+</svg>

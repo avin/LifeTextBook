@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" font-family="Arial, sans-serif">
+<defs><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f6690"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d1603d"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a7a7a"/></marker><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker><marker id="n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2e7d32"/></marker></defs>
+<rect width="800" height="350" fill="#fff"/>
+<path d="M40 170L766 170" fill="none" stroke="#7a7a7a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M40 164L40 176" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M82 167L82 173" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M124 167L124 173" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M166 167L166 173" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M208 167L208 173" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M250 164L250 176" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M292 167L292 173" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M334 167L334 173" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M376 164L376 176" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M418 167L418 173" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M460 167L460 173" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M502 167L502 173" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M544 167L544 173" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M586 167L586 173" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M628 167L628 173" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M670 167L670 173" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M712 164L712 176" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M754 167L754 173" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="40" y="194.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">подъём</text>
+<text x="250" y="194.0" font-size="14" text-anchor="middle" fill="#7a7a7a">полдень</text>
+<text x="376" y="194.0" font-size="14" text-anchor="middle" fill="#7a7a7a">15:00</text>
+<text x="712" y="194.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">отбой</text>
+<rect x="40" y="105" width="84" height="34" rx="5" fill="#fbeec2" stroke="none" stroke-width="1.5"/>
+<text x="40" y="62.0" font-size="15" text-anchor="start" fill="#222">побыть</text>
+<text x="40" y="81.2" font-size="15" text-anchor="start" fill="#222">на дневном свету</text>
+<rect x="40" y="215" width="210" height="30" rx="5" fill="#e6d8c8" stroke="none" stroke-width="1.5"/>
+<text x="145" y="235.0" font-size="15" text-anchor="middle" fill="#222">кофе только здесь</text>
+<rect x="250" y="215" width="126" height="30" rx="5" fill="#e3edf4" stroke="none" stroke-width="1.5"/>
+<text x="313" y="264.0" font-size="15" text-anchor="middle" fill="#222">совсем невмоготу:</text>
+<text x="313" y="283.2" font-size="15" text-anchor="middle" fill="#222">сон минут на двадцать</text>
+<rect x="124" y="105" width="483" height="34" rx="5" fill="#e4efe4" stroke="none" stroke-width="1.5"/>
+<text x="365.5" y="127.0" font-size="15" text-anchor="middle" fill="#222">двигаться</text>
+<rect x="670" y="105" width="42" height="34" rx="5" fill="#d9d6e8" stroke="none" stroke-width="1.5"/>
+<text x="734" y="62.0" font-size="15" text-anchor="end" fill="#222">последний час:</text>
+<text x="734" y="81.2" font-size="15" text-anchor="end" fill="#222">тише и темнее</text>
+<rect x="565" y="215" width="147" height="30" rx="5" fill="#fae6df" stroke="#d1603d" stroke-width="1.2"/>
+<text x="643.5" y="264.0" font-size="15" text-anchor="middle" fill="#222">без плотного ужина,</text>
+<text x="643.5" y="283.2" font-size="15" text-anchor="middle" fill="#222">алкоголя и никотина</text>
+<text x="400" y="320.0" font-size="15" text-anchor="middle" fill="#7a7a7a">Подъём всегда в одно время. Ложитесь, когда клонит в сон. Часы на схеме для примера.</text>
+</svg>

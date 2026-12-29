@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 436" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="436" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">«Расскажите о сложном клиенте»: ответ из четырёх частей</text>
+<rect x="20" y="52" width="720" height="62" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="38" y="89" font-size="18" fill="#1f6f78" font-weight="bold">Ситуация</text>
+<text x="170" y="78.8" font-size="16" fill="#222222">Клиент третий день без интернета, говорил уже с двумя операторами,</text>
+<text x="170" y="99.28" font-size="16" fill="#222222">кричит.</text>
+<rect x="20" y="124" width="720" height="48" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="38" y="154" font-size="18" fill="#1f6f78" font-weight="bold">Задача</text>
+<text x="170" y="154" font-size="16" fill="#222222">Понять, что с его заявкой, и успокоить разговор.</text>
+<rect x="20" y="182" width="720" height="130" rx="6" fill="#fbeedd" stroke="#b85f14" stroke-width="2.5"/>
+<text x="38" y="253" font-size="18" fill="#b85f14" font-weight="bold">Действие</text>
+<text x="170" y="232.6" font-size="16" fill="#222222">Дал договорить. Проверил заявку: её закрыли по ошибке. Открыл</text>
+<text x="170" y="253.08" font-size="16" fill="#222222">новую, созвонился с инженером, назвал клиенту точное время.</text>
+<text x="170" y="273.56" font-size="16" fill="#222222">Вечером перезвонил сам.</text>
+<rect x="20" y="322" width="720" height="62" rx="6" fill="#e3f1f2" stroke="#1f6f78" stroke-width="1.5"/>
+<text x="38" y="359" font-size="18" fill="#1f6f78" font-weight="bold">Результат</text>
+<text x="170" y="348.8" font-size="16" fill="#222222">Интернет заработал. Теперь перед концом разговора всегда проверяю,</text>
+<text x="170" y="369.28" font-size="16" fill="#222222">видна ли заявка.</text>
+<text x="20" y="414" font-size="15" fill="#666666">Высота полосы подсказывает, чему отдать больше времени: вашим действиям.</text>
+</svg>

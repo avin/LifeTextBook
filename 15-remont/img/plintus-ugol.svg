@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Arial, sans-serif" font-size="16">
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker>
+</defs>
+<rect width="760" height="360" fill="#fff"/>
+<text x="190" y="30" text-anchor="middle" font-weight="bold">Внутренний угол</text>
+<text x="590" y="30" text-anchor="middle" font-weight="bold">Внешний угол</text>
+<path d="M30 60H350V100H70V310H30z" fill="#ddd6c9" stroke="#444" stroke-width="1.5"/>
+<text x="215" y="86" text-anchor="middle" >стена</text>
+<path d="M70 100H350V130H100z" fill="#e6cf9f" stroke="#444" stroke-width="1.5"/>
+<path d="M70 100L100 130V310H70z" fill="#e6cf9f" stroke="#444" stroke-width="1.5"/>
+<path d="M100 130L350 130" stroke="#1f7a7a" stroke-width="5" fill="none" />
+<path d="M100 130L100 310" stroke="#1f7a7a" stroke-width="5" fill="none" />
+<text x="120" y="165" text-anchor="start" >лицевая сторона короче</text>
+<path d="M430 310V200H650V310z" fill="#ddd6c9" stroke="none"/>
+<path d="M430 200H650V310" fill="none" stroke="#444" stroke-width="1.5"/>
+<text x="540" y="260" text-anchor="middle" >стена</text>
+<path d="M430 200H650L680 170H430z" fill="#e6cf9f" stroke="#444" stroke-width="1.5"/>
+<path d="M650 200L680 170V310H650z" fill="#e6cf9f" stroke="#444" stroke-width="1.5"/>
+<path d="M430 170H680V310" fill="none" stroke="#1f7a7a" stroke-width="5"/>
+<text x="550" y="150" text-anchor="middle" >лицевая сторона длиннее</text>
+<text x="30" y="345" text-anchor="start" fill="#555">Вид сверху. Зелёным выделена лицевая сторона планок, рез под 45°.</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="40" y="110" width="720" height="120" fill="#ecd3a8" stroke="#2f3437" stroke-width="2"/>
+<rect x="470" y="111" width="16" height="118" fill="#c0392b" fill-opacity=".35"/>
+<path d="M470 110V230" stroke="#2f3437" stroke-width="2.5"/>
+<path d="M452 146L470 112L488 146" fill="none" stroke="#1f7a7a" stroke-width="4"/>
+<path d="M600 145L650 195M650 145L600 195" stroke="#2f3437" stroke-width="4"/>
+<g font-size="19" fill="#2f3437"><text x="230" y="177" text-anchor="middle">нужная часть</text><text x="625" y="222" text-anchor="middle">отход</text>
+<text x="470" y="40" text-anchor="middle">остриё галочки точно на размере</text><text x="300" y="280" text-anchor="middle">линия отреза</text><text x="640" y="280" text-anchor="middle">пропил 1–3 мм, со стороны отхода</text></g>
+<g stroke="#777" stroke-width="1.5" fill="none"><path d="M470 50V104"/><path d="M365 273L467 226"/><path d="M500 262L480 220"/></g>
+<path d="M40 78V104M40 91H464" stroke="#777" stroke-width="1.5"/><text x="250" y="82" text-anchor="middle" font-size="19" fill="#2f3437">размер детали</text>
+</svg>

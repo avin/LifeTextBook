@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 550" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="550" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" fill="#222222" font-weight="bold">Обращение, на которое можно ответить по делу</text>
+<rect x="20" y="50" width="400" height="486" rx="2" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="404" y="78" font-size="15" fill="#222222" text-anchor="end">В администрацию</text>
+<text x="404" y="97.2" font-size="15" fill="#222222" text-anchor="end">города Заречного</text>
+<text x="404" y="122" font-size="15" fill="#222222" text-anchor="end">от Смирновой Ольги Игоревны</text>
+<text x="404" y="141.2" font-size="15" fill="#222222" text-anchor="end">адрес, телефон, эл. почта</text>
+<text x="220" y="190" font-size="15" fill="#222222" font-weight="bold" text-anchor="middle">Обращение о неработающем освещении</text>
+<text x="36" y="226" font-size="15" fill="#222222">Во дворе дома 5 по улице Садовой</text>
+<text x="36" y="245.2" font-size="15" fill="#222222">с 3 февраля 2027 года не горят три фонаря.</text>
+<text x="36" y="264.4" font-size="15" fill="#222222">7 февраля на льду упал человек.</text>
+<text x="36" y="310" font-size="15" fill="#222222">Прошу:</text>
+<text x="36" y="329.2" font-size="15" fill="#222222">1. Восстановить освещение.</text>
+<text x="36" y="348.4" font-size="15" fill="#222222">2. Сообщить дату окончания работ.</text>
+<text x="36" y="367.6" font-size="15" fill="#222222">3. Если фонари обслуживает другая</text>
+<text x="36" y="386.8" font-size="15" fill="#222222">    организация, передать ей обращение.</text>
+<text x="36" y="434" font-size="15" fill="#222222">Приложение: фотографии, 3 шт.</text>
+<text x="36" y="500" font-size="15" fill="#222222">9 февраля 2027 года</text>
+<text x="404" y="500" font-size="15" fill="#222222" text-anchor="end">Смирнова О. И.</text>
+<path d="M205 502 q12 -26 18 -4 q6 -20 14 -2 q8 -12 26 0" fill="none" stroke="#1d3f8f" stroke-width="2"/>
+<polyline points="424 84 446 84" fill="none" stroke="#1f6f78" stroke-width="1.5"/>
+<circle cx="460" cy="84" r="12" fill="#1f6f78"/>
+<text x="460" y="89.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<text x="482" y="90" font-size="16" fill="#222222">Кому: орган, который решает.</text>
+<polyline points="424 128 446 128" fill="none" stroke="#1f6f78" stroke-width="1.5"/>
+<circle cx="460" cy="128" r="12" fill="#1f6f78"/>
+<text x="460" y="133.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<text x="482" y="124" font-size="16" fill="#222222">От кого и куда ответить. Без</text>
+<text x="482" y="144.48" font-size="16" fill="#222222">этого ответа не будет.</text>
+<polyline points="424 186 446 186" fill="none" stroke="#1f6f78" stroke-width="1.5"/>
+<circle cx="460" cy="186" r="12" fill="#1f6f78"/>
+<text x="460" y="191.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="482" y="192" font-size="16" fill="#222222">О чём письмо, одной строкой.</text>
+<polyline points="424 242 446 242" fill="none" stroke="#1f6f78" stroke-width="1.5"/>
+<circle cx="460" cy="242" r="12" fill="#1f6f78"/>
+<text x="460" y="247.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<text x="482" y="238" font-size="16" fill="#222222">Что случилось: место, даты,</text>
+<text x="482" y="258.48" font-size="16" fill="#222222">факты без оценок.</text>
+<polyline points="424 342 446 342" fill="none" stroke="#1f6f78" stroke-width="1.5"/>
+<circle cx="460" cy="342" r="12" fill="#1f6f78"/>
+<text x="460" y="347.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">5</text>
+<text x="482" y="328" font-size="16" fill="#222222">Просьбы списком. На каждую</text>
+<text x="482" y="348.48" font-size="16" fill="#222222">можно ответить «да», «нет» или</text>
+<text x="482" y="368.96" font-size="16" fill="#222222">датой.</text>
+<polyline points="424 430 446 430" fill="none" stroke="#1f6f78" stroke-width="1.5"/>
+<circle cx="460" cy="430" r="12" fill="#1f6f78"/>
+<text x="460" y="435.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">6</text>
+<text x="482" y="436" font-size="16" fill="#222222">Копии и фото, а не оригиналы.</text>
+<polyline points="424 496 446 496" fill="none" stroke="#1f6f78" stroke-width="1.5"/>
+<circle cx="460" cy="496" r="12" fill="#1f6f78"/>
+<text x="460" y="501.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">7</text>
+<text x="482" y="482" font-size="16" fill="#222222">Дата и подпись. Второй</text>
+<text x="482" y="502.48" font-size="16" fill="#222222">экземпляр с отметкой о приёме</text>
+<text x="482" y="522.96" font-size="16" fill="#222222">оставьте себе.</text>
+</svg>

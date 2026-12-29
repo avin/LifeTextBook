@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" font-family="Arial, Helvetica, sans-serif" font-size="15"><rect width="760" height="390" fill="#fff"/>
+<text x="20.0" y="30.0" font-size="18" fill="#222" text-anchor="start" font-weight="bold">Редкие траты Ани: рывками, а взнос ровный</text>
+<text x="20.0" y="53.0" font-size="14" fill="#555" text-anchor="start">Тыс. рублей по месяцам; деление билетов поровну между маем и декабрём условное</text>
+<line x1="50.0" y1="320.0" x2="740.0" y2="320.0" stroke="#999" stroke-width="1"/>
+<text x="42.0" y="325.0" font-size="14" fill="#555" text-anchor="end">0</text>
+<line x1="50.0" y1="266.6" x2="740.0" y2="266.6" stroke="#ddd" stroke-width="1"/>
+<text x="42.0" y="271.6" font-size="14" fill="#555" text-anchor="end">5</text>
+<line x1="50.0" y1="213.2" x2="740.0" y2="213.2" stroke="#ddd" stroke-width="1"/>
+<text x="42.0" y="218.2" font-size="14" fill="#555" text-anchor="end">10</text>
+<line x1="50.0" y1="159.8" x2="740.0" y2="159.8" stroke="#ddd" stroke-width="1"/>
+<text x="42.0" y="164.8" font-size="14" fill="#555" text-anchor="end">15</text>
+<line x1="50.0" y1="106.4" x2="740.0" y2="106.4" stroke="#ddd" stroke-width="1"/>
+<text x="42.0" y="111.4" font-size="14" fill="#555" text-anchor="end">20</text>
+<rect x="56.0" y="297.7" width="45.5" height="22.3" fill="#b9c6cf" rx="0"/>
+<text x="78.8" y="340.0" font-size="14" fill="#555" text-anchor="middle">янв</text>
+<rect x="113.5" y="297.7" width="45.5" height="22.3" fill="#b9c6cf" rx="0"/>
+<text x="136.2" y="340.0" font-size="14" fill="#555" text-anchor="middle">фев</text>
+<rect x="171.0" y="297.7" width="45.5" height="22.3" fill="#b9c6cf" rx="0"/>
+<text x="193.8" y="340.0" font-size="14" fill="#555" text-anchor="middle">мар</text>
+<rect x="228.5" y="297.7" width="45.5" height="22.3" fill="#b9c6cf" rx="0"/>
+<rect x="228.5" y="233.7" width="45.5" height="64.1" fill="#e39a3b" rx="0"/>
+<text x="251.2" y="226.7" font-size="14" fill="#222" text-anchor="middle">кроссовки</text>
+<text x="251.2" y="340.0" font-size="14" fill="#555" text-anchor="middle">апр</text>
+<rect x="286.0" y="297.7" width="45.5" height="22.3" fill="#b9c6cf" rx="0"/>
+<rect x="286.0" y="244.3" width="45.5" height="53.4" fill="#e39a3b" rx="0"/>
+<text x="308.8" y="237.3" font-size="14" fill="#222" text-anchor="middle">билеты</text>
+<text x="308.8" y="340.0" font-size="14" fill="#555" text-anchor="middle">май</text>
+<rect x="343.5" y="297.7" width="45.5" height="22.3" fill="#b9c6cf" rx="0"/>
+<text x="366.2" y="340.0" font-size="14" fill="#555" text-anchor="middle">июн</text>
+<rect x="401.0" y="297.7" width="45.5" height="22.3" fill="#b9c6cf" rx="0"/>
+<text x="423.8" y="340.0" font-size="14" fill="#555" text-anchor="middle">июл</text>
+<rect x="458.5" y="297.7" width="45.5" height="22.3" fill="#b9c6cf" rx="0"/>
+<rect x="458.5" y="105.5" width="45.5" height="192.3" fill="#e39a3b" rx="0"/>
+<text x="481.2" y="98.5" font-size="14" fill="#222" text-anchor="middle">отпуск</text>
+<text x="481.2" y="340.0" font-size="14" fill="#555" text-anchor="middle">авг</text>
+<rect x="516.0" y="297.7" width="45.5" height="22.3" fill="#b9c6cf" rx="0"/>
+<text x="538.8" y="340.0" font-size="14" fill="#555" text-anchor="middle">сен</text>
+<rect x="573.5" y="297.7" width="45.5" height="22.3" fill="#b9c6cf" rx="0"/>
+<rect x="573.5" y="169.6" width="45.5" height="128.2" fill="#e39a3b" rx="0"/>
+<text x="596.2" y="162.6" font-size="14" fill="#222" text-anchor="middle">куртка</text>
+<text x="596.2" y="340.0" font-size="14" fill="#555" text-anchor="middle">окт</text>
+<rect x="631.0" y="297.7" width="45.5" height="22.3" fill="#b9c6cf" rx="0"/>
+<rect x="631.0" y="212.3" width="45.5" height="85.5" fill="#e39a3b" rx="0"/>
+<text x="653.8" y="205.3" font-size="14" fill="#222" text-anchor="middle">ботинки</text>
+<text x="653.8" y="340.0" font-size="14" fill="#555" text-anchor="middle">ноя</text>
+<rect x="688.5" y="297.7" width="45.5" height="22.3" fill="#b9c6cf" rx="0"/>
+<rect x="688.5" y="190.9" width="45.5" height="106.8" fill="#e39a3b" rx="0"/>
+<text x="711.2" y="165.9" font-size="14" fill="#222" text-anchor="middle">подарки,</text>
+<text x="711.2" y="182.7" font-size="14" fill="#222" text-anchor="middle">билеты</text>
+<text x="711.2" y="340.0" font-size="14" fill="#555" text-anchor="middle">дек</text>
+<line x1="50.0" y1="245.2" x2="740.0" y2="245.2" stroke="#b5541c" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="56.0" y="237.2" font-size="15" fill="#b5541c" text-anchor="start" font-weight="bold">взнос 7 000 ₽</text>
+<text x="20.0" y="372.0" font-size="14" fill="#555" text-anchor="start">Серое: одежда, дни рождения, техника и мелочи без точной даты, 25 000 ₽ за год.</text>
+</svg>

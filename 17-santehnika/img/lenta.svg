@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 345" font-family="Arial, sans-serif">
+<rect width="860" height="345" fill="#fff"/><defs><marker id="a" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#00796b"/></marker><marker id="b" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#1565c0"/></marker></defs>
+<text x="210" y="34" font-size="19" text-anchor="middle" font-weight="700" fill="#222">Торец смотрит на вас</text>
+<text x="640" y="34" font-size="19" text-anchor="middle" font-weight="700" fill="#222">Вид сбоку</text>
+<circle cx="180" cy="200" r="84" fill="#fff" stroke="#999" stroke-width="2"/>
+<circle cx="180" cy="200" r="78" fill="#d9b45b" stroke="#333" stroke-width="2"/>
+<circle cx="180" cy="200" r="52" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M180 116 H330" fill="none" stroke="#888" stroke-width="9" />
+<path d="M180 116 H330" fill="none" stroke="#fff" stroke-width="6" />
+<circle cx="330" cy="143" r="27" fill="#fff" stroke="#333" stroke-width="2"/>
+<circle cx="330" cy="143" r="9" fill="#ddd" stroke="#333" stroke-width="2"/>
+<path d="M180 88 M120 200 A60 60 0 0 1 180 140" fill="none" stroke="none" stroke-width="2" />
+<path d="M145 187 A38 38 0 1 1 158 231" fill="none" stroke="#00796b" stroke-width="6" marker-end="url(#s)"/>
+<defs><marker id="s" markerWidth="5" markerHeight="5" refX="2" refY="2" orient="auto"><path d="M0 0 L4 2 L0 4 Z" fill="#00796b"/></marker></defs>
+<path d="M372 150 A190 190 0 0 1 338 285" fill="none" stroke="#00796b" stroke-width="5" marker-end="url(#s)"/>
+<text x="330" y="100" font-size="15" text-anchor="middle" font-weight="400" fill="#222">лента</text>
+<text x="210" y="325" font-size="16" text-anchor="middle" font-weight="400" fill="#222">катушку ведут по часовой стрелке</text>
+<rect x="480" y="140" width="110" height="120" rx="0" fill="#d9b45b" stroke="#333" stroke-width="2"/>
+<rect x="590" y="150" width="190" height="100" rx="0" fill="#e3c477" stroke="#333" stroke-width="2"/>
+<path d="M600 250 L608 150" fill="none" stroke="#9a7a2c" stroke-width="2.5" />
+<path d="M620 250 L628 150" fill="none" stroke="#9a7a2c" stroke-width="2.5" />
+<path d="M640 250 L648 150" fill="none" stroke="#9a7a2c" stroke-width="2.5" />
+<path d="M660 250 L668 150" fill="none" stroke="#9a7a2c" stroke-width="2.5" />
+<path d="M680 250 L688 150" fill="none" stroke="#9a7a2c" stroke-width="2.5" />
+<path d="M700 250 L708 150" fill="none" stroke="#9a7a2c" stroke-width="2.5" />
+<path d="M720 250 L728 150" fill="none" stroke="#9a7a2c" stroke-width="2.5" />
+<path d="M740 250 L748 150" fill="none" stroke="#9a7a2c" stroke-width="2.5" />
+<path d="M760 250 L768 150" fill="none" stroke="#9a7a2c" stroke-width="2.5" />
+<path d="M592 146 H755 V254 H592 Z" fill="#ffffff" stroke="#999" stroke-width="1.5" fill-opacity="0.82"/>
+<path d="M604 252 L612 148" fill="none" stroke="#c9c9c9" stroke-width="1.5" />
+<path d="M624 252 L632 148" fill="none" stroke="#c9c9c9" stroke-width="1.5" />
+<path d="M644 252 L652 148" fill="none" stroke="#c9c9c9" stroke-width="1.5" />
+<path d="M664 252 L672 148" fill="none" stroke="#c9c9c9" stroke-width="1.5" />
+<path d="M684 252 L692 148" fill="none" stroke="#c9c9c9" stroke-width="1.5" />
+<path d="M704 252 L712 148" fill="none" stroke="#c9c9c9" stroke-width="1.5" />
+<path d="M724 252 L732 148" fill="none" stroke="#c9c9c9" stroke-width="1.5" />
+<path d="M744 252 L752 148" fill="none" stroke="#c9c9c9" stroke-width="1.5" />
+<path d="M768 146 L768 112" fill="none" stroke="#888" stroke-width="1.5" />
+<text x="768" y="102" font-size="15" text-anchor="middle" font-weight="400" fill="#222">первый виток чистый</text>
+<path d="M670 256 L670 284" fill="none" stroke="#888" stroke-width="1.5" />
+<text x="670" y="304" font-size="15" text-anchor="middle" font-weight="400" fill="#222">под лентой угадываются витки</text>
+</svg>
