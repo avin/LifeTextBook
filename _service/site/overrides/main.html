@@ -1,6 +1,9 @@
 {% extends "base.html" %}
 {#- Настройки чтения применяются в <head>, до первой отрисовки, иначе страница мигала бы. Само окошко рисует site.js. -#}
 {% block extrahead %}
+{#- PNG для браузеров, которые не понимают значок в SVG, и для ярлыка на экране телефона. -#}
+<link rel="alternate icon" type="image/png" href="{{ 'assets/favicon.png' | url }}">
+<link rel="apple-touch-icon" href="{{ 'assets/apple-touch-icon.png' | url }}">
 <script>
 (() => {
   const KEY = "lifetextbook.reading";
@@ -51,6 +54,8 @@
     const decor = (values.accent || values.bg) && readable(values.accent || theme.decor, bg);
     const derived = {
       "on-accent": values.accent && textOn(values.accent), decor, "on-decor": decor && textOn(decor),
+      // Медная половина стрелки компаса на шапке своего цвета.
+      needle: values.accent && readable(THEMES.slate.link, values.accent),
       link: (values.link || values.bg) && readable(values.link || theme.link, bg),
     };
     for (const name in derived) derived[name] ? html.style.setProperty("--read-" + name, derived[name]) : html.style.removeProperty("--read-" + name);

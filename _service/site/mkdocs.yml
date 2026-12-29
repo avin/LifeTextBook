@@ -9,8 +9,9 @@ theme:
   custom_dir: overrides
   language: ru
   font: false
+  favicon: assets/favicon.svg
   icon:
-    logo: material/book-open-page-variant
+    logo: compass   # overrides/.icons/compass.svg
   features:
     - navigation.tabs
     - navigation.indexes

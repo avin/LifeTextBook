@@ -57,7 +57,7 @@
 /* Медный от обычного текста отличается несильно, поэтому ссылка ещё и подчёркнута. */
 .md-content .md-typeset a { text-decoration: underline; text-decoration-color: color-mix(in srgb, currentcolor 45%, transparent); text-decoration-thickness: .05rem; text-underline-offset: .18em; }
 .md-content .md-typeset a:hover { text-decoration-color: currentcolor; }
-.md-nav__item .md-nav__link--active { color: var(--site-decor); font-weight: 700; }
+.md-nav__item .md-nav__link--active, .md-nav--primary .md-nav__item--active > .md-nav__link:not(:hover) { color: var(--site-decor); font-weight: 700; }
 .md-typeset table:not([class]) th { background: var(--md-accent-fg-color--transparent); color: var(--site-heading); }
 [dir="ltr"] .md-typeset blockquote { border-left-color: var(--site-decor); }
 .md-typeset ul li::marker { color: var(--site-decor); }
@@ -68,6 +68,9 @@
 
 /* В меню на телефоне заголовок раздела лежит на серой плашке, серый текст на ней слабоват. */
 .md-nav--primary .md-nav__title { color: var(--md-default-fg-color); }
+
+.md-header__button.md-logo svg { width: 1.5rem; height: 1.5rem; }
+.md-header__button.md-logo { margin: .1rem; padding: .3rem .4rem; }
 
 .site-header-button { display: flex; align-items: center; justify-content: center; gap: .4rem; height: 1.7rem; margin-left: .4rem; padding: 0 .7rem; border-radius: .2rem; background: rgba(0, 0, 0, .26); color: inherit; font-size: .75rem; cursor: pointer; }
 .site-header-button svg { width: 1rem; fill: currentcolor; }
