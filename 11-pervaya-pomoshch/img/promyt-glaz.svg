@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" font-family="Arial, sans-serif" font-size="21" fill="#222">
+  <defs>
+    <clipPath id="lico"><circle cx="430" cy="300" r="225"/></clipPath>
+    <clipPath id="glaz"><path d="M50 0C75-44 145-50 180 6 150 44 85 44 50 0z"/></clipPath>
+    <marker id="s" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto"><path d="M0 0 10 5 0 10z" fill="#0b5394"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 10 5 0 10z" fill="#b02a1e"/></marker>
+  </defs>
+  <rect width="900" height="620" fill="#fff"/>
+  <!-- раковина -->
+  <path d="M170 548H790Q770 604 690 604H270Q190 604 170 548z" fill="#eef1f4" stroke="#8a949e" stroke-width="3"/>
+  <circle cx="430" cy="300" r="225" fill="#f6ddc9" stroke="#c9a68c" stroke-width="3"/>
+  <g transform="translate(430 300) rotate(40)">
+    <!-- переносица и нос -->
+    <path d="M-20-20C-14 10-18 50-34 96-44 122-22 134-8 126M20-20C14 10 18 50 34 96 44 122 22 134 8 126" fill="none" stroke="#dcb79c" stroke-width="4" stroke-linecap="round"/>
+    <!-- здоровый глаз -->
+    <path d="M-50 0C-80-34-145-36-178 4-148 32-85 32-50 0z" fill="#fff" stroke="#5b4636" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="-114" cy="-3" r="23" fill="#6f8f7a"/><circle cx="-114" cy="-3" r="10" fill="#222"/>
+    <path d="M-56-70C-90-92-140-92-186-62-140-78-92-76-56-58z" fill="#a98468" stroke="#a98468" stroke-width="4" stroke-linejoin="round"/>
+    <!-- больной глаз -->
+    <path d="M50 0C75-44 145-50 180 6 150 44 85 44 50 0z" fill="#fbe3e0" stroke="#5b4636" stroke-width="4" stroke-linejoin="round"/>
+    <g clip-path="url(#glaz)"><circle cx="114" cy="-2" r="25" fill="#6f8f7a"/><circle cx="114" cy="-2" r="11" fill="#222"/>
+      <path d="M54 2q14-8 24-3M176 6q-14-8-26-2M172 12q-12 2-20 10" fill="none" stroke="#d0504a" stroke-width="2.500"/></g>
+    <path d="M56-90C90-112 140-112 186-82 140-98 92-96 56-78z" fill="#a98468" stroke="#a98468" stroke-width="4" stroke-linejoin="round"/>
+    <g fill="none" stroke="#b02a1e" stroke-width="5" marker-end="url(#k)"><path d="M118-44V-68"/><path d="M112 40V66"/></g>
+  </g>
+  <!-- вода: струя к внутреннему углу, по глазу, к виску и вниз -->
+  <g fill="none" stroke="#5fb0e5" stroke-linecap="round" stroke-linejoin="round" opacity=".55">
+    <path d="M472 92V328Q474 344 490 356L556 410Q574 424 574 450V556" stroke-width="22"/>
+  </g>
+  <path d="M472 130V322Q474 342 490 354L556 408Q574 422 574 448V524" fill="none" stroke="#0b5394" stroke-width="4" marker-end="url(#s)"/>
+  <!-- кран -->
+  <path d="M640 40H506Q472 40 472 74V84" fill="none" stroke="#8a949e" stroke-width="36"/><path d="M640 40H506Q472 40 472 74V84" fill="none" stroke="#cfd6dc" stroke-width="29"/>
+  <!-- подписи -->
+  <g stroke="#666" stroke-width="2"><path d="M205 172 296 196M672 150 490 190M690 374 568 390"/></g>
+  <text x="30" y="150" font-weight="700">Здоровый глаз</text><text x="30" y="177">выше, вода его</text><text x="30" y="204">не касается</text>
+  <text x="682" y="130" font-weight="700">Струя</text><text x="682" y="157">на внутренний</text><text x="682" y="184">угол, у носа</text>
+  <text x="700" y="352" font-weight="700" fill="#b02a1e">Больной глаз</text><text x="700" y="379">ниже, вода течёт</text><text x="700" y="406">через него к виску</text>
+  <text x="700" y="456" font-weight="700" fill="#b02a1e">Красные стрелки:</text><text x="700" y="483">веки раздвиньте</text><text x="700" y="510">пальцами</text>
+</svg>

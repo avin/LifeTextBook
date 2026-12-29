@@ -41,7 +41,7 @@
 
 **29.12.2026: серия завершена, приняты все 25 книг.** 805 страниц, битых ссылок нет. Что стоит обновлять позже: заметки в таблице и врезки «На начало 2027 года».
 
-**29.12.2026: иллюстрации.** В книгах 272 схемы SVG и 62 растровые картинки. По просьбе читателя сгенерированные картинки заменены фото и рисунками с Wikimedia Commons или схемами; источники лежат в `_service/images/photo/`, список авторов собирает `find_images.py credits` в `IMAGES.md`. Сгенерированных осталось 11, их описания в `_service/images/NN.json`: `slr-mladenec-obhvat`, `promyt-glaz`, `fiksaciya`, `golova-derzhat`, `taz` (11), `taliya` (12), `osvobodit` (16), `bolgarka-hvat`, `drel-hvat`, `berushi`, `gvozd-derzhat` (18). Часть из них ретуширована вручную, `gen_images.py --force` сотрёт правку.
+**29.12.2026: иллюстрации.** В книгах 273 схемы SVG и 61 растровая картинка. По просьбе читателя сгенерированные картинки заменены фото и рисунками с Wikimedia Commons или схемами; источники лежат в `_service/images/photo/`, список авторов собирает `find_images.py credits` в `IMAGES.md`. Сгенерированных осталось 10, их описания в `_service/images/NN.json`: `slr-mladenec-obhvat`, `fiksaciya`, `golova-derzhat`, `taz` (11), `taliya` (12), `osvobodit` (16), `bolgarka-hvat`, `drel-hvat`, `berushi`, `gvozd-derzhat` (18). Часть из них ретуширована вручную, `gen_images.py --force` сотрёт правку.
 
 ## Журнал решений
 
